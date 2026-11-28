@@ -1,19 +1,14 @@
 {
  "actualizado": "2026-11-28 19:02",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 12,
-  "instagram": 11
+  "facebook": 13,
+  "instagram": 13
  },
- "en_cola": 56,
- "pendientes_aprobar": 56,
- "errores_hoy": 1,
+ "en_cola": 54,
+ "pendientes_aprobar": 54,
+ "errores_hoy": 0,
  "redes": {
   "facebook": true,
   "instagram": true,
@@ -94,21 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "15:25",
-   "red": "instagram",
-   "nombre": "Totatuit Women's Long Sleeve Zip Up Ribbed Kn"
-  },
-  {
-   "hora": "15:45",
-   "red": "facebook",
-   "nombre": "Apple Watch SE 3 blanco estrella"
-  },
-  {
-   "hora": "15:55",
-   "red": "instagram",
-   "nombre": "Apple Watch SE 3 blanco estrella"
-  },
-  {
    "hora": "16:15",
    "red": "facebook",
    "nombre": "ANRABESS Women's Short Sleeve Oversized Polo "
@@ -124,6 +104,11 @@
    "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
   },
   {
+   "hora": "17:25",
+   "red": "instagram",
+   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
+  },
+  {
    "hora": "17:45",
    "red": "facebook",
    "nombre": "Etiquetas para congelador (rollo)"
@@ -132,6 +117,16 @@
    "hora": "17:55",
    "red": "instagram",
    "nombre": "Etiquetas para congelador (rollo)"
+  },
+  {
+   "hora": "18:15",
+   "red": "facebook",
+   "nombre": "Bedsure satin pillowcases"
+  },
+  {
+   "hora": "18:25",
+   "red": "instagram",
+   "nombre": "Bedsure satin pillowcases"
   }
  ]
 }
