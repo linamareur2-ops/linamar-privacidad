@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-11-28 20:19",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-11-28 20:20",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 13,
-  "instagram": 13
+  "facebook": 16,
+  "instagram": 15
  },
- "en_cola": 54,
- "pendientes_aprobar": 54,
+ "en_cola": 49,
+ "pendientes_aprobar": 49,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,31 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "16:15",
-   "red": "facebook",
-   "nombre": "ANRABESS Women's Short Sleeve Oversized Polo "
-  },
-  {
-   "hora": "16:25",
-   "red": "instagram",
-   "nombre": "ANRABESS Women's Short Sleeve Oversized Polo "
-  },
-  {
-   "hora": "17:15",
-   "red": "facebook",
-   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
-  },
-  {
-   "hora": "17:25",
-   "red": "instagram",
-   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
-  },
-  {
-   "hora": "17:45",
-   "red": "facebook",
-   "nombre": "Etiquetas para congelador (rollo)"
-  },
-  {
    "hora": "17:55",
    "red": "instagram",
    "nombre": "Etiquetas para congelador (rollo)"
@@ -132,6 +102,31 @@
    "hora": "18:25",
    "red": "instagram",
    "nombre": "Bedsure satin pillowcases"
+  },
+  {
+   "hora": "19:15",
+   "red": "facebook",
+   "nombre": "Kendra Scott Starstruck Elisa necklace"
+  },
+  {
+   "hora": "19:25",
+   "red": "instagram",
+   "nombre": "Kendra Scott Starstruck Elisa necklace"
+  },
+  {
+   "hora": "19:45",
+   "red": "facebook",
+   "nombre": "Zuecos Crocs forrados peluditos"
+  },
+  {
+   "hora": "19:55",
+   "red": "instagram",
+   "nombre": "Zuecos Crocs forrados peluditos"
+  },
+  {
+   "hora": "20:15",
+   "red": "facebook",
+   "nombre": "bella Fits-Anywhere™ 2-Slice Slim Toaster"
   }
  ]
 }
