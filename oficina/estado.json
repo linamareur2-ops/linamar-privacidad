@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-11-28 22:08",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-11-28 22:29",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 16,
-  "instagram": 16
+  "facebook": 18,
+  "instagram": 18
  },
- "en_cola": 48,
- "pendientes_aprobar": 48,
+ "en_cola": 44,
+ "pendientes_aprobar": 44,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -21,20 +16,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-11-28",
-   "hora": "22:15",
-   "red": "facebook",
-   "nombre": "LetsJoli Jelly Bras for Women No Underwire Pl",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-11-28",
-   "hora": "22:25",
-   "red": "instagram",
-   "nombre": "LetsJoli Jelly Bras for Women No Underwire Pl",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-11-28",
    "hora": "23:15",
@@ -90,29 +71,23 @@
    "red": "instagram",
    "nombre": "Sérum celimax Retinal Shot",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-11-29",
+   "hora": "11:30",
+   "red": "facebook",
+   "nombre": "Pendientes SINGULARU Dana Dots baño oro",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-11-29",
+   "hora": "11:40",
+   "red": "instagram",
+   "nombre": "Pendientes SINGULARU Dana Dots baño oro",
+   "estado": "pendiente"
   }
  ],
  "ultimos": [
-  {
-   "hora": "18:15",
-   "red": "facebook",
-   "nombre": "Bedsure satin pillowcases"
-  },
-  {
-   "hora": "18:25",
-   "red": "instagram",
-   "nombre": "Bedsure satin pillowcases"
-  },
-  {
-   "hora": "19:15",
-   "red": "facebook",
-   "nombre": "Kendra Scott Starstruck Elisa necklace"
-  },
-  {
-   "hora": "19:25",
-   "red": "instagram",
-   "nombre": "Kendra Scott Starstruck Elisa necklace"
-  },
   {
    "hora": "19:45",
    "red": "facebook",
@@ -132,6 +107,26 @@
    "hora": "20:25",
    "red": "instagram",
    "nombre": "bella Fits-Anywhere™ 2-Slice Slim Toaster"
+  },
+  {
+   "hora": "21:15",
+   "red": "facebook",
+   "nombre": "PRETTYGARDEN Womens Bell Long Sleeve Ribbed K"
+  },
+  {
+   "hora": "21:25",
+   "red": "instagram",
+   "nombre": "PRETTYGARDEN Womens Bell Long Sleeve Ribbed K"
+  },
+  {
+   "hora": "21:45",
+   "red": "facebook",
+   "nombre": "Aspiradora de mano sin cable 20.000 Pa"
+  },
+  {
+   "hora": "21:55",
+   "red": "instagram",
+   "nombre": "Aspiradora de mano sin cable 20.000 Pa"
   }
  ]
 }
