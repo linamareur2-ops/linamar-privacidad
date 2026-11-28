@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-11-28 21:12",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-11-28 22:08",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {
   "facebook": 16,
   "instagram": 16
@@ -16,34 +21,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-11-28",
-   "hora": "21:15",
-   "red": "facebook",
-   "nombre": "PRETTYGARDEN Womens Bell Long Sleeve Ribbed K",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-11-28",
-   "hora": "21:25",
-   "red": "instagram",
-   "nombre": "PRETTYGARDEN Womens Bell Long Sleeve Ribbed K",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-11-28",
-   "hora": "21:45",
-   "red": "facebook",
-   "nombre": "Aspiradora de mano sin cable 20.000 Pa",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-11-28",
-   "hora": "21:55",
-   "red": "instagram",
-   "nombre": "Aspiradora de mano sin cable 20.000 Pa",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-11-28",
    "hora": "22:15",
@@ -84,6 +61,34 @@
    "hora": "08:40",
    "red": "instagram",
    "nombre": "Zapatillas Skechers Uno de mujer",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-11-29",
+   "hora": "09:30",
+   "red": "facebook",
+   "nombre": "Rosa eterna real para regalar",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-11-29",
+   "hora": "09:40",
+   "red": "instagram",
+   "nombre": "Rosa eterna real para regalar",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-11-29",
+   "hora": "10:30",
+   "red": "facebook",
+   "nombre": "Sérum celimax Retinal Shot",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-11-29",
+   "hora": "10:40",
+   "red": "instagram",
+   "nombre": "Sérum celimax Retinal Shot",
    "estado": "pendiente"
   }
  ],
