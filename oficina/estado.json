@@ -1,18 +1,13 @@
 {
  "actualizado": "2026-11-28 21:12",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
   "facebook": 16,
-  "instagram": 15
+  "instagram": 16
  },
- "en_cola": 49,
- "pendientes_aprobar": 49,
+ "en_cola": 48,
+ "pendientes_aprobar": 48,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,11 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "17:55",
-   "red": "instagram",
-   "nombre": "Etiquetas para congelador (rollo)"
-  },
-  {
    "hora": "18:15",
    "red": "facebook",
    "nombre": "Bedsure satin pillowcases"
@@ -131,6 +121,11 @@
   {
    "hora": "20:15",
    "red": "facebook",
+   "nombre": "bella Fits-Anywhere™ 2-Slice Slim Toaster"
+  },
+  {
+   "hora": "20:25",
+   "red": "instagram",
    "nombre": "bella Fits-Anywhere™ 2-Slice Slim Toaster"
   }
  ]
