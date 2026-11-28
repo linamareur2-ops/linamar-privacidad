@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-11-28 20:20",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-11-28 21:12",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {
   "facebook": 16,
   "instagram": 15
@@ -16,13 +21,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-11-28",
-   "hora": "20:25",
-   "red": "instagram",
-   "nombre": "bella Fits-Anywhere™ 2-Slice Slim Toaster",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-11-28",
    "hora": "21:15",
@@ -83,6 +81,13 @@
    "fecha": "2026-11-29",
    "hora": "08:30",
    "red": "facebook",
+   "nombre": "Zapatillas Skechers Uno de mujer",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-11-29",
+   "hora": "08:40",
+   "red": "instagram",
    "nombre": "Zapatillas Skechers Uno de mujer",
    "estado": "pendiente"
   }
