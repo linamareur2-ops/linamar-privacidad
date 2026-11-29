@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-11-29 22:10",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-11-29 22:31",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 16,
-  "instagram": 16
+  "facebook": 18,
+  "instagram": 18
  },
- "en_cola": 48,
- "pendientes_aprobar": 48,
+ "en_cola": 44,
+ "pendientes_aprobar": 44,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -21,20 +16,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-11-29",
-   "hora": "22:15",
-   "red": "facebook",
-   "nombre": "UGG Tasman II slipper",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-11-29",
-   "hora": "22:25",
-   "red": "instagram",
-   "nombre": "UGG Tasman II slipper",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-11-29",
    "hora": "23:15",
@@ -90,29 +71,23 @@
    "red": "instagram",
    "nombre": "Erborian CC Crème con centella",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-11-30",
+   "hora": "11:30",
+   "red": "facebook",
+   "nombre": "Set regalo de labiales KIKO Twist n Twinkle",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-11-30",
+   "hora": "11:40",
+   "red": "instagram",
+   "nombre": "Set regalo de labiales KIKO Twist n Twinkle",
+   "estado": "pendiente"
   }
  ],
  "ultimos": [
-  {
-   "hora": "18:15",
-   "red": "facebook",
-   "nombre": "Chunky gold hoop earrings"
-  },
-  {
-   "hora": "18:25",
-   "red": "instagram",
-   "nombre": "Chunky gold hoop earrings"
-  },
-  {
-   "hora": "19:15",
-   "red": "facebook",
-   "nombre": "LANEIGE Lip Sleeping Mask"
-  },
-  {
-   "hora": "19:25",
-   "red": "instagram",
-   "nombre": "LANEIGE Lip Sleeping Mask"
-  },
   {
    "hora": "19:45",
    "red": "facebook",
@@ -132,6 +107,26 @@
    "hora": "20:25",
    "red": "instagram",
    "nombre": "Axolotl squishy advent calendar"
+  },
+  {
+   "hora": "21:15",
+   "red": "facebook",
+   "nombre": "YETI Rambler travel bottle"
+  },
+  {
+   "hora": "21:25",
+   "red": "instagram",
+   "nombre": "YETI Rambler travel bottle"
+  },
+  {
+   "hora": "21:45",
+   "red": "facebook",
+   "nombre": "Zapatillas Skechers Graceful de mujer"
+  },
+  {
+   "hora": "21:55",
+   "red": "instagram",
+   "nombre": "Zapatillas Skechers Graceful de mujer"
   }
  ]
 }
