@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-11-29 20:20",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-11-29 20:21",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 13,
-  "instagram": 13
+  "facebook": 16,
+  "instagram": 15
  },
- "en_cola": 54,
- "pendientes_aprobar": 54,
+ "en_cola": 49,
+ "pendientes_aprobar": 49,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,31 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "16:15",
-   "red": "facebook",
-   "nombre": "Cropped open-front cardigan"
-  },
-  {
-   "hora": "16:25",
-   "red": "instagram",
-   "nombre": "Cropped open-front cardigan"
-  },
-  {
-   "hora": "17:15",
-   "red": "facebook",
-   "nombre": "Freshwater pearl stud earrings"
-  },
-  {
-   "hora": "17:25",
-   "red": "instagram",
-   "nombre": "Freshwater pearl stud earrings"
-  },
-  {
-   "hora": "17:45",
-   "red": "facebook",
-   "nombre": "Dyson Airstrait plancha y secador 2 en 1"
-  },
-  {
    "hora": "17:55",
    "red": "instagram",
    "nombre": "Dyson Airstrait plancha y secador 2 en 1"
@@ -132,6 +102,31 @@
    "hora": "18:25",
    "red": "instagram",
    "nombre": "Chunky gold hoop earrings"
+  },
+  {
+   "hora": "19:15",
+   "red": "facebook",
+   "nombre": "LANEIGE Lip Sleeping Mask"
+  },
+  {
+   "hora": "19:25",
+   "red": "instagram",
+   "nombre": "LANEIGE Lip Sleeping Mask"
+  },
+  {
+   "hora": "19:45",
+   "red": "facebook",
+   "nombre": "Zapatillas adidas VL Court Bold de mujer"
+  },
+  {
+   "hora": "19:55",
+   "red": "instagram",
+   "nombre": "Zapatillas adidas VL Court Bold de mujer"
+  },
+  {
+   "hora": "20:15",
+   "red": "facebook",
+   "nombre": "Axolotl squishy advent calendar"
   }
  ]
 }
