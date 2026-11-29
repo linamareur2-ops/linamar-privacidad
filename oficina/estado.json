@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-11-29 06:28",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-11-29 08:39",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {},
  "en_cola": 40,
  "pendientes_aprobar": 40,
@@ -13,13 +18,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-11-29",
-   "hora": "08:30",
-   "red": "facebook",
-   "nombre": "Zapatillas Skechers Uno de mujer",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-11-29",
    "hora": "08:40",
@@ -81,6 +79,13 @@
    "hora": "12:40",
    "red": "instagram",
    "nombre": "Kit escultura de manos de pareja",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-11-29",
+   "hora": "13:30",
+   "red": "facebook",
+   "nombre": "Protector solar d'Alba Tone-up rosa",
    "estado": "pendiente"
   }
  ],
