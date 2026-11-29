@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-11-29 21:14",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-11-29 21:16",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
   "facebook": 16,
-  "instagram": 15
+  "instagram": 16
  },
- "en_cola": 49,
- "pendientes_aprobar": 49,
+ "en_cola": 48,
+ "pendientes_aprobar": 48,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -21,13 +16,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-11-29",
-   "hora": "21:15",
-   "red": "facebook",
-   "nombre": "YETI Rambler travel bottle",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-11-29",
    "hora": "21:25",
@@ -90,14 +78,16 @@
    "red": "instagram",
    "nombre": "Colorete en crema 3INA rosa nude",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-11-30",
+   "hora": "09:30",
+   "red": "facebook",
+   "nombre": "Parches de ojos medicube PDRN y cafeína",
+   "estado": "pendiente"
   }
  ],
  "ultimos": [
-  {
-   "hora": "17:55",
-   "red": "instagram",
-   "nombre": "Dyson Airstrait plancha y secador 2 en 1"
-  },
   {
    "hora": "18:15",
    "red": "facebook",
@@ -131,6 +121,11 @@
   {
    "hora": "20:15",
    "red": "facebook",
+   "nombre": "Axolotl squishy advent calendar"
+  },
+  {
+   "hora": "20:25",
+   "red": "instagram",
    "nombre": "Axolotl squishy advent calendar"
   }
  ]
