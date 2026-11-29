@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-11-29 18:10",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-11-29 18:19",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 10,
-  "instagram": 10
+  "facebook": 12,
+  "instagram": 12
  },
- "en_cola": 20,
- "pendientes_aprobar": 20,
+ "en_cola": 56,
+ "pendientes_aprobar": 56,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -21,13 +16,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-11-29",
-   "hora": "18:15",
-   "red": "facebook",
-   "nombre": "Chunky gold hoop earrings",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-11-29",
    "hora": "18:25",
@@ -90,29 +78,16 @@
    "red": "instagram",
    "nombre": "YETI Rambler travel bottle",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-11-29",
+   "hora": "21:45",
+   "red": "facebook",
+   "nombre": "Zapatillas Skechers Graceful de mujer",
+   "estado": "pendiente"
   }
  ],
  "ultimos": [
-  {
-   "hora": "14:15",
-   "red": "facebook",
-   "nombre": "Trendy Queen 2-piece lounge set"
-  },
-  {
-   "hora": "14:25",
-   "red": "instagram",
-   "nombre": "Trendy Queen 2-piece lounge set"
-  },
-  {
-   "hora": "15:15",
-   "red": "facebook",
-   "nombre": "Victoria's Secret mini mist gift set"
-  },
-  {
-   "hora": "15:25",
-   "red": "instagram",
-   "nombre": "Victoria's Secret mini mist gift set"
-  },
   {
    "hora": "15:45",
    "red": "facebook",
@@ -132,6 +107,26 @@
    "hora": "16:25",
    "red": "instagram",
    "nombre": "Cropped open-front cardigan"
+  },
+  {
+   "hora": "17:15",
+   "red": "facebook",
+   "nombre": "Freshwater pearl stud earrings"
+  },
+  {
+   "hora": "17:25",
+   "red": "instagram",
+   "nombre": "Freshwater pearl stud earrings"
+  },
+  {
+   "hora": "17:45",
+   "red": "facebook",
+   "nombre": "Dyson Airstrait plancha y secador 2 en 1"
+  },
+  {
+   "hora": "17:55",
+   "red": "instagram",
+   "nombre": "Dyson Airstrait plancha y secador 2 en 1"
   }
  ]
 }
