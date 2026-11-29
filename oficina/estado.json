@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-11-29 19:04",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-11-29 20:20",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {
   "facebook": 13,
   "instagram": 13
@@ -16,41 +21,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-11-29",
-   "hora": "19:15",
-   "red": "facebook",
-   "nombre": "LANEIGE Lip Sleeping Mask",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-11-29",
-   "hora": "19:25",
-   "red": "instagram",
-   "nombre": "LANEIGE Lip Sleeping Mask",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-11-29",
-   "hora": "19:45",
-   "red": "facebook",
-   "nombre": "Zapatillas adidas VL Court Bold de mujer",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-11-29",
-   "hora": "19:55",
-   "red": "instagram",
-   "nombre": "Zapatillas adidas VL Court Bold de mujer",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-11-29",
-   "hora": "20:15",
-   "red": "facebook",
-   "nombre": "Axolotl squishy advent calendar",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-11-29",
    "hora": "20:25",
@@ -84,6 +54,41 @@
    "hora": "21:55",
    "red": "instagram",
    "nombre": "Zapatillas Skechers Graceful de mujer",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-11-29",
+   "hora": "22:15",
+   "red": "facebook",
+   "nombre": "UGG Tasman II slipper",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-11-29",
+   "hora": "22:25",
+   "red": "instagram",
+   "nombre": "UGG Tasman II slipper",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-11-29",
+   "hora": "23:15",
+   "red": "facebook",
+   "nombre": "Christmas window clings",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-11-29",
+   "hora": "23:25",
+   "red": "instagram",
+   "nombre": "Christmas window clings",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-11-30",
+   "hora": "08:30",
+   "red": "facebook",
+   "nombre": "Colorete en crema 3INA rosa nude",
    "estado": "pendiente"
   }
  ],
