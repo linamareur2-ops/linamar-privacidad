@@ -1,17 +1,12 @@
 {
- "actualizado": "2026-11-30 23:26",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-11-30 23:27",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 18,
-  "instagram": 18
+  "facebook": 20,
+  "instagram": 20
  },
- "en_cola": 44,
+ "en_cola": 40,
  "pendientes_aprobar": 40,
  "errores_hoy": 0,
  "redes": {
@@ -94,26 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "19:45",
-   "red": "facebook",
-   "nombre": "Secador con difusor Cecotec verde oliva"
-  },
-  {
-   "hora": "19:55",
-   "red": "instagram",
-   "nombre": "Secador con difusor Cecotec verde oliva"
-  },
-  {
-   "hora": "20:15",
-   "red": "facebook",
-   "nombre": "Sterling silver hug ring"
-  },
-  {
-   "hora": "20:25",
-   "red": "instagram",
-   "nombre": "Sterling silver hug ring"
-  },
-  {
    "hora": "21:15",
    "red": "facebook",
    "nombre": "Ninja Luxe Café espresso machine"
@@ -132,6 +107,26 @@
    "hora": "21:55",
    "red": "instagram",
    "nombre": "Espejo de maquillaje con luz y aumento"
+  },
+  {
+   "hora": "22:15",
+   "red": "facebook",
+   "nombre": "Tree Hut Candy Cane whipped body butter"
+  },
+  {
+   "hora": "22:25",
+   "red": "instagram",
+   "nombre": "Tree Hut Candy Cane whipped body butter"
+  },
+  {
+   "hora": "23:15",
+   "red": "facebook",
+   "nombre": "Stanley Quencher 40 oz tumbler"
+  },
+  {
+   "hora": "23:25",
+   "red": "instagram",
+   "nombre": "Stanley Quencher 40 oz tumbler"
   }
  ]
 }
