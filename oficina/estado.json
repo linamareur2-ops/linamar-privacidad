@@ -1,17 +1,12 @@
 {
- "actualizado": "2026-11-30 14:46",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-11-30 14:47",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 4,
-  "instagram": 4
+  "facebook": 7,
+  "instagram": 7
  },
- "en_cola": 32,
+ "en_cola": 26,
  "pendientes_aprobar": 0,
  "errores_hoy": 0,
  "redes": {
@@ -94,36 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "08:30",
-   "red": "facebook",
-   "nombre": "Colorete en crema 3INA rosa nude"
-  },
-  {
-   "hora": "08:40",
-   "red": "instagram",
-   "nombre": "Colorete en crema 3INA rosa nude"
-  },
-  {
-   "hora": "09:30",
-   "red": "facebook",
-   "nombre": "Parches de ojos medicube PDRN y cafeína"
-  },
-  {
-   "hora": "09:40",
-   "red": "instagram",
-   "nombre": "Parches de ojos medicube PDRN y cafeína"
-  },
-  {
-   "hora": "10:30",
-   "red": "facebook",
-   "nombre": "Erborian CC Crème con centella"
-  },
-  {
-   "hora": "10:40",
-   "red": "instagram",
-   "nombre": "Erborian CC Crème con centella"
-  },
-  {
    "hora": "11:30",
    "red": "facebook",
    "nombre": "Set regalo de labiales KIKO Twist n Twinkle"
@@ -132,6 +97,36 @@
    "hora": "11:40",
    "red": "instagram",
    "nombre": "Set regalo de labiales KIKO Twist n Twinkle"
+  },
+  {
+   "hora": "12:30",
+   "red": "facebook",
+   "nombre": "Corrector de ojeras Maybelline Instant Anti-A"
+  },
+  {
+   "hora": "12:40",
+   "red": "instagram",
+   "nombre": "Corrector de ojeras Maybelline Instant Anti-A"
+  },
+  {
+   "hora": "13:30",
+   "red": "facebook",
+   "nombre": "Sérum de ojos medicube PDRN"
+  },
+  {
+   "hora": "13:40",
+   "red": "instagram",
+   "nombre": "Sérum de ojos medicube PDRN"
+  },
+  {
+   "hora": "14:15",
+   "red": "facebook",
+   "nombre": "PRETTYGARDEN Women's 2 Piece Outfits Short Sl"
+  },
+  {
+   "hora": "14:25",
+   "red": "instagram",
+   "nombre": "PRETTYGARDEN Women's 2 Piece Outfits Short Sl"
   }
  ]
 }
