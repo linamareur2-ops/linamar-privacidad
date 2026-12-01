@@ -1,15 +1,13 @@
 {
- "actualizado": "2026-12-01 08:40",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
- "publicados_hoy": {},
- "en_cola": 40,
- "pendientes_aprobar": 40,
+ "actualizado": "2026-12-01 08:41",
+ "trabajando": [],
+ "accion": "Turno terminado",
+ "publicados_hoy": {
+  "facebook": 1,
+  "instagram": 1
+ },
+ "en_cola": 38,
+ "pendientes_aprobar": 38,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -18,13 +16,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-01",
-   "hora": "08:40",
-   "red": "instagram",
-   "nombre": "Colorete NYX Buttermelt",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-01",
    "hora": "09:30",
@@ -87,7 +78,25 @@
    "red": "facebook",
    "nombre": "Set de 10 cremas de manos mini",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-01",
+   "hora": "13:40",
+   "red": "instagram",
+   "nombre": "Set de 10 cremas de manos mini",
+   "estado": "pendiente"
   }
  ],
- "ultimos": []
+ "ultimos": [
+  {
+   "hora": "08:30",
+   "red": "facebook",
+   "nombre": "Colorete NYX Buttermelt"
+  },
+  {
+   "hora": "08:40",
+   "red": "instagram",
+   "nombre": "Colorete NYX Buttermelt"
+  }
+ ]
 }
