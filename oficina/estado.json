@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-01 17:24",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-01 17:25",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 7,
-  "instagram": 7
+  "facebook": 11,
+  "instagram": 10
  },
- "en_cola": 26,
- "pendientes_aprobar": 26,
+ "en_cola": 19,
+ "pendientes_aprobar": 19,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,44 +89,44 @@
  ],
  "ultimos": [
   {
-   "hora": "11:30",
-   "red": "facebook",
-   "nombre": "Sérum medicube PDRN Pink Peptide"
-  },
-  {
-   "hora": "11:40",
-   "red": "instagram",
-   "nombre": "Sérum medicube PDRN Pink Peptide"
-  },
-  {
-   "hora": "12:30",
-   "red": "facebook",
-   "nombre": "Sérum en spray d'alba Trufa Blanca"
-  },
-  {
-   "hora": "12:40",
-   "red": "instagram",
-   "nombre": "Sérum en spray d'alba Trufa Blanca"
-  },
-  {
-   "hora": "13:30",
-   "red": "facebook",
-   "nombre": "Set de 10 cremas de manos mini"
-  },
-  {
-   "hora": "13:40",
-   "red": "instagram",
-   "nombre": "Set de 10 cremas de manos mini"
-  },
-  {
-   "hora": "14:15",
-   "red": "facebook",
-   "nombre": "YETI Rambler 20 oz tumbler"
-  },
-  {
    "hora": "14:25",
    "red": "instagram",
    "nombre": "YETI Rambler 20 oz tumbler"
+  },
+  {
+   "hora": "15:15",
+   "red": "facebook",
+   "nombre": "Decorative coffee table books (set of 2)"
+  },
+  {
+   "hora": "15:25",
+   "red": "instagram",
+   "nombre": "Decorative coffee table books (set of 2)"
+  },
+  {
+   "hora": "15:45",
+   "red": "facebook",
+   "nombre": "Zapatillas de casa RockDove (morado)"
+  },
+  {
+   "hora": "15:55",
+   "red": "instagram",
+   "nombre": "Zapatillas de casa RockDove (morado)"
+  },
+  {
+   "hora": "16:15",
+   "red": "facebook",
+   "nombre": "Kendra Scott Ari Heart Adjustable Length Pend"
+  },
+  {
+   "hora": "16:25",
+   "red": "instagram",
+   "nombre": "Kendra Scott Ari Heart Adjustable Length Pend"
+  },
+  {
+   "hora": "17:15",
+   "red": "facebook",
+   "nombre": "Oval huggie drop earrings"
   }
  ]
 }
