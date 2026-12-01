@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-01 22:20",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-01 22:41",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 15,
-  "instagram": 15
+  "facebook": 19,
+  "instagram": 18
  },
- "en_cola": 50,
- "pendientes_aprobar": 50,
+ "en_cola": 43,
+ "pendientes_aprobar": 43,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -21,13 +16,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-01",
-   "hora": "22:25",
-   "red": "instagram",
-   "nombre": "Red the Crab spoon rest",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-01",
    "hora": "23:15",
@@ -90,48 +78,55 @@
    "red": "facebook",
    "nombre": "Bolsas de red para lavadora (7 uds)",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "11:40",
+   "red": "instagram",
+   "nombre": "Bolsas de red para lavadora (7 uds)",
+   "estado": "pendiente"
   }
  ],
  "ultimos": [
   {
-   "hora": "17:45",
-   "red": "facebook",
-   "nombre": "Bolsa de agua caliente con funda polar (1,8 L"
-  },
-  {
-   "hora": "17:55",
-   "red": "instagram",
-   "nombre": "Bolsa de agua caliente con funda polar (1,8 L"
-  },
-  {
-   "hora": "18:15",
-   "red": "facebook",
-   "nombre": "Sol de Janeiro Sol & Go mini mist set"
-  },
-  {
-   "hora": "18:25",
-   "red": "instagram",
-   "nombre": "Sol de Janeiro Sol & Go mini mist set"
-  },
-  {
-   "hora": "19:15",
-   "red": "facebook",
-   "nombre": "6 pairs huggie hoop earrings"
-  },
-  {
-   "hora": "19:25",
-   "red": "instagram",
-   "nombre": "6 pairs huggie hoop earrings"
-  },
-  {
-   "hora": "19:45",
-   "red": "facebook",
-   "nombre": "Organizador de maquillaje giratorio 360º (bla"
-  },
-  {
    "hora": "19:55",
    "red": "instagram",
    "nombre": "Organizador de maquillaje giratorio 360º (bla"
+  },
+  {
+   "hora": "20:15",
+   "red": "facebook",
+   "nombre": "CRZ YOGA Butterluxe leggings"
+  },
+  {
+   "hora": "20:25",
+   "red": "instagram",
+   "nombre": "CRZ YOGA Butterluxe leggings"
+  },
+  {
+   "hora": "21:15",
+   "red": "facebook",
+   "nombre": "Fullstar veggie chopper"
+  },
+  {
+   "hora": "21:25",
+   "red": "instagram",
+   "nombre": "Fullstar veggie chopper"
+  },
+  {
+   "hora": "21:45",
+   "red": "facebook",
+   "nombre": "Proyector portátil 4K con wifi"
+  },
+  {
+   "hora": "21:55",
+   "red": "instagram",
+   "nombre": "Proyector portátil 4K con wifi"
+  },
+  {
+   "hora": "22:15",
+   "red": "facebook",
+   "nombre": "Red the Crab spoon rest"
   }
  ]
 }
