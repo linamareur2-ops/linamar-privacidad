@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-01 20:10",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-01 20:15",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 11,
-  "instagram": 10
+  "facebook": 15,
+  "instagram": 15
  },
- "en_cola": 19,
- "pendientes_aprobar": 19,
+ "en_cola": 50,
+ "pendientes_aprobar": 50,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,44 +89,44 @@
  ],
  "ultimos": [
   {
-   "hora": "14:25",
-   "red": "instagram",
-   "nombre": "YETI Rambler 20 oz tumbler"
-  },
-  {
-   "hora": "15:15",
+   "hora": "17:45",
    "red": "facebook",
-   "nombre": "Decorative coffee table books (set of 2)"
+   "nombre": "Bolsa de agua caliente con funda polar (1,8 L"
   },
   {
-   "hora": "15:25",
+   "hora": "17:55",
    "red": "instagram",
-   "nombre": "Decorative coffee table books (set of 2)"
+   "nombre": "Bolsa de agua caliente con funda polar (1,8 L"
   },
   {
-   "hora": "15:45",
+   "hora": "18:15",
    "red": "facebook",
-   "nombre": "Zapatillas de casa RockDove (morado)"
+   "nombre": "Sol de Janeiro Sol & Go mini mist set"
   },
   {
-   "hora": "15:55",
+   "hora": "18:25",
    "red": "instagram",
-   "nombre": "Zapatillas de casa RockDove (morado)"
+   "nombre": "Sol de Janeiro Sol & Go mini mist set"
   },
   {
-   "hora": "16:15",
+   "hora": "19:15",
    "red": "facebook",
-   "nombre": "Kendra Scott Ari Heart Adjustable Length Pend"
+   "nombre": "6 pairs huggie hoop earrings"
   },
   {
-   "hora": "16:25",
+   "hora": "19:25",
    "red": "instagram",
-   "nombre": "Kendra Scott Ari Heart Adjustable Length Pend"
+   "nombre": "6 pairs huggie hoop earrings"
   },
   {
-   "hora": "17:15",
+   "hora": "19:45",
    "red": "facebook",
-   "nombre": "Oval huggie drop earrings"
+   "nombre": "Organizador de maquillaje giratorio 360º (bla"
+  },
+  {
+   "hora": "19:55",
+   "red": "instagram",
+   "nombre": "Organizador de maquillaje giratorio 360º (bla"
   }
  ]
 }
