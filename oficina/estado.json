@@ -1,15 +1,13 @@
 {
- "actualizado": "2026-12-02 10:54",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
- "publicados_hoy": {},
- "en_cola": 40,
- "pendientes_aprobar": 40,
+ "actualizado": "2026-12-02 10:55",
+ "trabajando": [],
+ "accion": "Turno terminado",
+ "publicados_hoy": {
+  "facebook": 3,
+  "instagram": 3
+ },
+ "en_cola": 34,
+ "pendientes_aprobar": 34,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -89,5 +87,36 @@
    "estado": "pendiente"
   }
  ],
- "ultimos": []
+ "ultimos": [
+  {
+   "hora": "08:30",
+   "red": "facebook",
+   "nombre": "Set de regalo con taza de cerámica"
+  },
+  {
+   "hora": "08:40",
+   "red": "instagram",
+   "nombre": "Set de regalo con taza de cerámica"
+  },
+  {
+   "hora": "09:30",
+   "red": "facebook",
+   "nombre": "Velas LED de té (24 uds, blanco cálido)"
+  },
+  {
+   "hora": "09:40",
+   "red": "instagram",
+   "nombre": "Velas LED de té (24 uds, blanco cálido)"
+  },
+  {
+   "hora": "10:30",
+   "red": "facebook",
+   "nombre": "Cajas para zapatos apilables SONGMICS (12 uds"
+  },
+  {
+   "hora": "10:40",
+   "red": "instagram",
+   "nombre": "Cajas para zapatos apilables SONGMICS (12 uds"
+  }
+ ]
 }
