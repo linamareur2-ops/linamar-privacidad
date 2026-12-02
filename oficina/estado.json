@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-02 13:33",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-02 13:34",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 3,
-  "instagram": 3
+  "facebook": 6,
+  "instagram": 5
  },
- "en_cola": 34,
- "pendientes_aprobar": 34,
+ "en_cola": 29,
+ "pendientes_aprobar": 29,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,21 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "08:30",
-   "red": "facebook",
-   "nombre": "Set de regalo con taza de cerámica"
-  },
-  {
-   "hora": "08:40",
-   "red": "instagram",
-   "nombre": "Set de regalo con taza de cerámica"
-  },
-  {
-   "hora": "09:30",
-   "red": "facebook",
-   "nombre": "Velas LED de té (24 uds, blanco cálido)"
-  },
-  {
    "hora": "09:40",
    "red": "instagram",
    "nombre": "Velas LED de té (24 uds, blanco cálido)"
@@ -122,6 +102,31 @@
    "hora": "10:40",
    "red": "instagram",
    "nombre": "Cajas para zapatos apilables SONGMICS (12 uds"
+  },
+  {
+   "hora": "11:30",
+   "red": "facebook",
+   "nombre": "Bolsas de red para lavadora (7 uds)"
+  },
+  {
+   "hora": "11:40",
+   "red": "instagram",
+   "nombre": "Bolsas de red para lavadora (7 uds)"
+  },
+  {
+   "hora": "12:30",
+   "red": "facebook",
+   "nombre": "Mochila de cabina para Ryanair 40x30x20"
+  },
+  {
+   "hora": "12:40",
+   "red": "instagram",
+   "nombre": "Mochila de cabina para Ryanair 40x30x20"
+  },
+  {
+   "hora": "13:30",
+   "red": "facebook",
+   "nombre": "Jersey navideño de mujer con estrellas"
   }
  ]
 }
