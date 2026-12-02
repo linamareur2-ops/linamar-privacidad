@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-02 19:14",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-02 19:20",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 10,
-  "instagram": 10
+  "facebook": 13,
+  "instagram": 13
  },
- "en_cola": 20,
- "pendientes_aprobar": 20,
+ "en_cola": 54,
+ "pendientes_aprobar": 54,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -21,13 +16,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-02",
-   "hora": "19:15",
-   "red": "facebook",
-   "nombre": "Kindle Paperwhite Signature Edition",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-02",
    "hora": "19:25",
@@ -90,39 +78,16 @@
    "red": "instagram",
    "nombre": "Organizador bajo fregadero extensible (2 nive",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "22:15",
+   "red": "facebook",
+   "nombre": "Bedsure cozy white throw blanket",
+   "estado": "pendiente"
   }
  ],
  "ultimos": [
-  {
-   "hora": "14:15",
-   "red": "facebook",
-   "nombre": "Totatuit Women's Long Sleeve Zip Up Ribbed Kn"
-  },
-  {
-   "hora": "14:25",
-   "red": "instagram",
-   "nombre": "Totatuit Women's Long Sleeve Zip Up Ribbed Kn"
-  },
-  {
-   "hora": "15:15",
-   "red": "facebook",
-   "nombre": "ANRABESS Women's Short Sleeve Oversized Polo "
-  },
-  {
-   "hora": "15:25",
-   "red": "instagram",
-   "nombre": "ANRABESS Women's Short Sleeve Oversized Polo "
-  },
-  {
-   "hora": "15:45",
-   "red": "facebook",
-   "nombre": "Estante extensible para armarios de cocina (b"
-  },
-  {
-   "hora": "15:55",
-   "red": "instagram",
-   "nombre": "Estante extensible para armarios de cocina (b"
-  },
   {
    "hora": "16:15",
    "red": "facebook",
@@ -132,6 +97,36 @@
    "hora": "16:25",
    "red": "instagram",
    "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
+  },
+  {
+   "hora": "17:15",
+   "red": "facebook",
+   "nombre": "JBL Go 4 mini speaker"
+  },
+  {
+   "hora": "17:25",
+   "red": "instagram",
+   "nombre": "JBL Go 4 mini speaker"
+  },
+  {
+   "hora": "17:45",
+   "red": "facebook",
+   "nombre": "Cesta regalo para mujer (amarilla)"
+  },
+  {
+   "hora": "17:55",
+   "red": "instagram",
+   "nombre": "Cesta regalo para mujer (amarilla)"
+  },
+  {
+   "hora": "18:15",
+   "red": "facebook",
+   "nombre": "Scalloped trim cropped sweater"
+  },
+  {
+   "hora": "18:25",
+   "red": "instagram",
+   "nombre": "Scalloped trim cropped sweater"
   }
  ]
 }
