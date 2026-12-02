@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-02 16:35",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-02 16:36",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 6,
-  "instagram": 5
+  "facebook": 10,
+  "instagram": 10
  },
- "en_cola": 29,
- "pendientes_aprobar": 29,
+ "en_cola": 20,
+ "pendientes_aprobar": 20,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,44 +89,44 @@
  ],
  "ultimos": [
   {
-   "hora": "09:40",
-   "red": "instagram",
-   "nombre": "Velas LED de té (24 uds, blanco cálido)"
-  },
-  {
-   "hora": "10:30",
+   "hora": "14:15",
    "red": "facebook",
-   "nombre": "Cajas para zapatos apilables SONGMICS (12 uds"
+   "nombre": "Totatuit Women's Long Sleeve Zip Up Ribbed Kn"
   },
   {
-   "hora": "10:40",
+   "hora": "14:25",
    "red": "instagram",
-   "nombre": "Cajas para zapatos apilables SONGMICS (12 uds"
+   "nombre": "Totatuit Women's Long Sleeve Zip Up Ribbed Kn"
   },
   {
-   "hora": "11:30",
+   "hora": "15:15",
    "red": "facebook",
-   "nombre": "Bolsas de red para lavadora (7 uds)"
+   "nombre": "ANRABESS Women's Short Sleeve Oversized Polo "
   },
   {
-   "hora": "11:40",
+   "hora": "15:25",
    "red": "instagram",
-   "nombre": "Bolsas de red para lavadora (7 uds)"
+   "nombre": "ANRABESS Women's Short Sleeve Oversized Polo "
   },
   {
-   "hora": "12:30",
+   "hora": "15:45",
    "red": "facebook",
-   "nombre": "Mochila de cabina para Ryanair 40x30x20"
+   "nombre": "Estante extensible para armarios de cocina (b"
   },
   {
-   "hora": "12:40",
+   "hora": "15:55",
    "red": "instagram",
-   "nombre": "Mochila de cabina para Ryanair 40x30x20"
+   "nombre": "Estante extensible para armarios de cocina (b"
   },
   {
-   "hora": "13:30",
+   "hora": "16:15",
    "red": "facebook",
-   "nombre": "Jersey navideño de mujer con estrellas"
+   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
+  },
+  {
+   "hora": "16:25",
+   "red": "instagram",
+   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
   }
  ]
 }
