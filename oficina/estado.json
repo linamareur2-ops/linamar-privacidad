@@ -1,13 +1,15 @@
 {
- "actualizado": "2026-12-02 21:26",
- "trabajando": [],
- "accion": "Turno terminado",
- "publicados_hoy": {
-  "facebook": 17,
-  "instagram": 17
- },
- "en_cola": 46,
- "pendientes_aprobar": 46,
+ "actualizado": "2026-12-03 00:09",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "publicados_hoy": {},
+ "en_cola": 40,
+ "pendientes_aprobar": 40,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -16,48 +18,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-02",
-   "hora": "21:45",
-   "red": "facebook",
-   "nombre": "Organizador bajo fregadero extensible (2 nive",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-02",
-   "hora": "21:55",
-   "red": "instagram",
-   "nombre": "Organizador bajo fregadero extensible (2 nive",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-02",
-   "hora": "22:15",
-   "red": "facebook",
-   "nombre": "Bedsure cozy white throw blanket",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-02",
-   "hora": "22:25",
-   "red": "instagram",
-   "nombre": "Bedsure cozy white throw blanket",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-02",
-   "hora": "23:15",
-   "red": "facebook",
-   "nombre": "Burt's Bees Pink Edit lip gift set",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-02",
-   "hora": "23:25",
-   "red": "instagram",
-   "nombre": "Burt's Bees Pink Edit lip gift set",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-03",
    "hora": "08:30",
@@ -85,48 +45,49 @@
    "red": "instagram",
    "nombre": "Protector solar Beauty of Joseon Relief Sun",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "10:30",
+   "red": "facebook",
+   "nombre": "Crema medicube Capsule PDRN",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "10:40",
+   "red": "instagram",
+   "nombre": "Crema medicube Capsule PDRN",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "11:30",
+   "red": "facebook",
+   "nombre": "Sérum L'Oréal Revitalift Filler PDRN",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "11:40",
+   "red": "instagram",
+   "nombre": "Sérum L'Oréal Revitalift Filler PDRN",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "12:30",
+   "red": "facebook",
+   "nombre": "Zuecos Crocs forrados peluditos",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "12:40",
+   "red": "instagram",
+   "nombre": "Zuecos Crocs forrados peluditos",
+   "estado": "pendiente"
   }
  ],
- "ultimos": [
-  {
-   "hora": "19:15",
-   "red": "facebook",
-   "nombre": "Kindle Paperwhite Signature Edition"
-  },
-  {
-   "hora": "19:25",
-   "red": "instagram",
-   "nombre": "Kindle Paperwhite Signature Edition"
-  },
-  {
-   "hora": "19:45",
-   "red": "facebook",
-   "nombre": "Kit mini medicube PDRN Glow (5 pasos)"
-  },
-  {
-   "hora": "19:55",
-   "red": "instagram",
-   "nombre": "Kit mini medicube PDRN Glow (5 pasos)"
-  },
-  {
-   "hora": "20:15",
-   "red": "facebook",
-   "nombre": "Levi's Women's 318 Shaping Wide-Leg Jeans"
-  },
-  {
-   "hora": "20:25",
-   "red": "instagram",
-   "nombre": "Levi's Women's 318 Shaping Wide-Leg Jeans"
-  },
-  {
-   "hora": "21:15",
-   "red": "facebook",
-   "nombre": "Kendra Scott Mini Elisa 14k Gold-Plated Satel"
-  },
-  {
-   "hora": "21:25",
-   "red": "instagram",
-   "nombre": "Kendra Scott Mini Elisa 14k Gold-Plated Satel"
-  }
- ]
+ "ultimos": []
 }
