@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-02 21:25",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-02 21:26",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 13,
-  "instagram": 13
+  "facebook": 17,
+  "instagram": 17
  },
- "en_cola": 54,
- "pendientes_aprobar": 54,
+ "en_cola": 46,
+ "pendientes_aprobar": 46,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -21,13 +16,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-02",
-   "hora": "21:25",
-   "red": "instagram",
-   "nombre": "Kendra Scott Mini Elisa 14k Gold-Plated Satel",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-02",
    "hora": "21:45",
@@ -90,48 +78,55 @@
    "red": "facebook",
    "nombre": "Protector solar Beauty of Joseon Relief Sun",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "09:40",
+   "red": "instagram",
+   "nombre": "Protector solar Beauty of Joseon Relief Sun",
+   "estado": "pendiente"
   }
  ],
  "ultimos": [
   {
-   "hora": "16:15",
+   "hora": "19:15",
    "red": "facebook",
-   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
+   "nombre": "Kindle Paperwhite Signature Edition"
   },
   {
-   "hora": "16:25",
+   "hora": "19:25",
    "red": "instagram",
-   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
+   "nombre": "Kindle Paperwhite Signature Edition"
   },
   {
-   "hora": "17:15",
+   "hora": "19:45",
    "red": "facebook",
-   "nombre": "JBL Go 4 mini speaker"
+   "nombre": "Kit mini medicube PDRN Glow (5 pasos)"
   },
   {
-   "hora": "17:25",
+   "hora": "19:55",
    "red": "instagram",
-   "nombre": "JBL Go 4 mini speaker"
+   "nombre": "Kit mini medicube PDRN Glow (5 pasos)"
   },
   {
-   "hora": "17:45",
+   "hora": "20:15",
    "red": "facebook",
-   "nombre": "Cesta regalo para mujer (amarilla)"
+   "nombre": "Levi's Women's 318 Shaping Wide-Leg Jeans"
   },
   {
-   "hora": "17:55",
+   "hora": "20:25",
    "red": "instagram",
-   "nombre": "Cesta regalo para mujer (amarilla)"
+   "nombre": "Levi's Women's 318 Shaping Wide-Leg Jeans"
   },
   {
-   "hora": "18:15",
+   "hora": "21:15",
    "red": "facebook",
-   "nombre": "Scalloped trim cropped sweater"
+   "nombre": "Kendra Scott Mini Elisa 14k Gold-Plated Satel"
   },
   {
-   "hora": "18:25",
+   "hora": "21:25",
    "red": "instagram",
-   "nombre": "Scalloped trim cropped sweater"
+   "nombre": "Kendra Scott Mini Elisa 14k Gold-Plated Satel"
   }
  ]
 }
