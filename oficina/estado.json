@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-03 11:04",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-03 13:40",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {
   "facebook": 3,
   "instagram": 3
@@ -16,41 +21,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-03",
-   "hora": "11:30",
-   "red": "facebook",
-   "nombre": "Sérum L'Oréal Revitalift Filler PDRN",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "11:40",
-   "red": "instagram",
-   "nombre": "Sérum L'Oréal Revitalift Filler PDRN",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "12:30",
-   "red": "facebook",
-   "nombre": "Zuecos Crocs forrados peluditos",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "12:40",
-   "red": "instagram",
-   "nombre": "Zuecos Crocs forrados peluditos",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "13:30",
-   "red": "facebook",
-   "nombre": "Organizador de bolso Tous Lindsay",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-03",
    "hora": "13:40",
@@ -84,6 +54,41 @@
    "hora": "15:25",
    "red": "instagram",
    "nombre": "Round wooden candle tray",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "15:45",
+   "red": "facebook",
+   "nombre": "Bayetas de microfibra Vileda PurMicro (4 uds)",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "15:55",
+   "red": "instagram",
+   "nombre": "Bayetas de microfibra Vileda PurMicro (4 uds)",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "16:15",
+   "red": "facebook",
+   "nombre": "Candle warmer lamp with timer",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "16:25",
+   "red": "instagram",
+   "nombre": "Candle warmer lamp with timer",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "17:15",
+   "red": "facebook",
+   "nombre": "PAVOI 14K Gold Plated 3mm Cubic Zirconia Clas",
    "estado": "pendiente"
   }
  ],
