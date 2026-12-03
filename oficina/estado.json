@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-03 21:27",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-03 23:59",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {
   "facebook": 17,
   "instagram": 17
@@ -16,48 +21,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-03",
-   "hora": "21:45",
-   "red": "facebook",
-   "nombre": "Recipientes de vidrio herméticos KICHLY (9 ud",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "21:55",
-   "red": "instagram",
-   "nombre": "Recipientes de vidrio herméticos KICHLY (9 ud",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "22:15",
-   "red": "facebook",
-   "nombre": "nutribullet personal blender",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "22:25",
-   "red": "instagram",
-   "nombre": "nutribullet personal blender",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "23:15",
-   "red": "facebook",
-   "nombre": "Beetles Christmas gel polish set",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "23:25",
-   "red": "instagram",
-   "nombre": "Beetles Christmas gel polish set",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-04",
    "hora": "08:30",
@@ -84,6 +47,48 @@
    "hora": "09:40",
    "red": "instagram",
    "nombre": "Organizador colgante para armario SONGMICS (2",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "10:30",
+   "red": "facebook",
+   "nombre": "Sérum celimax Retinal Shot",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "10:40",
+   "red": "instagram",
+   "nombre": "Sérum celimax Retinal Shot",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "11:30",
+   "red": "facebook",
+   "nombre": "Apple Watch SE 3 blanco estrella",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "11:40",
+   "red": "instagram",
+   "nombre": "Apple Watch SE 3 blanco estrella",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "12:30",
+   "red": "facebook",
+   "nombre": "Zapatero extensible metálico de 2 niveles",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "12:40",
+   "red": "instagram",
+   "nombre": "Zapatero extensible metálico de 2 niveles",
    "estado": "pendiente"
   }
  ],
