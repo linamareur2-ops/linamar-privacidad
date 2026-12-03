@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-03 19:22",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-03 21:25",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {
   "facebook": 14,
   "instagram": 13
@@ -16,48 +21,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-03",
-   "hora": "19:25",
-   "red": "instagram",
-   "nombre": "Kitsch leopard satin pillowcase",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "19:45",
-   "red": "facebook",
-   "nombre": "Cámara DJI Osmo Pocket 3",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "19:55",
-   "red": "instagram",
-   "nombre": "Cámara DJI Osmo Pocket 3",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "20:15",
-   "red": "facebook",
-   "nombre": "grace & stella gold eye patches",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "20:25",
-   "red": "instagram",
-   "nombre": "grace & stella gold eye patches",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-03",
-   "hora": "21:15",
-   "red": "facebook",
-   "nombre": "Glass bulb plant terrarium with wood stand",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-03",
    "hora": "21:25",
@@ -84,6 +47,48 @@
    "hora": "22:15",
    "red": "facebook",
    "nombre": "nutribullet personal blender",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "22:25",
+   "red": "instagram",
+   "nombre": "nutribullet personal blender",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "23:15",
+   "red": "facebook",
+   "nombre": "Beetles Christmas gel polish set",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "23:25",
+   "red": "instagram",
+   "nombre": "Beetles Christmas gel polish set",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "08:30",
+   "red": "facebook",
+   "nombre": "Labial 3INA Lip Cloud rosa nude",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "08:40",
+   "red": "instagram",
+   "nombre": "Labial 3INA Lip Cloud rosa nude",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "09:30",
+   "red": "facebook",
+   "nombre": "Organizador colgante para armario SONGMICS (2",
    "estado": "pendiente"
   }
  ],
