@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-03 19:20",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-03 19:22",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 10,
-  "instagram": 10
+  "facebook": 14,
+  "instagram": 13
  },
- "en_cola": 20,
- "pendientes_aprobar": 20,
+ "en_cola": 53,
+ "pendientes_aprobar": 53,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,44 +89,44 @@
  ],
  "ultimos": [
   {
-   "hora": "14:15",
-   "red": "facebook",
-   "nombre": "Apple iPad 11-inch"
-  },
-  {
-   "hora": "14:25",
-   "red": "instagram",
-   "nombre": "Apple iPad 11-inch"
-  },
-  {
-   "hora": "15:15",
-   "red": "facebook",
-   "nombre": "Round wooden candle tray"
-  },
-  {
-   "hora": "15:25",
-   "red": "instagram",
-   "nombre": "Round wooden candle tray"
-  },
-  {
-   "hora": "15:45",
-   "red": "facebook",
-   "nombre": "Bayetas de microfibra Vileda PurMicro (4 uds)"
-  },
-  {
-   "hora": "15:55",
-   "red": "instagram",
-   "nombre": "Bayetas de microfibra Vileda PurMicro (4 uds)"
-  },
-  {
-   "hora": "16:15",
-   "red": "facebook",
-   "nombre": "Candle warmer lamp with timer"
-  },
-  {
    "hora": "16:25",
    "red": "instagram",
    "nombre": "Candle warmer lamp with timer"
+  },
+  {
+   "hora": "17:15",
+   "red": "facebook",
+   "nombre": "PAVOI 14K Gold Plated 3mm Cubic Zirconia Clas"
+  },
+  {
+   "hora": "17:25",
+   "red": "instagram",
+   "nombre": "PAVOI 14K Gold Plated 3mm Cubic Zirconia Clas"
+  },
+  {
+   "hora": "17:45",
+   "red": "facebook",
+   "nombre": "Mascarilla nocturna BIODANCE Bio-Collagen"
+  },
+  {
+   "hora": "17:55",
+   "red": "instagram",
+   "nombre": "Mascarilla nocturna BIODANCE Bio-Collagen"
+  },
+  {
+   "hora": "18:15",
+   "red": "facebook",
+   "nombre": "LANEIGE Glaze Craze lip serum"
+  },
+  {
+   "hora": "18:25",
+   "red": "instagram",
+   "nombre": "LANEIGE Glaze Craze lip serum"
+  },
+  {
+   "hora": "19:15",
+   "red": "facebook",
+   "nombre": "Kitsch leopard satin pillowcase"
   }
  ]
 }
