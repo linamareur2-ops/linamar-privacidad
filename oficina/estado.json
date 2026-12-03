@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-03 13:40",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-03 13:41",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 3,
-  "instagram": 3
+  "facebook": 6,
+  "instagram": 6
  },
- "en_cola": 34,
- "pendientes_aprobar": 34,
+ "en_cola": 28,
+ "pendientes_aprobar": 28,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -21,13 +16,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-03",
-   "hora": "13:40",
-   "red": "instagram",
-   "nombre": "Organizador de bolso Tous Lindsay",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-03",
    "hora": "14:15",
@@ -90,29 +78,16 @@
    "red": "facebook",
    "nombre": "PAVOI 14K Gold Plated 3mm Cubic Zirconia Clas",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "17:25",
+   "red": "instagram",
+   "nombre": "PAVOI 14K Gold Plated 3mm Cubic Zirconia Clas",
+   "estado": "pendiente"
   }
  ],
  "ultimos": [
-  {
-   "hora": "08:30",
-   "red": "facebook",
-   "nombre": "Báscula de cocina digital 20 kg"
-  },
-  {
-   "hora": "08:40",
-   "red": "instagram",
-   "nombre": "Báscula de cocina digital 20 kg"
-  },
-  {
-   "hora": "09:30",
-   "red": "facebook",
-   "nombre": "Protector solar Beauty of Joseon Relief Sun"
-  },
-  {
-   "hora": "09:40",
-   "red": "instagram",
-   "nombre": "Protector solar Beauty of Joseon Relief Sun"
-  },
   {
    "hora": "10:30",
    "red": "facebook",
@@ -122,6 +97,36 @@
    "hora": "10:40",
    "red": "instagram",
    "nombre": "Crema medicube Capsule PDRN"
+  },
+  {
+   "hora": "11:30",
+   "red": "facebook",
+   "nombre": "Sérum L'Oréal Revitalift Filler PDRN"
+  },
+  {
+   "hora": "11:40",
+   "red": "instagram",
+   "nombre": "Sérum L'Oréal Revitalift Filler PDRN"
+  },
+  {
+   "hora": "12:30",
+   "red": "facebook",
+   "nombre": "Zuecos Crocs forrados peluditos"
+  },
+  {
+   "hora": "12:40",
+   "red": "instagram",
+   "nombre": "Zuecos Crocs forrados peluditos"
+  },
+  {
+   "hora": "13:30",
+   "red": "facebook",
+   "nombre": "Organizador de bolso Tous Lindsay"
+  },
+  {
+   "hora": "13:40",
+   "red": "instagram",
+   "nombre": "Organizador de bolso Tous Lindsay"
   }
  ]
 }
