@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-03 21:25",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-03 21:27",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 14,
-  "instagram": 13
+  "facebook": 17,
+  "instagram": 17
  },
- "en_cola": 53,
- "pendientes_aprobar": 53,
+ "en_cola": 46,
+ "pendientes_aprobar": 46,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -21,13 +16,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-03",
-   "hora": "21:25",
-   "red": "instagram",
-   "nombre": "Glass bulb plant terrarium with wood stand",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-03",
    "hora": "21:45",
@@ -90,48 +78,55 @@
    "red": "facebook",
    "nombre": "Organizador colgante para armario SONGMICS (2",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "09:40",
+   "red": "instagram",
+   "nombre": "Organizador colgante para armario SONGMICS (2",
+   "estado": "pendiente"
   }
  ],
  "ultimos": [
   {
-   "hora": "16:25",
-   "red": "instagram",
-   "nombre": "Candle warmer lamp with timer"
-  },
-  {
-   "hora": "17:15",
-   "red": "facebook",
-   "nombre": "PAVOI 14K Gold Plated 3mm Cubic Zirconia Clas"
-  },
-  {
-   "hora": "17:25",
-   "red": "instagram",
-   "nombre": "PAVOI 14K Gold Plated 3mm Cubic Zirconia Clas"
-  },
-  {
-   "hora": "17:45",
-   "red": "facebook",
-   "nombre": "Mascarilla nocturna BIODANCE Bio-Collagen"
-  },
-  {
-   "hora": "17:55",
-   "red": "instagram",
-   "nombre": "Mascarilla nocturna BIODANCE Bio-Collagen"
-  },
-  {
-   "hora": "18:15",
-   "red": "facebook",
-   "nombre": "LANEIGE Glaze Craze lip serum"
-  },
-  {
-   "hora": "18:25",
-   "red": "instagram",
-   "nombre": "LANEIGE Glaze Craze lip serum"
-  },
-  {
    "hora": "19:15",
    "red": "facebook",
    "nombre": "Kitsch leopard satin pillowcase"
+  },
+  {
+   "hora": "19:25",
+   "red": "instagram",
+   "nombre": "Kitsch leopard satin pillowcase"
+  },
+  {
+   "hora": "19:45",
+   "red": "facebook",
+   "nombre": "Cámara DJI Osmo Pocket 3"
+  },
+  {
+   "hora": "19:55",
+   "red": "instagram",
+   "nombre": "Cámara DJI Osmo Pocket 3"
+  },
+  {
+   "hora": "20:15",
+   "red": "facebook",
+   "nombre": "grace & stella gold eye patches"
+  },
+  {
+   "hora": "20:25",
+   "red": "instagram",
+   "nombre": "grace & stella gold eye patches"
+  },
+  {
+   "hora": "21:15",
+   "red": "facebook",
+   "nombre": "Glass bulb plant terrarium with wood stand"
+  },
+  {
+   "hora": "21:25",
+   "red": "instagram",
+   "nombre": "Glass bulb plant terrarium with wood stand"
   }
  ]
 }
