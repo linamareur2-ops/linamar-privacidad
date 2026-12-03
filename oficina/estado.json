@@ -1,15 +1,13 @@
 {
- "actualizado": "2026-12-03 11:03",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
- "publicados_hoy": {},
- "en_cola": 40,
- "pendientes_aprobar": 40,
+ "actualizado": "2026-12-03 11:04",
+ "trabajando": [],
+ "accion": "Turno terminado",
+ "publicados_hoy": {
+  "facebook": 3,
+  "instagram": 3
+ },
+ "en_cola": 34,
+ "pendientes_aprobar": 34,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -89,5 +87,36 @@
    "estado": "pendiente"
   }
  ],
- "ultimos": []
+ "ultimos": [
+  {
+   "hora": "08:30",
+   "red": "facebook",
+   "nombre": "Báscula de cocina digital 20 kg"
+  },
+  {
+   "hora": "08:40",
+   "red": "instagram",
+   "nombre": "Báscula de cocina digital 20 kg"
+  },
+  {
+   "hora": "09:30",
+   "red": "facebook",
+   "nombre": "Protector solar Beauty of Joseon Relief Sun"
+  },
+  {
+   "hora": "09:40",
+   "red": "instagram",
+   "nombre": "Protector solar Beauty of Joseon Relief Sun"
+  },
+  {
+   "hora": "10:30",
+   "red": "facebook",
+   "nombre": "Crema medicube Capsule PDRN"
+  },
+  {
+   "hora": "10:40",
+   "red": "instagram",
+   "nombre": "Crema medicube Capsule PDRN"
+  }
+ ]
 }
