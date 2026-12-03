@@ -1,18 +1,10 @@
 {
- "actualizado": "2026-12-03 23:59",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
- "publicados_hoy": {
-  "facebook": 17,
-  "instagram": 17
- },
- "en_cola": 46,
- "pendientes_aprobar": 46,
+ "actualizado": "2026-12-04 00:21",
+ "trabajando": [],
+ "accion": "Turno terminado",
+ "publicados_hoy": {},
+ "en_cola": 40,
+ "pendientes_aprobar": 40,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -92,46 +84,5 @@
    "estado": "pendiente"
   }
  ],
- "ultimos": [
-  {
-   "hora": "19:15",
-   "red": "facebook",
-   "nombre": "Kitsch leopard satin pillowcase"
-  },
-  {
-   "hora": "19:25",
-   "red": "instagram",
-   "nombre": "Kitsch leopard satin pillowcase"
-  },
-  {
-   "hora": "19:45",
-   "red": "facebook",
-   "nombre": "Cámara DJI Osmo Pocket 3"
-  },
-  {
-   "hora": "19:55",
-   "red": "instagram",
-   "nombre": "Cámara DJI Osmo Pocket 3"
-  },
-  {
-   "hora": "20:15",
-   "red": "facebook",
-   "nombre": "grace & stella gold eye patches"
-  },
-  {
-   "hora": "20:25",
-   "red": "instagram",
-   "nombre": "grace & stella gold eye patches"
-  },
-  {
-   "hora": "21:15",
-   "red": "facebook",
-   "nombre": "Glass bulb plant terrarium with wood stand"
-  },
-  {
-   "hora": "21:25",
-   "red": "instagram",
-   "nombre": "Glass bulb plant terrarium with wood stand"
-  }
- ]
+ "ultimos": []
 }
