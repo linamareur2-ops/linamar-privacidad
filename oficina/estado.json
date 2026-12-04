@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-04 10:37",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-04 10:38",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 1,
-  "instagram": 1
+  "facebook": 3,
+  "instagram": 2
  },
- "en_cola": 38,
- "pendientes_aprobar": 38,
+ "en_cola": 35,
+ "pendientes_aprobar": 35,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -102,6 +97,21 @@
    "hora": "08:40",
    "red": "instagram",
    "nombre": "Labial 3INA Lip Cloud rosa nude"
+  },
+  {
+   "hora": "09:30",
+   "red": "facebook",
+   "nombre": "Organizador colgante para armario SONGMICS (2"
+  },
+  {
+   "hora": "09:40",
+   "red": "instagram",
+   "nombre": "Organizador colgante para armario SONGMICS (2"
+  },
+  {
+   "hora": "10:30",
+   "red": "facebook",
+   "nombre": "Sérum celimax Retinal Shot"
   }
  ]
 }
