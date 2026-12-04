@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-04 22:33",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-04 23:14",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {
   "facebook": 18,
   "instagram": 18
