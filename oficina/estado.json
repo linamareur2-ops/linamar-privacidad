@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-04 12:21",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-04 13:26",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {
   "facebook": 4,
   "instagram": 4
@@ -16,20 +21,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-04",
-   "hora": "12:30",
-   "red": "facebook",
-   "nombre": "Zapatero extensible metálico de 2 niveles",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-04",
-   "hora": "12:40",
-   "red": "instagram",
-   "nombre": "Zapatero extensible metálico de 2 niveles",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-04",
    "hora": "13:30",
@@ -84,6 +75,20 @@
    "hora": "15:55",
    "red": "instagram",
    "nombre": "Protector solar d'Alba Tone-up rosa",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "16:15",
+   "red": "facebook",
+   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "16:25",
+   "red": "instagram",
+   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy",
    "estado": "pendiente"
   }
  ],
