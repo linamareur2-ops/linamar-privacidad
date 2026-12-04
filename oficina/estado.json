@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-04 17:25",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-04 17:26",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 8,
-  "instagram": 8
+  "facebook": 11,
+  "instagram": 11
  },
- "en_cola": 24,
- "pendientes_aprobar": 24,
+ "en_cola": 18,
+ "pendientes_aprobar": 18,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -21,13 +16,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-04",
-   "hora": "17:25",
-   "red": "instagram",
-   "nombre": "Chunky gold hoop earrings",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-04",
    "hora": "17:45",
@@ -90,39 +78,16 @@
    "red": "facebook",
    "nombre": "LANEIGE Lip Sleeping Mask",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "20:25",
+   "red": "instagram",
+   "nombre": "LANEIGE Lip Sleeping Mask",
+   "estado": "pendiente"
   }
  ],
  "ultimos": [
-  {
-   "hora": "12:30",
-   "red": "facebook",
-   "nombre": "Zapatero extensible metálico de 2 niveles"
-  },
-  {
-   "hora": "12:40",
-   "red": "instagram",
-   "nombre": "Zapatero extensible metálico de 2 niveles"
-  },
-  {
-   "hora": "13:30",
-   "red": "facebook",
-   "nombre": "Pendientes SINGULARU Samba baño oro"
-  },
-  {
-   "hora": "13:40",
-   "red": "instagram",
-   "nombre": "Pendientes SINGULARU Samba baño oro"
-  },
-  {
-   "hora": "14:15",
-   "red": "facebook",
-   "nombre": "Totatuit Women's Long Sleeve Zip Up Ribbed Kn"
-  },
-  {
-   "hora": "14:25",
-   "red": "instagram",
-   "nombre": "Totatuit Women's Long Sleeve Zip Up Ribbed Kn"
-  },
   {
    "hora": "15:15",
    "red": "facebook",
@@ -132,6 +97,36 @@
    "hora": "15:25",
    "red": "instagram",
    "nombre": "ANRABESS Women's Short Sleeve Oversized Polo "
+  },
+  {
+   "hora": "15:45",
+   "red": "facebook",
+   "nombre": "Protector solar d'Alba Tone-up rosa"
+  },
+  {
+   "hora": "15:55",
+   "red": "instagram",
+   "nombre": "Protector solar d'Alba Tone-up rosa"
+  },
+  {
+   "hora": "16:15",
+   "red": "facebook",
+   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
+  },
+  {
+   "hora": "16:25",
+   "red": "instagram",
+   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
+  },
+  {
+   "hora": "17:15",
+   "red": "facebook",
+   "nombre": "Chunky gold hoop earrings"
+  },
+  {
+   "hora": "17:25",
+   "red": "instagram",
+   "nombre": "Chunky gold hoop earrings"
   }
  ]
 }
