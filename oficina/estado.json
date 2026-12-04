@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-04 19:18",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-04 19:25",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 11,
-  "instagram": 11
+  "facebook": 14,
+  "instagram": 13
  },
- "en_cola": 18,
- "pendientes_aprobar": 18,
+ "en_cola": 53,
+ "pendientes_aprobar": 53,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,31 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "15:15",
-   "red": "facebook",
-   "nombre": "ANRABESS Women's Short Sleeve Oversized Polo "
-  },
-  {
-   "hora": "15:25",
-   "red": "instagram",
-   "nombre": "ANRABESS Women's Short Sleeve Oversized Polo "
-  },
-  {
-   "hora": "15:45",
-   "red": "facebook",
-   "nombre": "Protector solar d'Alba Tone-up rosa"
-  },
-  {
-   "hora": "15:55",
-   "red": "instagram",
-   "nombre": "Protector solar d'Alba Tone-up rosa"
-  },
-  {
-   "hora": "16:15",
-   "red": "facebook",
-   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
-  },
-  {
    "hora": "16:25",
    "red": "instagram",
    "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
@@ -132,6 +102,31 @@
    "hora": "17:25",
    "red": "instagram",
    "nombre": "Chunky gold hoop earrings"
+  },
+  {
+   "hora": "17:45",
+   "red": "facebook",
+   "nombre": "Zapatillas Skechers Graceful de mujer"
+  },
+  {
+   "hora": "17:55",
+   "red": "instagram",
+   "nombre": "Zapatillas Skechers Graceful de mujer"
+  },
+  {
+   "hora": "18:15",
+   "red": "facebook",
+   "nombre": "Freshwater pearl stud earrings"
+  },
+  {
+   "hora": "18:25",
+   "red": "instagram",
+   "nombre": "Freshwater pearl stud earrings"
+  },
+  {
+   "hora": "19:15",
+   "red": "facebook",
+   "nombre": "UGG Tasman II slipper"
   }
  ]
 }
