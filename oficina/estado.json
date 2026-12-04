@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-04 22:12",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-04 22:33",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 16,
-  "instagram": 16
+  "facebook": 18,
+  "instagram": 18
  },
- "en_cola": 48,
- "pendientes_aprobar": 48,
+ "en_cola": 44,
+ "pendientes_aprobar": 44,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -21,20 +16,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-04",
-   "hora": "22:15",
-   "red": "facebook",
-   "nombre": "Axolotl squishy advent calendar",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-04",
-   "hora": "22:25",
-   "red": "instagram",
-   "nombre": "Axolotl squishy advent calendar",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-04",
    "hora": "23:15",
@@ -90,29 +71,23 @@
    "red": "instagram",
    "nombre": "Burro para ropa con ruedas SONGMICS (plata)",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-05",
+   "hora": "11:30",
+   "red": "facebook",
+   "nombre": "Erborian CC Crème con centella",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-05",
+   "hora": "11:40",
+   "red": "instagram",
+   "nombre": "Erborian CC Crème con centella",
+   "estado": "pendiente"
   }
  ],
  "ultimos": [
-  {
-   "hora": "18:15",
-   "red": "facebook",
-   "nombre": "Freshwater pearl stud earrings"
-  },
-  {
-   "hora": "18:25",
-   "red": "instagram",
-   "nombre": "Freshwater pearl stud earrings"
-  },
-  {
-   "hora": "19:15",
-   "red": "facebook",
-   "nombre": "UGG Tasman II slipper"
-  },
-  {
-   "hora": "19:25",
-   "red": "instagram",
-   "nombre": "UGG Tasman II slipper"
-  },
   {
    "hora": "19:45",
    "red": "facebook",
@@ -132,6 +107,26 @@
    "hora": "20:25",
    "red": "instagram",
    "nombre": "LANEIGE Lip Sleeping Mask"
+  },
+  {
+   "hora": "21:15",
+   "red": "facebook",
+   "nombre": "PRETTYGARDEN Womens Bell Long Sleeve Ribbed K"
+  },
+  {
+   "hora": "21:25",
+   "red": "instagram",
+   "nombre": "PRETTYGARDEN Womens Bell Long Sleeve Ribbed K"
+  },
+  {
+   "hora": "21:45",
+   "red": "facebook",
+   "nombre": "Kit escultura de manos de pareja"
+  },
+  {
+   "hora": "21:55",
+   "red": "instagram",
+   "nombre": "Kit escultura de manos de pareja"
   }
  ]
 }
