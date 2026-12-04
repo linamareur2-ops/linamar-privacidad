@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-04 15:39",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-04 17:25",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {
   "facebook": 8,
   "instagram": 8
@@ -16,41 +21,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-04",
-   "hora": "15:45",
-   "red": "facebook",
-   "nombre": "Protector solar d'Alba Tone-up rosa",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-04",
-   "hora": "15:55",
-   "red": "instagram",
-   "nombre": "Protector solar d'Alba Tone-up rosa",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-04",
-   "hora": "16:15",
-   "red": "facebook",
-   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-04",
-   "hora": "16:25",
-   "red": "instagram",
-   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-04",
-   "hora": "17:15",
-   "red": "facebook",
-   "nombre": "Chunky gold hoop earrings",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-04",
    "hora": "17:25",
@@ -84,6 +54,41 @@
    "hora": "18:25",
    "red": "instagram",
    "nombre": "Freshwater pearl stud earrings",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "19:15",
+   "red": "facebook",
+   "nombre": "UGG Tasman II slipper",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "19:25",
+   "red": "instagram",
+   "nombre": "UGG Tasman II slipper",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "19:45",
+   "red": "facebook",
+   "nombre": "Zapatillas adidas VL Court Bold de mujer",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "19:55",
+   "red": "instagram",
+   "nombre": "Zapatillas adidas VL Court Bold de mujer",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "20:15",
+   "red": "facebook",
+   "nombre": "LANEIGE Lip Sleeping Mask",
    "estado": "pendiente"
   }
  ],
