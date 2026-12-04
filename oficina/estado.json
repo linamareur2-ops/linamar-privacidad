@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-04 15:38",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-04 15:39",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 5,
-  "instagram": 5
+  "facebook": 8,
+  "instagram": 8
  },
- "en_cola": 30,
- "pendientes_aprobar": 30,
+ "en_cola": 24,
+ "pendientes_aprobar": 24,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,36 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "09:30",
-   "red": "facebook",
-   "nombre": "Organizador colgante para armario SONGMICS (2"
-  },
-  {
-   "hora": "09:40",
-   "red": "instagram",
-   "nombre": "Organizador colgante para armario SONGMICS (2"
-  },
-  {
-   "hora": "10:30",
-   "red": "facebook",
-   "nombre": "Sérum celimax Retinal Shot"
-  },
-  {
-   "hora": "10:40",
-   "red": "instagram",
-   "nombre": "Sérum celimax Retinal Shot"
-  },
-  {
-   "hora": "11:30",
-   "red": "facebook",
-   "nombre": "Apple Watch SE 3 blanco estrella"
-  },
-  {
-   "hora": "11:40",
-   "red": "instagram",
-   "nombre": "Apple Watch SE 3 blanco estrella"
-  },
-  {
    "hora": "12:30",
    "red": "facebook",
    "nombre": "Zapatero extensible metálico de 2 niveles"
@@ -132,6 +97,36 @@
    "hora": "12:40",
    "red": "instagram",
    "nombre": "Zapatero extensible metálico de 2 niveles"
+  },
+  {
+   "hora": "13:30",
+   "red": "facebook",
+   "nombre": "Pendientes SINGULARU Samba baño oro"
+  },
+  {
+   "hora": "13:40",
+   "red": "instagram",
+   "nombre": "Pendientes SINGULARU Samba baño oro"
+  },
+  {
+   "hora": "14:15",
+   "red": "facebook",
+   "nombre": "Totatuit Women's Long Sleeve Zip Up Ribbed Kn"
+  },
+  {
+   "hora": "14:25",
+   "red": "instagram",
+   "nombre": "Totatuit Women's Long Sleeve Zip Up Ribbed Kn"
+  },
+  {
+   "hora": "15:15",
+   "red": "facebook",
+   "nombre": "ANRABESS Women's Short Sleeve Oversized Polo "
+  },
+  {
+   "hora": "15:25",
+   "red": "instagram",
+   "nombre": "ANRABESS Women's Short Sleeve Oversized Polo "
   }
  ]
 }
