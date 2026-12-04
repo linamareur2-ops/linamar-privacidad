@@ -1,18 +1,13 @@
 {
  "actualizado": "2026-12-04 23:14",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 18,
-  "instagram": 18
+  "facebook": 19,
+  "instagram": 19
  },
- "en_cola": 44,
- "pendientes_aprobar": 44,
+ "en_cola": 42,
+ "pendientes_aprobar": 42,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,16 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "19:45",
-   "red": "facebook",
-   "nombre": "Zapatillas adidas VL Court Bold de mujer"
-  },
-  {
-   "hora": "19:55",
-   "red": "instagram",
-   "nombre": "Zapatillas adidas VL Court Bold de mujer"
-  },
-  {
    "hora": "20:15",
    "red": "facebook",
    "nombre": "LANEIGE Lip Sleeping Mask"
@@ -132,6 +117,16 @@
    "hora": "21:55",
    "red": "instagram",
    "nombre": "Kit escultura de manos de pareja"
+  },
+  {
+   "hora": "22:15",
+   "red": "facebook",
+   "nombre": "Axolotl squishy advent calendar"
+  },
+  {
+   "hora": "22:25",
+   "red": "instagram",
+   "nombre": "Axolotl squishy advent calendar"
   }
  ]
 }
