@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-05 20:19",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-05 20:20",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 13,
-  "instagram": 13
+  "facebook": 16,
+  "instagram": 15
  },
- "en_cola": 54,
- "pendientes_aprobar": 54,
+ "en_cola": 49,
+ "pendientes_aprobar": 49,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,31 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "16:15",
-   "red": "facebook",
-   "nombre": "EverFoams fuzzy slippers"
-  },
-  {
-   "hora": "16:25",
-   "red": "instagram",
-   "nombre": "EverFoams fuzzy slippers"
-  },
-  {
-   "hora": "17:15",
-   "red": "facebook",
-   "nombre": "Anua PDRN Collagen Glow mist"
-  },
-  {
-   "hora": "17:25",
-   "red": "instagram",
-   "nombre": "Anua PDRN Collagen Glow mist"
-  },
-  {
-   "hora": "17:45",
-   "red": "facebook",
-   "nombre": "Zapatillas Skechers Uno de mujer"
-  },
-  {
    "hora": "17:55",
    "red": "instagram",
    "nombre": "Zapatillas Skechers Uno de mujer"
@@ -132,6 +102,31 @@
    "hora": "18:25",
    "red": "instagram",
    "nombre": "Victoria's Secret mini mist gift set"
+  },
+  {
+   "hora": "19:15",
+   "red": "facebook",
+   "nombre": "Sterling silver hug ring"
+  },
+  {
+   "hora": "19:25",
+   "red": "instagram",
+   "nombre": "Sterling silver hug ring"
+  },
+  {
+   "hora": "19:45",
+   "red": "facebook",
+   "nombre": "Protector de colchón impermeable (135x190)"
+  },
+  {
+   "hora": "19:55",
+   "red": "instagram",
+   "nombre": "Protector de colchón impermeable (135x190)"
+  },
+  {
+   "hora": "20:15",
+   "red": "facebook",
+   "nombre": "Tree Hut Candy Cane whipped body butter"
   }
  ]
 }
