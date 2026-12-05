@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-05 11:16",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-05 11:17",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 2,
-  "instagram": 2
+  "facebook": 3,
+  "instagram": 3
  },
- "en_cola": 36,
- "pendientes_aprobar": 36,
+ "en_cola": 34,
+ "pendientes_aprobar": 34,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -112,6 +107,16 @@
    "hora": "09:40",
    "red": "instagram",
    "nombre": "Colorete en crema 3INA rosa nude"
+  },
+  {
+   "hora": "10:30",
+   "red": "facebook",
+   "nombre": "Burro para ropa con ruedas SONGMICS (plata)"
+  },
+  {
+   "hora": "10:40",
+   "red": "instagram",
+   "nombre": "Burro para ropa con ruedas SONGMICS (plata)"
   }
  ]
 }
