@@ -1,19 +1,14 @@
 {
- "actualizado": "2026-12-05 23:07",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-05 23:08",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 18,
-  "instagram": 17
+  "facebook": 19,
+  "instagram": 19
  },
- "en_cola": 44,
- "pendientes_aprobar": 44,
- "errores_hoy": 1,
+ "en_cola": 42,
+ "pendientes_aprobar": 42,
+ "errores_hoy": 0,
  "redes": {
   "facebook": true,
   "instagram": true,
@@ -94,21 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "19:25",
-   "red": "instagram",
-   "nombre": "Sterling silver hug ring"
-  },
-  {
-   "hora": "19:45",
-   "red": "facebook",
-   "nombre": "Protector de colchón impermeable (135x190)"
-  },
-  {
-   "hora": "19:55",
-   "red": "instagram",
-   "nombre": "Protector de colchón impermeable (135x190)"
-  },
-  {
    "hora": "20:15",
    "red": "facebook",
    "nombre": "Tree Hut Candy Cane whipped body butter"
@@ -132,6 +112,21 @@
    "hora": "21:45",
    "red": "facebook",
    "nombre": "Albornoz de mujer con cuello chal (gris acero"
+  },
+  {
+   "hora": "21:55",
+   "red": "instagram",
+   "nombre": "Albornoz de mujer con cuello chal (gris acero"
+  },
+  {
+   "hora": "22:15",
+   "red": "facebook",
+   "nombre": "Splatypus jar spatula"
+  },
+  {
+   "hora": "22:25",
+   "red": "instagram",
+   "nombre": "Splatypus jar spatula"
   }
  ]
 }
