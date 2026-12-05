@@ -1,9 +1,7 @@
 {
- "actualizado": "2026-12-05 09:19",
- "trabajando": [
-  "mer"
- ],
- "accion": "Estudio de mercado: recorriendo Amazon España y EE. UU.",
+ "actualizado": "2026-12-05 09:35",
+ "trabajando": [],
+ "accion": "Estudio de mercado terminado",
  "publicados_hoy": {
   "facebook": 1,
   "instagram": 1
@@ -18,13 +16,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-05",
-   "hora": "09:30",
-   "red": "facebook",
-   "nombre": "Colorete en crema 3INA rosa nude",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-05",
    "hora": "09:40",
@@ -86,6 +77,13 @@
    "hora": "13:40",
    "red": "instagram",
    "nombre": "Perchas de terciopelo Amazon Basics (50 uds, ",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-05",
+   "hora": "14:15",
+   "red": "facebook",
+   "nombre": "YETI Rambler travel bottle",
    "estado": "pendiente"
   }
  ],
