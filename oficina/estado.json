@@ -1,18 +1,13 @@
 {
  "actualizado": "2026-12-05 21:13",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
   "facebook": 16,
-  "instagram": 15
+  "instagram": 16
  },
- "en_cola": 49,
- "pendientes_aprobar": 49,
+ "en_cola": 48,
+ "pendientes_aprobar": 48,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,11 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "17:55",
-   "red": "instagram",
-   "nombre": "Zapatillas Skechers Uno de mujer"
-  },
-  {
    "hora": "18:15",
    "red": "facebook",
    "nombre": "Victoria's Secret mini mist gift set"
@@ -131,6 +121,11 @@
   {
    "hora": "20:15",
    "red": "facebook",
+   "nombre": "Tree Hut Candy Cane whipped body butter"
+  },
+  {
+   "hora": "20:25",
+   "red": "instagram",
    "nombre": "Tree Hut Candy Cane whipped body butter"
   }
  ]
