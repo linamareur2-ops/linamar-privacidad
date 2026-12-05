@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-05 17:07",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-05 17:08",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 9,
-  "instagram": 9
+  "facebook": 10,
+  "instagram": 10
  },
- "en_cola": 22,
- "pendientes_aprobar": 22,
+ "en_cola": 20,
+ "pendientes_aprobar": 20,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,16 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "13:30",
-   "red": "facebook",
-   "nombre": "Perchas de terciopelo Amazon Basics (50 uds, "
-  },
-  {
-   "hora": "13:40",
-   "red": "instagram",
-   "nombre": "Perchas de terciopelo Amazon Basics (50 uds, "
-  },
-  {
    "hora": "14:15",
    "red": "facebook",
    "nombre": "YETI Rambler travel bottle"
@@ -132,6 +117,16 @@
    "hora": "15:55",
    "red": "instagram",
    "nombre": "Dyson Airstrait plancha y secador 2 en 1"
+  },
+  {
+   "hora": "16:15",
+   "red": "facebook",
+   "nombre": "EverFoams fuzzy slippers"
+  },
+  {
+   "hora": "16:25",
+   "red": "instagram",
+   "nombre": "EverFoams fuzzy slippers"
   }
  ]
 }
