@@ -1,13 +1,15 @@
 {
- "actualizado": "2026-12-05 23:08",
- "trabajando": [],
- "accion": "Turno terminado",
- "publicados_hoy": {
-  "facebook": 19,
-  "instagram": 19
- },
- "en_cola": 42,
- "pendientes_aprobar": 42,
+ "actualizado": "2026-12-06 00:04",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "publicados_hoy": {},
+ "en_cola": 40,
+ "pendientes_aprobar": 40,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -16,20 +18,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-05",
-   "hora": "23:15",
-   "red": "facebook",
-   "nombre": "Apple AirPods Pro 3 Wireless Earbuds with Act",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "23:25",
-   "red": "instagram",
-   "nombre": "Apple AirPods Pro 3 Wireless Earbuds with Act",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-06",
    "hora": "08:30",
@@ -85,48 +73,21 @@
    "red": "instagram",
    "nombre": "Sérum de ojos medicube PDRN",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-06",
+   "hora": "12:30",
+   "red": "facebook",
+   "nombre": "Skechers Uno Stand On Air ZapatillasHombre",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-06",
+   "hora": "12:40",
+   "red": "instagram",
+   "nombre": "Skechers Uno Stand On Air ZapatillasHombre",
+   "estado": "pendiente"
   }
  ],
- "ultimos": [
-  {
-   "hora": "20:15",
-   "red": "facebook",
-   "nombre": "Tree Hut Candy Cane whipped body butter"
-  },
-  {
-   "hora": "20:25",
-   "red": "instagram",
-   "nombre": "Tree Hut Candy Cane whipped body butter"
-  },
-  {
-   "hora": "21:15",
-   "red": "facebook",
-   "nombre": "Stanley Quencher 40 oz tumbler"
-  },
-  {
-   "hora": "21:25",
-   "red": "instagram",
-   "nombre": "Stanley Quencher 40 oz tumbler"
-  },
-  {
-   "hora": "21:45",
-   "red": "facebook",
-   "nombre": "Albornoz de mujer con cuello chal (gris acero"
-  },
-  {
-   "hora": "21:55",
-   "red": "instagram",
-   "nombre": "Albornoz de mujer con cuello chal (gris acero"
-  },
-  {
-   "hora": "22:15",
-   "red": "facebook",
-   "nombre": "Splatypus jar spatula"
-  },
-  {
-   "hora": "22:25",
-   "red": "instagram",
-   "nombre": "Splatypus jar spatula"
-  }
- ]
+ "ultimos": []
 }
