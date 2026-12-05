@@ -1,18 +1,13 @@
 {
  "actualizado": "2026-12-05 19:04",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 12,
-  "instagram": 12
+  "facebook": 13,
+  "instagram": 13
  },
- "en_cola": 56,
- "pendientes_aprobar": 56,
+ "en_cola": 54,
+ "pendientes_aprobar": 54,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,16 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "15:45",
-   "red": "facebook",
-   "nombre": "Dyson Airstrait plancha y secador 2 en 1"
-  },
-  {
-   "hora": "15:55",
-   "red": "instagram",
-   "nombre": "Dyson Airstrait plancha y secador 2 en 1"
-  },
-  {
    "hora": "16:15",
    "red": "facebook",
    "nombre": "EverFoams fuzzy slippers"
@@ -132,6 +117,16 @@
    "hora": "17:55",
    "red": "instagram",
    "nombre": "Zapatillas Skechers Uno de mujer"
+  },
+  {
+   "hora": "18:15",
+   "red": "facebook",
+   "nombre": "Victoria's Secret mini mist gift set"
+  },
+  {
+   "hora": "18:25",
+   "red": "instagram",
+   "nombre": "Victoria's Secret mini mist gift set"
   }
  ]
 }
