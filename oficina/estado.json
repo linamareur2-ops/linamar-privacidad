@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-05 10:15",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-05 10:16",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 1,
-  "instagram": 1
+  "facebook": 2,
+  "instagram": 2
  },
- "en_cola": 38,
- "pendientes_aprobar": 38,
+ "en_cola": 36,
+ "pendientes_aprobar": 36,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -102,6 +97,16 @@
    "hora": "08:40",
    "red": "instagram",
    "nombre": "La Roche-Posay Cicaplast Baume B5+"
+  },
+  {
+   "hora": "09:30",
+   "red": "facebook",
+   "nombre": "Colorete en crema 3INA rosa nude"
+  },
+  {
+   "hora": "09:40",
+   "red": "instagram",
+   "nombre": "Colorete en crema 3INA rosa nude"
   }
  ]
 }
