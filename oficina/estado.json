@@ -1,19 +1,14 @@
 {
- "actualizado": "2026-12-05 22:09",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-05 22:30",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 16,
-  "instagram": 16
+  "facebook": 18,
+  "instagram": 17
  },
- "en_cola": 48,
- "pendientes_aprobar": 48,
- "errores_hoy": 0,
+ "en_cola": 44,
+ "pendientes_aprobar": 44,
+ "errores_hoy": 1,
  "redes": {
   "facebook": true,
   "instagram": true,
@@ -21,20 +16,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-05",
-   "hora": "22:15",
-   "red": "facebook",
-   "nombre": "Splatypus jar spatula",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "22:25",
-   "red": "instagram",
-   "nombre": "Splatypus jar spatula",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-05",
    "hora": "23:15",
@@ -90,24 +71,23 @@
    "red": "instagram",
    "nombre": "Secador con difusor Cecotec verde oliva",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-06",
+   "hora": "11:30",
+   "red": "facebook",
+   "nombre": "Sérum de ojos medicube PDRN",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-06",
+   "hora": "11:40",
+   "red": "instagram",
+   "nombre": "Sérum de ojos medicube PDRN",
+   "estado": "pendiente"
   }
  ],
  "ultimos": [
-  {
-   "hora": "18:15",
-   "red": "facebook",
-   "nombre": "Victoria's Secret mini mist gift set"
-  },
-  {
-   "hora": "18:25",
-   "red": "instagram",
-   "nombre": "Victoria's Secret mini mist gift set"
-  },
-  {
-   "hora": "19:15",
-   "red": "facebook",
-   "nombre": "Sterling silver hug ring"
-  },
   {
    "hora": "19:25",
    "red": "instagram",
@@ -132,6 +112,21 @@
    "hora": "20:25",
    "red": "instagram",
    "nombre": "Tree Hut Candy Cane whipped body butter"
+  },
+  {
+   "hora": "21:15",
+   "red": "facebook",
+   "nombre": "Stanley Quencher 40 oz tumbler"
+  },
+  {
+   "hora": "21:25",
+   "red": "instagram",
+   "nombre": "Stanley Quencher 40 oz tumbler"
+  },
+  {
+   "hora": "21:45",
+   "red": "facebook",
+   "nombre": "Albornoz de mujer con cuello chal (gris acero"
   }
  ]
 }
