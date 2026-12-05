@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-05 18:12",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-05 18:26",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 10,
-  "instagram": 10
+  "facebook": 12,
+  "instagram": 12
  },
- "en_cola": 20,
- "pendientes_aprobar": 20,
+ "en_cola": 56,
+ "pendientes_aprobar": 56,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -21,20 +16,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-05",
-   "hora": "18:15",
-   "red": "facebook",
-   "nombre": "Victoria's Secret mini mist gift set",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-05",
-   "hora": "18:25",
-   "red": "instagram",
-   "nombre": "Victoria's Secret mini mist gift set",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-05",
    "hora": "19:15",
@@ -90,29 +71,23 @@
    "red": "instagram",
    "nombre": "Stanley Quencher 40 oz tumbler",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-05",
+   "hora": "21:45",
+   "red": "facebook",
+   "nombre": "Albornoz de mujer con cuello chal (gris acero",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-05",
+   "hora": "21:55",
+   "red": "instagram",
+   "nombre": "Albornoz de mujer con cuello chal (gris acero",
+   "estado": "pendiente"
   }
  ],
  "ultimos": [
-  {
-   "hora": "14:15",
-   "red": "facebook",
-   "nombre": "YETI Rambler travel bottle"
-  },
-  {
-   "hora": "14:25",
-   "red": "instagram",
-   "nombre": "YETI Rambler travel bottle"
-  },
-  {
-   "hora": "15:15",
-   "red": "facebook",
-   "nombre": "Trendy Queen 2-piece lounge set"
-  },
-  {
-   "hora": "15:25",
-   "red": "instagram",
-   "nombre": "Trendy Queen 2-piece lounge set"
-  },
   {
    "hora": "15:45",
    "red": "facebook",
@@ -132,6 +107,26 @@
    "hora": "16:25",
    "red": "instagram",
    "nombre": "EverFoams fuzzy slippers"
+  },
+  {
+   "hora": "17:15",
+   "red": "facebook",
+   "nombre": "Anua PDRN Collagen Glow mist"
+  },
+  {
+   "hora": "17:25",
+   "red": "instagram",
+   "nombre": "Anua PDRN Collagen Glow mist"
+  },
+  {
+   "hora": "17:45",
+   "red": "facebook",
+   "nombre": "Zapatillas Skechers Uno de mujer"
+  },
+  {
+   "hora": "17:55",
+   "red": "instagram",
+   "nombre": "Zapatillas Skechers Uno de mujer"
   }
  ]
 }
