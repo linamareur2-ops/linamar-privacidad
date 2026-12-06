@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-06 19:04",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-06 20:20",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {
   "facebook": 13,
   "instagram": 13
@@ -16,41 +21,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-06",
-   "hora": "19:15",
-   "red": "facebook",
-   "nombre": "HydroJug Traveler 40oz",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "19:25",
-   "red": "instagram",
-   "nombre": "HydroJug Traveler 40oz",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "19:45",
-   "red": "facebook",
-   "nombre": "Set regalo de labiales KIKO Twist n Twinkle",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "19:55",
-   "red": "instagram",
-   "nombre": "Set regalo de labiales KIKO Twist n Twinkle",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "20:15",
-   "red": "facebook",
-   "nombre": "Neutrogena Makeup Remover Wipes",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-06",
    "hora": "20:25",
@@ -84,6 +54,41 @@
    "hora": "21:55",
    "red": "instagram",
    "nombre": "XIAOMI Redmi Watch 6 Lite",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-06",
+   "hora": "22:15",
+   "red": "facebook",
+   "nombre": "Owala FreeSip Stainless Steel Water Bottle 32",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-06",
+   "hora": "22:25",
+   "red": "instagram",
+   "nombre": "Owala FreeSip Stainless Steel Water Bottle 32",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-06",
+   "hora": "23:15",
+   "red": "facebook",
+   "nombre": "Sol de Janeiro Sol & Go mini mist set",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-06",
+   "hora": "23:25",
+   "red": "instagram",
+   "nombre": "Sol de Janeiro Sol & Go mini mist set",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "08:30",
+   "red": "facebook",
+   "nombre": "Parches de ojos medicube PDRN y cafeína",
    "estado": "pendiente"
   }
  ],
