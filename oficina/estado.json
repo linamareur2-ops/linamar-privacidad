@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-06 07:16",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-06 08:38",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {},
  "en_cola": 40,
  "pendientes_aprobar": 40,
@@ -13,13 +18,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-06",
-   "hora": "08:30",
-   "red": "facebook",
-   "nombre": "Bosch Abrebotellas",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-06",
    "hora": "08:40",
@@ -81,6 +79,13 @@
    "hora": "12:40",
    "red": "instagram",
    "nombre": "Skechers Uno Stand On Air ZapatillasHombre",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-06",
+   "hora": "13:30",
+   "red": "facebook",
+   "nombre": "Dreo Calefactor Bajo Consumo Cerámico",
    "estado": "pendiente"
   }
  ],
