@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-06 21:13",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-06 21:14",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
   "facebook": 16,
-  "instagram": 15
+  "instagram": 16
  },
- "en_cola": 49,
- "pendientes_aprobar": 49,
+ "en_cola": 48,
+ "pendientes_aprobar": 48,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,11 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "17:55",
-   "red": "instagram",
-   "nombre": "Glow Wholesale Elvie"
-  },
-  {
    "hora": "18:15",
    "red": "facebook",
    "nombre": "CRZ YOGA Butterluxe leggings"
@@ -131,6 +121,11 @@
   {
    "hora": "20:15",
    "red": "facebook",
+   "nombre": "Neutrogena Makeup Remover Wipes"
+  },
+  {
+   "hora": "20:25",
+   "red": "instagram",
    "nombre": "Neutrogena Makeup Remover Wipes"
   }
  ]
