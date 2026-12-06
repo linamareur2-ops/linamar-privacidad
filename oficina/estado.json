@@ -1,18 +1,14 @@
 {
  "actualizado": "2026-12-06 11:15",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 2
+  "facebook": 3,
+  "instagram": 3
  },
- "en_cola": 36,
- "pendientes_aprobar": 36,
- "errores_hoy": 2,
+ "en_cola": 34,
+ "pendientes_aprobar": 34,
+ "errores_hoy": 0,
  "redes": {
   "facebook": true,
   "instagram": true,
@@ -98,9 +94,29 @@
    "nombre": "Bosch Abrebotellas"
   },
   {
+   "hora": "08:40",
+   "red": "instagram",
+   "nombre": "Bosch Abrebotellas"
+  },
+  {
    "hora": "09:30",
    "red": "facebook",
    "nombre": "Mascarilla medicube Jelly Gel"
+  },
+  {
+   "hora": "09:40",
+   "red": "instagram",
+   "nombre": "Mascarilla medicube Jelly Gel"
+  },
+  {
+   "hora": "10:30",
+   "red": "facebook",
+   "nombre": "Secador con difusor Cecotec verde oliva"
+  },
+  {
+   "hora": "10:40",
+   "red": "instagram",
+   "nombre": "Secador con difusor Cecotec verde oliva"
   }
  ]
 }
