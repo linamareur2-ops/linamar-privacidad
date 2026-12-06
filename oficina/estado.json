@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-06 10:13",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-06 10:14",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 1
+  "facebook": 2
  },
- "en_cola": 39,
- "pendientes_aprobar": 39,
- "errores_hoy": 0,
+ "en_cola": 36,
+ "pendientes_aprobar": 36,
+ "errores_hoy": 2,
  "redes": {
   "facebook": true,
   "instagram": true,
@@ -96,6 +91,11 @@
    "hora": "08:30",
    "red": "facebook",
    "nombre": "Bosch Abrebotellas"
+  },
+  {
+   "hora": "09:30",
+   "red": "facebook",
+   "nombre": "Mascarilla medicube Jelly Gel"
   }
  ]
 }
