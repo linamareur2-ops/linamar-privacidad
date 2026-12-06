@@ -1,13 +1,15 @@
 {
- "actualizado": "2026-12-06 23:09",
- "trabajando": [],
- "accion": "Turno terminado",
- "publicados_hoy": {
-  "facebook": 19,
-  "instagram": 19
- },
- "en_cola": 42,
- "pendientes_aprobar": 42,
+ "actualizado": "2026-12-07 00:06",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "publicados_hoy": {},
+ "en_cola": 40,
+ "pendientes_aprobar": 40,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -16,20 +18,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-06",
-   "hora": "23:15",
-   "red": "facebook",
-   "nombre": "Sol de Janeiro Sol & Go mini mist set",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "23:25",
-   "red": "instagram",
-   "nombre": "Sol de Janeiro Sol & Go mini mist set",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-07",
    "hora": "08:30",
@@ -85,48 +73,21 @@
    "red": "instagram",
    "nombre": "Proyector portátil 4K con wifi",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "12:30",
+   "red": "facebook",
+   "nombre": "Regletas Enchufes con USB",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "12:40",
+   "red": "instagram",
+   "nombre": "Regletas Enchufes con USB",
+   "estado": "pendiente"
   }
  ],
- "ultimos": [
-  {
-   "hora": "20:15",
-   "red": "facebook",
-   "nombre": "Neutrogena Makeup Remover Wipes"
-  },
-  {
-   "hora": "20:25",
-   "red": "instagram",
-   "nombre": "Neutrogena Makeup Remover Wipes"
-  },
-  {
-   "hora": "21:15",
-   "red": "facebook",
-   "nombre": "SHPAVVER Head Shavers for Bald Men: 5-in-1 IP"
-  },
-  {
-   "hora": "21:25",
-   "red": "instagram",
-   "nombre": "SHPAVVER Head Shavers for Bald Men: 5-in-1 IP"
-  },
-  {
-   "hora": "21:45",
-   "red": "facebook",
-   "nombre": "XIAOMI Redmi Watch 6 Lite"
-  },
-  {
-   "hora": "21:55",
-   "red": "instagram",
-   "nombre": "XIAOMI Redmi Watch 6 Lite"
-  },
-  {
-   "hora": "22:15",
-   "red": "facebook",
-   "nombre": "Owala FreeSip Stainless Steel Water Bottle 32"
-  },
-  {
-   "hora": "22:25",
-   "red": "instagram",
-   "nombre": "Owala FreeSip Stainless Steel Water Bottle 32"
-  }
- ]
+ "ultimos": []
 }
