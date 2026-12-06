@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-06 18:10",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-06 18:20",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 10,
-  "instagram": 10
+  "facebook": 12,
+  "instagram": 12
  },
- "en_cola": 20,
- "pendientes_aprobar": 20,
+ "en_cola": 56,
+ "pendientes_aprobar": 56,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -21,13 +16,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-06",
-   "hora": "18:15",
-   "red": "facebook",
-   "nombre": "CRZ YOGA Butterluxe leggings",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-06",
    "hora": "18:25",
@@ -90,29 +78,16 @@
    "red": "instagram",
    "nombre": "SHPAVVER Head Shavers for Bald Men: 5-in-1 IP",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-06",
+   "hora": "21:45",
+   "red": "facebook",
+   "nombre": "XIAOMI Redmi Watch 6 Lite",
+   "estado": "pendiente"
   }
  ],
  "ultimos": [
-  {
-   "hora": "14:15",
-   "red": "facebook",
-   "nombre": "Totatuit Women's Long Sleeve Zip Up Ribbed Kn"
-  },
-  {
-   "hora": "14:25",
-   "red": "instagram",
-   "nombre": "Totatuit Women's Long Sleeve Zip Up Ribbed Kn"
-  },
-  {
-   "hora": "15:15",
-   "red": "facebook",
-   "nombre": "ANRABESS Women's Short Sleeve Oversized Polo "
-  },
-  {
-   "hora": "15:25",
-   "red": "instagram",
-   "nombre": "ANRABESS Women's Short Sleeve Oversized Polo "
-  },
   {
    "hora": "15:45",
    "red": "facebook",
@@ -132,6 +107,26 @@
    "hora": "16:25",
    "red": "instagram",
    "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
+  },
+  {
+   "hora": "17:15",
+   "red": "facebook",
+   "nombre": "Burt's Bees 100% Natural Moisturizing Lip Bal"
+  },
+  {
+   "hora": "17:25",
+   "red": "instagram",
+   "nombre": "Burt's Bees 100% Natural Moisturizing Lip Bal"
+  },
+  {
+   "hora": "17:45",
+   "red": "facebook",
+   "nombre": "Glow Wholesale Elvie"
+  },
+  {
+   "hora": "17:55",
+   "red": "instagram",
+   "nombre": "Glow Wholesale Elvie"
   }
  ]
 }
