@@ -1,18 +1,13 @@
 {
  "actualizado": "2026-12-06 17:09",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 9,
-  "instagram": 9
+  "facebook": 10,
+  "instagram": 10
  },
- "en_cola": 22,
- "pendientes_aprobar": 22,
+ "en_cola": 20,
+ "pendientes_aprobar": 20,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,16 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "13:30",
-   "red": "facebook",
-   "nombre": "Dreo Calefactor Bajo Consumo Cerámico"
-  },
-  {
-   "hora": "13:40",
-   "red": "instagram",
-   "nombre": "Dreo Calefactor Bajo Consumo Cerámico"
-  },
-  {
    "hora": "14:15",
    "red": "facebook",
    "nombre": "Totatuit Women's Long Sleeve Zip Up Ribbed Kn"
@@ -132,6 +117,16 @@
    "hora": "15:55",
    "red": "instagram",
    "nombre": "Parches de ojos BIODANCE con colágeno"
+  },
+  {
+   "hora": "16:15",
+   "red": "facebook",
+   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
+  },
+  {
+   "hora": "16:25",
+   "red": "instagram",
+   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
   }
  ]
 }
