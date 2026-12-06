@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-06 22:11",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-06 22:32",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 16,
-  "instagram": 16
+  "facebook": 18,
+  "instagram": 18
  },
- "en_cola": 48,
- "pendientes_aprobar": 48,
+ "en_cola": 44,
+ "pendientes_aprobar": 44,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -21,20 +16,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-06",
-   "hora": "22:15",
-   "red": "facebook",
-   "nombre": "Owala FreeSip Stainless Steel Water Bottle 32",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-06",
-   "hora": "22:25",
-   "red": "instagram",
-   "nombre": "Owala FreeSip Stainless Steel Water Bottle 32",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-06",
    "hora": "23:15",
@@ -90,29 +71,23 @@
    "red": "instagram",
    "nombre": "Calvin Klein Colección TWISTED BEZEL SOLITAIR",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "11:30",
+   "red": "facebook",
+   "nombre": "Proyector portátil 4K con wifi",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "11:40",
+   "red": "instagram",
+   "nombre": "Proyector portátil 4K con wifi",
+   "estado": "pendiente"
   }
  ],
  "ultimos": [
-  {
-   "hora": "18:15",
-   "red": "facebook",
-   "nombre": "CRZ YOGA Butterluxe leggings"
-  },
-  {
-   "hora": "18:25",
-   "red": "instagram",
-   "nombre": "CRZ YOGA Butterluxe leggings"
-  },
-  {
-   "hora": "19:15",
-   "red": "facebook",
-   "nombre": "HydroJug Traveler 40oz"
-  },
-  {
-   "hora": "19:25",
-   "red": "instagram",
-   "nombre": "HydroJug Traveler 40oz"
-  },
   {
    "hora": "19:45",
    "red": "facebook",
@@ -132,6 +107,26 @@
    "hora": "20:25",
    "red": "instagram",
    "nombre": "Neutrogena Makeup Remover Wipes"
+  },
+  {
+   "hora": "21:15",
+   "red": "facebook",
+   "nombre": "SHPAVVER Head Shavers for Bald Men: 5-in-1 IP"
+  },
+  {
+   "hora": "21:25",
+   "red": "instagram",
+   "nombre": "SHPAVVER Head Shavers for Bald Men: 5-in-1 IP"
+  },
+  {
+   "hora": "21:45",
+   "red": "facebook",
+   "nombre": "XIAOMI Redmi Watch 6 Lite"
+  },
+  {
+   "hora": "21:55",
+   "red": "instagram",
+   "nombre": "XIAOMI Redmi Watch 6 Lite"
   }
  ]
 }
