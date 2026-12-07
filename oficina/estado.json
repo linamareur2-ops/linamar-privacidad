@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-07 22:21",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-07 22:42",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 16,
-  "instagram": 16
+  "facebook": 19,
+  "instagram": 18
  },
- "en_cola": 48,
- "pendientes_aprobar": 48,
+ "en_cola": 43,
+ "pendientes_aprobar": 43,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -21,13 +16,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-07",
-   "hora": "22:25",
-   "red": "instagram",
-   "nombre": "Scalloped trim cropped sweater",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-07",
    "hora": "23:15",
@@ -90,34 +78,16 @@
    "red": "facebook",
    "nombre": "Skechers Bobs Squad Chaos",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "11:40",
+   "red": "instagram",
+   "nombre": "Skechers Bobs Squad Chaos",
+   "estado": "pendiente"
   }
  ],
  "ultimos": [
-  {
-   "hora": "18:15",
-   "red": "facebook",
-   "nombre": "YETI Rambler 20 oz Stainless Steel Vacuum Ins"
-  },
-  {
-   "hora": "18:25",
-   "red": "instagram",
-   "nombre": "YETI Rambler 20 oz Stainless Steel Vacuum Ins"
-  },
-  {
-   "hora": "19:15",
-   "red": "facebook",
-   "nombre": "YETI Rambler 20 oz tumbler"
-  },
-  {
-   "hora": "19:25",
-   "red": "instagram",
-   "nombre": "YETI Rambler 20 oz tumbler"
-  },
-  {
-   "hora": "19:45",
-   "red": "facebook",
-   "nombre": "Velmadora Serum Pestañas"
-  },
   {
    "hora": "19:55",
    "red": "instagram",
@@ -132,6 +102,31 @@
    "hora": "20:25",
    "red": "instagram",
    "nombre": "Kindle Paperwhite Signature Edition"
+  },
+  {
+   "hora": "21:15",
+   "red": "facebook",
+   "nombre": "Cropped open-front cardigan"
+  },
+  {
+   "hora": "21:25",
+   "red": "instagram",
+   "nombre": "Cropped open-front cardigan"
+  },
+  {
+   "hora": "21:45",
+   "red": "facebook",
+   "nombre": "Colorete NYX Buttermelt"
+  },
+  {
+   "hora": "21:55",
+   "red": "instagram",
+   "nombre": "Colorete NYX Buttermelt"
+  },
+  {
+   "hora": "22:15",
+   "red": "facebook",
+   "nombre": "Scalloped trim cropped sweater"
   }
  ]
 }
