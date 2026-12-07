@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-07 06:40",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-07 09:03",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {},
  "en_cola": 40,
  "pendientes_aprobar": 40,
@@ -13,20 +18,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-07",
-   "hora": "08:30",
-   "red": "facebook",
-   "nombre": "Parches de ojos medicube PDRN y cafeína",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "08:40",
-   "red": "instagram",
-   "nombre": "Parches de ojos medicube PDRN y cafeína",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-07",
    "hora": "09:30",
@@ -81,6 +72,20 @@
    "hora": "12:40",
    "red": "instagram",
    "nombre": "Regletas Enchufes con USB",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "13:30",
+   "red": "facebook",
+   "nombre": "The Fruit Company Gelato Parfum Velvet Vanill",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "13:40",
+   "red": "instagram",
+   "nombre": "The Fruit Company Gelato Parfum Velvet Vanill",
    "estado": "pendiente"
   }
  ],
