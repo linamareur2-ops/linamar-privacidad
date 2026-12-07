@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-07 10:46",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-07 10:47",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 1,
-  "instagram": 1
+  "facebook": 3,
+  "instagram": 3
  },
- "en_cola": 38,
- "pendientes_aprobar": 38,
+ "en_cola": 34,
+ "pendientes_aprobar": 34,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -102,6 +97,26 @@
    "hora": "08:40",
    "red": "instagram",
    "nombre": "Parches de ojos medicube PDRN y cafeína"
+  },
+  {
+   "hora": "09:30",
+   "red": "facebook",
+   "nombre": "Corrector de ojeras Maybelline Instant Anti-A"
+  },
+  {
+   "hora": "09:40",
+   "red": "instagram",
+   "nombre": "Corrector de ojeras Maybelline Instant Anti-A"
+  },
+  {
+   "hora": "10:30",
+   "red": "facebook",
+   "nombre": "Calvin Klein Colección TWISTED BEZEL SOLITAIR"
+  },
+  {
+   "hora": "10:40",
+   "red": "instagram",
+   "nombre": "Calvin Klein Colección TWISTED BEZEL SOLITAIR"
   }
  ]
 }
