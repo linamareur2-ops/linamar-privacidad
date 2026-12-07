@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-07 20:51",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-07 20:52",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 13,
-  "instagram": 13
+  "facebook": 16,
+  "instagram": 16
  },
- "en_cola": 54,
- "pendientes_aprobar": 54,
+ "en_cola": 48,
+ "pendientes_aprobar": 48,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,36 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "16:15",
-   "red": "facebook",
-   "nombre": "Large Feather Flower Brooch Pin for Women Men"
-  },
-  {
-   "hora": "16:25",
-   "red": "instagram",
-   "nombre": "Large Feather Flower Brooch Pin for Women Men"
-  },
-  {
-   "hora": "17:15",
-   "red": "facebook",
-   "nombre": "Carhartt Men's Iconic A18 Watch Cap Beanie"
-  },
-  {
-   "hora": "17:25",
-   "red": "instagram",
-   "nombre": "Carhartt Men's Iconic A18 Watch Cap Beanie"
-  },
-  {
-   "hora": "17:45",
-   "red": "facebook",
-   "nombre": "Kit mini medicube PDRN Glow (5 pasos)"
-  },
-  {
-   "hora": "17:55",
-   "red": "instagram",
-   "nombre": "Kit mini medicube PDRN Glow (5 pasos)"
-  },
-  {
    "hora": "18:15",
    "red": "facebook",
    "nombre": "YETI Rambler 20 oz Stainless Steel Vacuum Ins"
@@ -132,6 +97,36 @@
    "hora": "18:25",
    "red": "instagram",
    "nombre": "YETI Rambler 20 oz Stainless Steel Vacuum Ins"
+  },
+  {
+   "hora": "19:15",
+   "red": "facebook",
+   "nombre": "YETI Rambler 20 oz tumbler"
+  },
+  {
+   "hora": "19:25",
+   "red": "instagram",
+   "nombre": "YETI Rambler 20 oz tumbler"
+  },
+  {
+   "hora": "19:45",
+   "red": "facebook",
+   "nombre": "Velmadora Serum Pestañas"
+  },
+  {
+   "hora": "19:55",
+   "red": "instagram",
+   "nombre": "Velmadora Serum Pestañas"
+  },
+  {
+   "hora": "20:15",
+   "red": "facebook",
+   "nombre": "Kindle Paperwhite Signature Edition"
+  },
+  {
+   "hora": "20:25",
+   "red": "instagram",
+   "nombre": "Kindle Paperwhite Signature Edition"
   }
  ]
 }
