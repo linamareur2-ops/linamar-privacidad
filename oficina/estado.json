@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-07 16:32",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-07 18:25",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {
   "facebook": 10,
   "instagram": 10
@@ -16,41 +21,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-07",
-   "hora": "17:15",
-   "red": "facebook",
-   "nombre": "Carhartt Men's Iconic A18 Watch Cap Beanie",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "17:25",
-   "red": "instagram",
-   "nombre": "Carhartt Men's Iconic A18 Watch Cap Beanie",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "17:45",
-   "red": "facebook",
-   "nombre": "Kit mini medicube PDRN Glow (5 pasos)",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "17:55",
-   "red": "instagram",
-   "nombre": "Kit mini medicube PDRN Glow (5 pasos)",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "18:15",
-   "red": "facebook",
-   "nombre": "YETI Rambler 20 oz Stainless Steel Vacuum Ins",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-07",
    "hora": "18:25",
@@ -84,6 +54,41 @@
    "hora": "19:55",
    "red": "instagram",
    "nombre": "Velmadora Serum Pestañas",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "20:15",
+   "red": "facebook",
+   "nombre": "Kindle Paperwhite Signature Edition",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "20:25",
+   "red": "instagram",
+   "nombre": "Kindle Paperwhite Signature Edition",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "21:15",
+   "red": "facebook",
+   "nombre": "Cropped open-front cardigan",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "21:25",
+   "red": "instagram",
+   "nombre": "Cropped open-front cardigan",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "21:45",
+   "red": "facebook",
+   "nombre": "Colorete NYX Buttermelt",
    "estado": "pendiente"
   }
  ],
