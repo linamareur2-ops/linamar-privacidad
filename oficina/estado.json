@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-07 18:25",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-07 18:30",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 10,
-  "instagram": 10
+  "facebook": 13,
+  "instagram": 13
  },
- "en_cola": 20,
- "pendientes_aprobar": 20,
+ "en_cola": 54,
+ "pendientes_aprobar": 54,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -21,13 +16,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-07",
-   "hora": "18:25",
-   "red": "instagram",
-   "nombre": "YETI Rambler 20 oz Stainless Steel Vacuum Ins",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-07",
    "hora": "19:15",
@@ -90,39 +78,16 @@
    "red": "facebook",
    "nombre": "Colorete NYX Buttermelt",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "21:55",
+   "red": "instagram",
+   "nombre": "Colorete NYX Buttermelt",
+   "estado": "pendiente"
   }
  ],
  "ultimos": [
-  {
-   "hora": "14:15",
-   "red": "facebook",
-   "nombre": "Kitsch Satin Pillowcase with Zipper"
-  },
-  {
-   "hora": "14:25",
-   "red": "instagram",
-   "nombre": "Kitsch Satin Pillowcase with Zipper"
-  },
-  {
-   "hora": "15:15",
-   "red": "facebook",
-   "nombre": "PRETTYGARDEN Women's 2 Piece Outfits Short Sl"
-  },
-  {
-   "hora": "15:25",
-   "red": "instagram",
-   "nombre": "PRETTYGARDEN Women's 2 Piece Outfits Short Sl"
-  },
-  {
-   "hora": "15:45",
-   "red": "facebook",
-   "nombre": "Mochila de cabina para Ryanair 40x30x20"
-  },
-  {
-   "hora": "15:55",
-   "red": "instagram",
-   "nombre": "Mochila de cabina para Ryanair 40x30x20"
-  },
   {
    "hora": "16:15",
    "red": "facebook",
@@ -132,6 +97,36 @@
    "hora": "16:25",
    "red": "instagram",
    "nombre": "Large Feather Flower Brooch Pin for Women Men"
+  },
+  {
+   "hora": "17:15",
+   "red": "facebook",
+   "nombre": "Carhartt Men's Iconic A18 Watch Cap Beanie"
+  },
+  {
+   "hora": "17:25",
+   "red": "instagram",
+   "nombre": "Carhartt Men's Iconic A18 Watch Cap Beanie"
+  },
+  {
+   "hora": "17:45",
+   "red": "facebook",
+   "nombre": "Kit mini medicube PDRN Glow (5 pasos)"
+  },
+  {
+   "hora": "17:55",
+   "red": "instagram",
+   "nombre": "Kit mini medicube PDRN Glow (5 pasos)"
+  },
+  {
+   "hora": "18:15",
+   "red": "facebook",
+   "nombre": "YETI Rambler 20 oz Stainless Steel Vacuum Ins"
+  },
+  {
+   "hora": "18:25",
+   "red": "instagram",
+   "nombre": "YETI Rambler 20 oz Stainless Steel Vacuum Ins"
   }
  ]
 }
