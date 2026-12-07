@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-07 16:31",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-07 16:32",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 7,
-  "instagram": 7
+  "facebook": 10,
+  "instagram": 10
  },
- "en_cola": 26,
- "pendientes_aprobar": 26,
+ "en_cola": 20,
+ "pendientes_aprobar": 20,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,36 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "11:30",
-   "red": "facebook",
-   "nombre": "Proyector portátil 4K con wifi"
-  },
-  {
-   "hora": "11:40",
-   "red": "instagram",
-   "nombre": "Proyector portátil 4K con wifi"
-  },
-  {
-   "hora": "12:30",
-   "red": "facebook",
-   "nombre": "Regletas Enchufes con USB"
-  },
-  {
-   "hora": "12:40",
-   "red": "instagram",
-   "nombre": "Regletas Enchufes con USB"
-  },
-  {
-   "hora": "13:30",
-   "red": "facebook",
-   "nombre": "The Fruit Company Gelato Parfum Velvet Vanill"
-  },
-  {
-   "hora": "13:40",
-   "red": "instagram",
-   "nombre": "The Fruit Company Gelato Parfum Velvet Vanill"
-  },
-  {
    "hora": "14:15",
    "red": "facebook",
    "nombre": "Kitsch Satin Pillowcase with Zipper"
@@ -132,6 +97,36 @@
    "hora": "14:25",
    "red": "instagram",
    "nombre": "Kitsch Satin Pillowcase with Zipper"
+  },
+  {
+   "hora": "15:15",
+   "red": "facebook",
+   "nombre": "PRETTYGARDEN Women's 2 Piece Outfits Short Sl"
+  },
+  {
+   "hora": "15:25",
+   "red": "instagram",
+   "nombre": "PRETTYGARDEN Women's 2 Piece Outfits Short Sl"
+  },
+  {
+   "hora": "15:45",
+   "red": "facebook",
+   "nombre": "Mochila de cabina para Ryanair 40x30x20"
+  },
+  {
+   "hora": "15:55",
+   "red": "instagram",
+   "nombre": "Mochila de cabina para Ryanair 40x30x20"
+  },
+  {
+   "hora": "16:15",
+   "red": "facebook",
+   "nombre": "Large Feather Flower Brooch Pin for Women Men"
+  },
+  {
+   "hora": "16:25",
+   "red": "instagram",
+   "nombre": "Large Feather Flower Brooch Pin for Women Men"
   }
  ]
 }
