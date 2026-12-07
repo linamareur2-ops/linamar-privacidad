@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-07 18:30",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-07 20:51",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {
   "facebook": 13,
   "instagram": 13
@@ -16,48 +21,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-07",
-   "hora": "19:15",
-   "red": "facebook",
-   "nombre": "YETI Rambler 20 oz tumbler",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "19:25",
-   "red": "instagram",
-   "nombre": "YETI Rambler 20 oz tumbler",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "19:45",
-   "red": "facebook",
-   "nombre": "Velmadora Serum Pestañas",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "19:55",
-   "red": "instagram",
-   "nombre": "Velmadora Serum Pestañas",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "20:15",
-   "red": "facebook",
-   "nombre": "Kindle Paperwhite Signature Edition",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "20:25",
-   "red": "instagram",
-   "nombre": "Kindle Paperwhite Signature Edition",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-07",
    "hora": "21:15",
@@ -84,6 +47,48 @@
    "hora": "21:55",
    "red": "instagram",
    "nombre": "Colorete NYX Buttermelt",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "22:15",
+   "red": "facebook",
+   "nombre": "Scalloped trim cropped sweater",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "22:25",
+   "red": "instagram",
+   "nombre": "Scalloped trim cropped sweater",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "23:15",
+   "red": "facebook",
+   "nombre": "for Airpods Pro 3 Case Cover with Magnetic Lo",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "23:25",
+   "red": "instagram",
+   "nombre": "for Airpods Pro 3 Case Cover with Magnetic Lo",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "08:30",
+   "red": "facebook",
+   "nombre": "Sérum L'Oréal Revitalift Filler PDRN",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "08:40",
+   "red": "instagram",
+   "nombre": "Sérum L'Oréal Revitalift Filler PDRN",
    "estado": "pendiente"
   }
  ],
