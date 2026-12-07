@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-07 20:52",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-07 22:21",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {
   "facebook": 16,
   "instagram": 16
@@ -16,41 +21,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-07",
-   "hora": "21:15",
-   "red": "facebook",
-   "nombre": "Cropped open-front cardigan",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "21:25",
-   "red": "instagram",
-   "nombre": "Cropped open-front cardigan",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "21:45",
-   "red": "facebook",
-   "nombre": "Colorete NYX Buttermelt",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "21:55",
-   "red": "instagram",
-   "nombre": "Colorete NYX Buttermelt",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-07",
-   "hora": "22:15",
-   "red": "facebook",
-   "nombre": "Scalloped trim cropped sweater",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-07",
    "hora": "22:25",
@@ -84,6 +54,41 @@
    "hora": "08:40",
    "red": "instagram",
    "nombre": "Sérum L'Oréal Revitalift Filler PDRN",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "09:30",
+   "red": "facebook",
+   "nombre": "medicube Collagen Jelly Cream",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "09:40",
+   "red": "instagram",
+   "nombre": "medicube Collagen Jelly Cream",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "10:30",
+   "red": "facebook",
+   "nombre": "Sérum en spray d'alba Trufa Blanca",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "10:40",
+   "red": "instagram",
+   "nombre": "Sérum en spray d'alba Trufa Blanca",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "11:30",
+   "red": "facebook",
+   "nombre": "Skechers Bobs Squad Chaos",
    "estado": "pendiente"
   }
  ],
