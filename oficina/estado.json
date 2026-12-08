@@ -1,11 +1,13 @@
 {
- "actualizado": "2026-12-07 23:27",
- "trabajando": [],
- "accion": "Turno terminado",
- "publicados_hoy": {
-  "facebook": 20,
-  "instagram": 20
- },
+ "actualizado": "2026-12-08 01:14",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "publicados_hoy": {},
  "en_cola": 40,
  "pendientes_aprobar": 40,
  "errores_hoy": 0,
@@ -87,46 +89,5 @@
    "estado": "pendiente"
   }
  ],
- "ultimos": [
-  {
-   "hora": "21:15",
-   "red": "facebook",
-   "nombre": "Cropped open-front cardigan"
-  },
-  {
-   "hora": "21:25",
-   "red": "instagram",
-   "nombre": "Cropped open-front cardigan"
-  },
-  {
-   "hora": "21:45",
-   "red": "facebook",
-   "nombre": "Colorete NYX Buttermelt"
-  },
-  {
-   "hora": "21:55",
-   "red": "instagram",
-   "nombre": "Colorete NYX Buttermelt"
-  },
-  {
-   "hora": "22:15",
-   "red": "facebook",
-   "nombre": "Scalloped trim cropped sweater"
-  },
-  {
-   "hora": "22:25",
-   "red": "instagram",
-   "nombre": "Scalloped trim cropped sweater"
-  },
-  {
-   "hora": "23:15",
-   "red": "facebook",
-   "nombre": "for Airpods Pro 3 Case Cover with Magnetic Lo"
-  },
-  {
-   "hora": "23:25",
-   "red": "instagram",
-   "nombre": "for Airpods Pro 3 Case Cover with Magnetic Lo"
-  }
- ]
+ "ultimos": []
 }
