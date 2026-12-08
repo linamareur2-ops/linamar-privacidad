@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-08 19:10",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-08 19:17",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 11,
-  "instagram": 11
+  "facebook": 13,
+  "instagram": 13
  },
- "en_cola": 18,
- "pendientes_aprobar": 18,
+ "en_cola": 54,
+ "pendientes_aprobar": 54,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -21,13 +16,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-08",
-   "hora": "19:15",
-   "red": "facebook",
-   "nombre": "QHOHQ for iPhone 18 Pro Screen Protector",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-08",
    "hora": "19:25",
@@ -90,29 +78,16 @@
    "red": "instagram",
    "nombre": "Organizador de bolso Tous Lindsay",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "22:15",
+   "red": "facebook",
+   "nombre": "Legendary Whitetails Mens Flannel Long Sleeve",
+   "estado": "pendiente"
   }
  ],
  "ultimos": [
-  {
-   "hora": "15:15",
-   "red": "facebook",
-   "nombre": "ANRABESS Women's Short Sleeve Oversized Polo "
-  },
-  {
-   "hora": "15:25",
-   "red": "instagram",
-   "nombre": "ANRABESS Women's Short Sleeve Oversized Polo "
-  },
-  {
-   "hora": "15:45",
-   "red": "facebook",
-   "nombre": "OTOTO Sir Peels A-Lot"
-  },
-  {
-   "hora": "15:55",
-   "red": "instagram",
-   "nombre": "OTOTO Sir Peels A-Lot"
-  },
   {
    "hora": "16:15",
    "red": "facebook",
@@ -132,6 +107,26 @@
    "hora": "17:25",
    "red": "instagram",
    "nombre": "Oval huggie drop earrings"
+  },
+  {
+   "hora": "17:45",
+   "red": "facebook",
+   "nombre": "Rosa eterna real para regalar"
+  },
+  {
+   "hora": "17:55",
+   "red": "instagram",
+   "nombre": "Rosa eterna real para regalar"
+  },
+  {
+   "hora": "18:15",
+   "red": "facebook",
+   "nombre": "Fullstar veggie chopper"
+  },
+  {
+   "hora": "18:25",
+   "red": "instagram",
+   "nombre": "Fullstar veggie chopper"
   }
  ]
 }
