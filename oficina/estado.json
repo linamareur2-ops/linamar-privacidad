@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-08 13:25",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-08 13:26",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 4,
-  "instagram": 4
+  "facebook": 5,
+  "instagram": 5
  },
- "en_cola": 32,
- "pendientes_aprobar": 32,
+ "en_cola": 30,
+ "pendientes_aprobar": 30,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,16 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "08:30",
-   "red": "facebook",
-   "nombre": "Sérum L'Oréal Revitalift Filler PDRN"
-  },
-  {
-   "hora": "08:40",
-   "red": "instagram",
-   "nombre": "Sérum L'Oréal Revitalift Filler PDRN"
-  },
-  {
    "hora": "09:30",
    "red": "facebook",
    "nombre": "medicube Collagen Jelly Cream"
@@ -132,6 +117,16 @@
    "hora": "11:40",
    "red": "instagram",
    "nombre": "Skechers Bobs Squad Chaos"
+  },
+  {
+   "hora": "12:30",
+   "red": "facebook",
+   "nombre": "Dreamlover Gomas de Pelo Negras"
+  },
+  {
+   "hora": "12:40",
+   "red": "instagram",
+   "nombre": "Dreamlover Gomas de Pelo Negras"
   }
  ]
 }
