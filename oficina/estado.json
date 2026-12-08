@@ -1,19 +1,14 @@
 {
- "actualizado": "2026-12-08 23:18",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-08 23:19",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 18,
-  "instagram": 17
+  "facebook": 20,
+  "instagram": 19
  },
- "en_cola": 44,
- "pendientes_aprobar": 44,
- "errores_hoy": 1,
+ "en_cola": 41,
+ "pendientes_aprobar": 41,
+ "errores_hoy": 0,
  "redes": {
   "facebook": true,
   "instagram": true,
@@ -94,26 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "19:25",
-   "red": "instagram",
-   "nombre": "QHOHQ for iPhone 18 Pro Screen Protector"
-  },
-  {
-   "hora": "19:45",
-   "red": "facebook",
-   "nombre": "Reloj Inteligente Hombre"
-  },
-  {
-   "hora": "19:55",
-   "red": "instagram",
-   "nombre": "Reloj Inteligente Hombre"
-  },
-  {
-   "hora": "20:15",
-   "red": "facebook",
-   "nombre": "Burt's Bees Pink Edit lip gift set"
-  },
-  {
    "hora": "20:25",
    "red": "instagram",
    "nombre": "Burt's Bees Pink Edit lip gift set"
@@ -132,6 +107,26 @@
    "hora": "21:45",
    "red": "facebook",
    "nombre": "Organizador de bolso Tous Lindsay"
+  },
+  {
+   "hora": "21:55",
+   "red": "instagram",
+   "nombre": "Organizador de bolso Tous Lindsay"
+  },
+  {
+   "hora": "22:15",
+   "red": "facebook",
+   "nombre": "Legendary Whitetails Mens Flannel Long Sleeve"
+  },
+  {
+   "hora": "22:25",
+   "red": "instagram",
+   "nombre": "Legendary Whitetails Mens Flannel Long Sleeve"
+  },
+  {
+   "hora": "23:15",
+   "red": "facebook",
+   "nombre": "Apple iPad 11-inch"
   }
  ]
 }
