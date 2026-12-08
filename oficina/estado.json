@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-08 15:36",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-08 15:37",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 5,
-  "instagram": 5
+  "facebook": 8,
+  "instagram": 8
  },
- "en_cola": 30,
- "pendientes_aprobar": 30,
+ "en_cola": 24,
+ "pendientes_aprobar": 24,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,36 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "09:30",
-   "red": "facebook",
-   "nombre": "medicube Collagen Jelly Cream"
-  },
-  {
-   "hora": "09:40",
-   "red": "instagram",
-   "nombre": "medicube Collagen Jelly Cream"
-  },
-  {
-   "hora": "10:30",
-   "red": "facebook",
-   "nombre": "Sérum en spray d'alba Trufa Blanca"
-  },
-  {
-   "hora": "10:40",
-   "red": "instagram",
-   "nombre": "Sérum en spray d'alba Trufa Blanca"
-  },
-  {
-   "hora": "11:30",
-   "red": "facebook",
-   "nombre": "Skechers Bobs Squad Chaos"
-  },
-  {
-   "hora": "11:40",
-   "red": "instagram",
-   "nombre": "Skechers Bobs Squad Chaos"
-  },
-  {
    "hora": "12:30",
    "red": "facebook",
    "nombre": "Dreamlover Gomas de Pelo Negras"
@@ -132,6 +97,36 @@
    "hora": "12:40",
    "red": "instagram",
    "nombre": "Dreamlover Gomas de Pelo Negras"
+  },
+  {
+   "hora": "13:30",
+   "red": "facebook",
+   "nombre": "Cámara DJI Osmo Pocket 3"
+  },
+  {
+   "hora": "13:40",
+   "red": "instagram",
+   "nombre": "Cámara DJI Osmo Pocket 3"
+  },
+  {
+   "hora": "14:15",
+   "red": "facebook",
+   "nombre": "Totatuit Women's Long Sleeve Zip Up Ribbed Kn"
+  },
+  {
+   "hora": "14:25",
+   "red": "instagram",
+   "nombre": "Totatuit Women's Long Sleeve Zip Up Ribbed Kn"
+  },
+  {
+   "hora": "15:15",
+   "red": "facebook",
+   "nombre": "ANRABESS Women's Short Sleeve Oversized Polo "
+  },
+  {
+   "hora": "15:25",
+   "red": "instagram",
+   "nombre": "ANRABESS Women's Short Sleeve Oversized Polo "
   }
  ]
 }
