@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-08 20:27",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-08 20:28",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 13,
-  "instagram": 13
+  "facebook": 16,
+  "instagram": 16
  },
- "en_cola": 54,
- "pendientes_aprobar": 54,
+ "en_cola": 48,
+ "pendientes_aprobar": 48,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,36 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "16:15",
-   "red": "facebook",
-   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
-  },
-  {
-   "hora": "16:25",
-   "red": "instagram",
-   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
-  },
-  {
-   "hora": "17:15",
-   "red": "facebook",
-   "nombre": "Oval huggie drop earrings"
-  },
-  {
-   "hora": "17:25",
-   "red": "instagram",
-   "nombre": "Oval huggie drop earrings"
-  },
-  {
-   "hora": "17:45",
-   "red": "facebook",
-   "nombre": "Rosa eterna real para regalar"
-  },
-  {
-   "hora": "17:55",
-   "red": "instagram",
-   "nombre": "Rosa eterna real para regalar"
-  },
-  {
    "hora": "18:15",
    "red": "facebook",
    "nombre": "Fullstar veggie chopper"
@@ -132,6 +97,36 @@
    "hora": "18:25",
    "red": "instagram",
    "nombre": "Fullstar veggie chopper"
+  },
+  {
+   "hora": "19:15",
+   "red": "facebook",
+   "nombre": "QHOHQ for iPhone 18 Pro Screen Protector"
+  },
+  {
+   "hora": "19:25",
+   "red": "instagram",
+   "nombre": "QHOHQ for iPhone 18 Pro Screen Protector"
+  },
+  {
+   "hora": "19:45",
+   "red": "facebook",
+   "nombre": "Reloj Inteligente Hombre"
+  },
+  {
+   "hora": "19:55",
+   "red": "instagram",
+   "nombre": "Reloj Inteligente Hombre"
+  },
+  {
+   "hora": "20:15",
+   "red": "facebook",
+   "nombre": "Burt's Bees Pink Edit lip gift set"
+  },
+  {
+   "hora": "20:25",
+   "red": "instagram",
+   "nombre": "Burt's Bees Pink Edit lip gift set"
   }
  ]
 }
