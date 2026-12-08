@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-08 19:17",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-08 20:27",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {
   "facebook": 13,
   "instagram": 13
@@ -16,41 +21,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-08",
-   "hora": "19:25",
-   "red": "instagram",
-   "nombre": "QHOHQ for iPhone 18 Pro Screen Protector",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "19:45",
-   "red": "facebook",
-   "nombre": "Reloj Inteligente Hombre",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "19:55",
-   "red": "instagram",
-   "nombre": "Reloj Inteligente Hombre",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "20:15",
-   "red": "facebook",
-   "nombre": "Burt's Bees Pink Edit lip gift set",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "20:25",
-   "red": "instagram",
-   "nombre": "Burt's Bees Pink Edit lip gift set",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-08",
    "hora": "21:15",
@@ -84,6 +54,41 @@
    "hora": "22:15",
    "red": "facebook",
    "nombre": "Legendary Whitetails Mens Flannel Long Sleeve",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "22:25",
+   "red": "instagram",
+   "nombre": "Legendary Whitetails Mens Flannel Long Sleeve",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "23:15",
+   "red": "facebook",
+   "nombre": "Apple iPad 11-inch",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "23:25",
+   "red": "instagram",
+   "nombre": "Apple iPad 11-inch",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "08:30",
+   "red": "facebook",
+   "nombre": "Jersey navideño de mujer con estrellas",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "08:40",
+   "red": "instagram",
+   "nombre": "Jersey navideño de mujer con estrellas",
    "estado": "pendiente"
   }
  ],
