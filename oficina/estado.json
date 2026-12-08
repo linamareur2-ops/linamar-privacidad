@@ -1,19 +1,14 @@
 {
- "actualizado": "2026-12-08 22:13",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-08 22:34",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 16,
-  "instagram": 16
+  "facebook": 18,
+  "instagram": 17
  },
- "en_cola": 48,
- "pendientes_aprobar": 48,
- "errores_hoy": 0,
+ "en_cola": 44,
+ "pendientes_aprobar": 44,
+ "errores_hoy": 1,
  "redes": {
   "facebook": true,
   "instagram": true,
@@ -21,20 +16,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-08",
-   "hora": "22:15",
-   "red": "facebook",
-   "nombre": "Legendary Whitetails Mens Flannel Long Sleeve",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-08",
-   "hora": "22:25",
-   "red": "instagram",
-   "nombre": "Legendary Whitetails Mens Flannel Long Sleeve",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-08",
    "hora": "23:15",
@@ -90,24 +71,23 @@
    "red": "instagram",
    "nombre": "SUNNYCLUE 1 Caja de 16 Aros de Acero Inoxidab",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "11:30",
+   "red": "facebook",
+   "nombre": "Utopia Bedding Juego de Sabanas 4 Piezas",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "11:40",
+   "red": "instagram",
+   "nombre": "Utopia Bedding Juego de Sabanas 4 Piezas",
+   "estado": "pendiente"
   }
  ],
  "ultimos": [
-  {
-   "hora": "18:15",
-   "red": "facebook",
-   "nombre": "Fullstar veggie chopper"
-  },
-  {
-   "hora": "18:25",
-   "red": "instagram",
-   "nombre": "Fullstar veggie chopper"
-  },
-  {
-   "hora": "19:15",
-   "red": "facebook",
-   "nombre": "QHOHQ for iPhone 18 Pro Screen Protector"
-  },
   {
    "hora": "19:25",
    "red": "instagram",
@@ -132,6 +112,21 @@
    "hora": "20:25",
    "red": "instagram",
    "nombre": "Burt's Bees Pink Edit lip gift set"
+  },
+  {
+   "hora": "21:15",
+   "red": "facebook",
+   "nombre": "JBL Go 4 mini speaker"
+  },
+  {
+   "hora": "21:25",
+   "red": "instagram",
+   "nombre": "JBL Go 4 mini speaker"
+  },
+  {
+   "hora": "21:45",
+   "red": "facebook",
+   "nombre": "Organizador de bolso Tous Lindsay"
   }
  ]
 }
