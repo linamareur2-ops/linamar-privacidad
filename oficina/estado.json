@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-09 19:03",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-09 20:29",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {
   "facebook": 13,
   "instagram": 13
@@ -16,48 +21,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-09",
-   "hora": "19:15",
-   "red": "facebook",
-   "nombre": "6 pairs huggie hoop earrings",
-   "estado": "aprobado"
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "19:25",
-   "red": "instagram",
-   "nombre": "6 pairs huggie hoop earrings",
-   "estado": "aprobado"
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "19:45",
-   "red": "facebook",
-   "nombre": "Zapatillas Skechers Graceful de mujer",
-   "estado": "aprobado"
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "19:55",
-   "red": "instagram",
-   "nombre": "Zapatillas Skechers Graceful de mujer",
-   "estado": "aprobado"
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "20:15",
-   "red": "facebook",
-   "nombre": "Ninja Nutri-Plus Personal Blender",
-   "estado": "aprobado"
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "20:25",
-   "red": "instagram",
-   "nombre": "Ninja Nutri-Plus Personal Blender",
-   "estado": "aprobado"
-  },
   {
    "fecha": "2026-12-09",
    "hora": "21:15",
@@ -85,6 +48,48 @@
    "red": "instagram",
    "nombre": "AIMIKE 6pcs Pinzas Pelo de Seccionamiento Pro",
    "estado": "aprobado"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "22:15",
+   "red": "facebook",
+   "nombre": "LANEIGE Lip Sleeping Mask",
+   "estado": "aprobado"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "22:25",
+   "red": "instagram",
+   "nombre": "LANEIGE Lip Sleeping Mask",
+   "estado": "aprobado"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "23:15",
+   "red": "facebook",
+   "nombre": "Neutrogena Makeup Remover Towelettes",
+   "estado": "aprobado"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "23:25",
+   "red": "instagram",
+   "nombre": "Neutrogena Makeup Remover Towelettes",
+   "estado": "aprobado"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "08:30",
+   "red": "facebook",
+   "nombre": "Zapatillas adidas VL Court Bold de mujer",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "08:40",
+   "red": "instagram",
+   "nombre": "Zapatillas adidas VL Court Bold de mujer",
+   "estado": "pendiente"
   }
  ],
  "ultimos": [
