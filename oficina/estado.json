@@ -1,19 +1,14 @@
 {
- "actualizado": "2026-12-09 15:10",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-09 15:12",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 5,
-  "instagram": 4
+  "facebook": 7,
+  "instagram": 7
  },
- "en_cola": 30,
+ "en_cola": 26,
  "pendientes_aprobar": 0,
- "errores_hoy": 1,
+ "errores_hoy": 0,
  "redes": {
   "facebook": true,
   "instagram": true,
@@ -94,33 +89,13 @@
  ],
  "ultimos": [
   {
-   "hora": "08:40",
-   "red": "instagram",
-   "nombre": "Jersey navideño de mujer con estrellas"
-  },
-  {
-   "hora": "09:30",
-   "red": "facebook",
-   "nombre": "Labial 3INA Lip Cloud rosa nude"
-  },
-  {
-   "hora": "09:40",
-   "red": "instagram",
-   "nombre": "Labial 3INA Lip Cloud rosa nude"
-  },
-  {
-   "hora": "10:30",
-   "red": "facebook",
-   "nombre": "SUNNYCLUE 1 Caja de 16 Aros de Acero Inoxidab"
-  },
-  {
-   "hora": "10:40",
-   "red": "instagram",
-   "nombre": "SUNNYCLUE 1 Caja de 16 Aros de Acero Inoxidab"
-  },
-  {
    "hora": "11:30",
    "red": "facebook",
+   "nombre": "Utopia Bedding Juego de Sabanas 4 Piezas"
+  },
+  {
+   "hora": "11:40",
+   "red": "instagram",
    "nombre": "Utopia Bedding Juego de Sabanas 4 Piezas"
   },
   {
@@ -132,6 +107,26 @@
    "hora": "12:40",
    "red": "instagram",
    "nombre": "Sérum celimax Retinal Shot"
+  },
+  {
+   "hora": "13:30",
+   "red": "facebook",
+   "nombre": "Zuecos Crocs forrados peluditos"
+  },
+  {
+   "hora": "13:40",
+   "red": "instagram",
+   "nombre": "Zuecos Crocs forrados peluditos"
+  },
+  {
+   "hora": "14:15",
+   "red": "facebook",
+   "nombre": "Stainless Steel Wide Band Ring Women Colorful"
+  },
+  {
+   "hora": "14:25",
+   "red": "instagram",
+   "nombre": "Stainless Steel Wide Band Ring Women Colorful"
   }
  ]
 }
