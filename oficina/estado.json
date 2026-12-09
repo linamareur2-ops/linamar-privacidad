@@ -1,19 +1,14 @@
 {
  "actualizado": "2026-12-09 12:58",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 3,
-  "instagram": 3
+  "facebook": 5,
+  "instagram": 4
  },
- "en_cola": 34,
+ "en_cola": 30,
  "pendientes_aprobar": 0,
- "errores_hoy": 0,
+ "errores_hoy": 1,
  "redes": {
   "facebook": true,
   "instagram": true,
@@ -94,11 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "08:30",
-   "red": "facebook",
-   "nombre": "Jersey navideño de mujer con estrellas"
-  },
-  {
    "hora": "08:40",
    "red": "instagram",
    "nombre": "Jersey navideño de mujer con estrellas"
@@ -122,6 +112,21 @@
    "hora": "10:40",
    "red": "instagram",
    "nombre": "SUNNYCLUE 1 Caja de 16 Aros de Acero Inoxidab"
+  },
+  {
+   "hora": "11:30",
+   "red": "facebook",
+   "nombre": "Utopia Bedding Juego de Sabanas 4 Piezas"
+  },
+  {
+   "hora": "12:30",
+   "red": "facebook",
+   "nombre": "Sérum celimax Retinal Shot"
+  },
+  {
+   "hora": "12:40",
+   "red": "instagram",
+   "nombre": "Sérum celimax Retinal Shot"
   }
  ]
 }
