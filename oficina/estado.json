@@ -1,17 +1,12 @@
 {
- "actualizado": "2026-12-09 17:00",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-09 17:02",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 7,
-  "instagram": 7
+  "facebook": 10,
+  "instagram": 10
  },
- "en_cola": 26,
+ "en_cola": 20,
  "pendientes_aprobar": 0,
  "errores_hoy": 0,
  "redes": {
@@ -94,36 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "11:30",
-   "red": "facebook",
-   "nombre": "Utopia Bedding Juego de Sabanas 4 Piezas"
-  },
-  {
-   "hora": "11:40",
-   "red": "instagram",
-   "nombre": "Utopia Bedding Juego de Sabanas 4 Piezas"
-  },
-  {
-   "hora": "12:30",
-   "red": "facebook",
-   "nombre": "Sérum celimax Retinal Shot"
-  },
-  {
-   "hora": "12:40",
-   "red": "instagram",
-   "nombre": "Sérum celimax Retinal Shot"
-  },
-  {
-   "hora": "13:30",
-   "red": "facebook",
-   "nombre": "Zuecos Crocs forrados peluditos"
-  },
-  {
-   "hora": "13:40",
-   "red": "instagram",
-   "nombre": "Zuecos Crocs forrados peluditos"
-  },
-  {
    "hora": "14:15",
    "red": "facebook",
    "nombre": "Stainless Steel Wide Band Ring Women Colorful"
@@ -132,6 +97,36 @@
    "hora": "14:25",
    "red": "instagram",
    "nombre": "Stainless Steel Wide Band Ring Women Colorful"
+  },
+  {
+   "hora": "15:15",
+   "red": "facebook",
+   "nombre": "Apple Watch Series 12 Light Gold"
+  },
+  {
+   "hora": "15:25",
+   "red": "instagram",
+   "nombre": "Apple Watch Series 12 Light Gold"
+  },
+  {
+   "hora": "15:45",
+   "red": "facebook",
+   "nombre": "Protector solar d'Alba Tone-up rosa"
+  },
+  {
+   "hora": "15:55",
+   "red": "instagram",
+   "nombre": "Protector solar d'Alba Tone-up rosa"
+  },
+  {
+   "hora": "16:15",
+   "red": "facebook",
+   "nombre": "Apple Watch SE 3 Starlight"
+  },
+  {
+   "hora": "16:25",
+   "red": "instagram",
+   "nombre": "Apple Watch SE 3 Starlight"
   }
  ]
 }
