@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-09 12:58",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-09 15:10",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {
   "facebook": 5,
   "instagram": 4
@@ -16,34 +21,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-09",
-   "hora": "13:30",
-   "red": "facebook",
-   "nombre": "Zuecos Crocs forrados peluditos",
-   "estado": "aprobado"
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "13:40",
-   "red": "instagram",
-   "nombre": "Zuecos Crocs forrados peluditos",
-   "estado": "aprobado"
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "14:15",
-   "red": "facebook",
-   "nombre": "Stainless Steel Wide Band Ring Women Colorful",
-   "estado": "aprobado"
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "14:25",
-   "red": "instagram",
-   "nombre": "Stainless Steel Wide Band Ring Women Colorful",
-   "estado": "aprobado"
-  },
   {
    "fecha": "2026-12-09",
    "hora": "15:15",
@@ -84,6 +61,34 @@
    "hora": "16:25",
    "red": "instagram",
    "nombre": "Apple Watch SE 3 Starlight",
+   "estado": "aprobado"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "17:15",
+   "red": "facebook",
+   "nombre": "Decorative coffee table books (set of 2)",
+   "estado": "aprobado"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "17:25",
+   "red": "instagram",
+   "nombre": "Decorative coffee table books (set of 2)",
+   "estado": "aprobado"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "17:45",
+   "red": "facebook",
+   "nombre": "Kit escultura de manos de pareja",
+   "estado": "aprobado"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "17:55",
+   "red": "instagram",
+   "nombre": "Kit escultura de manos de pareja",
    "estado": "aprobado"
   }
  ],
