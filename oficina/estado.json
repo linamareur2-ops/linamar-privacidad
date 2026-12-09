@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-09 18:52",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-09 19:03",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 10,
-  "instagram": 10
+  "facebook": 13,
+  "instagram": 13
  },
- "en_cola": 20,
- "pendientes_aprobar": 0,
+ "en_cola": 54,
+ "pendientes_aprobar": 40,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,36 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "14:15",
-   "red": "facebook",
-   "nombre": "Stainless Steel Wide Band Ring Women Colorful"
-  },
-  {
-   "hora": "14:25",
-   "red": "instagram",
-   "nombre": "Stainless Steel Wide Band Ring Women Colorful"
-  },
-  {
-   "hora": "15:15",
-   "red": "facebook",
-   "nombre": "Apple Watch Series 12 Light Gold"
-  },
-  {
-   "hora": "15:25",
-   "red": "instagram",
-   "nombre": "Apple Watch Series 12 Light Gold"
-  },
-  {
-   "hora": "15:45",
-   "red": "facebook",
-   "nombre": "Protector solar d'Alba Tone-up rosa"
-  },
-  {
-   "hora": "15:55",
-   "red": "instagram",
-   "nombre": "Protector solar d'Alba Tone-up rosa"
-  },
-  {
    "hora": "16:15",
    "red": "facebook",
    "nombre": "Apple Watch SE 3 Starlight"
@@ -132,6 +97,36 @@
    "hora": "16:25",
    "red": "instagram",
    "nombre": "Apple Watch SE 3 Starlight"
+  },
+  {
+   "hora": "17:15",
+   "red": "facebook",
+   "nombre": "Decorative coffee table books (set of 2)"
+  },
+  {
+   "hora": "17:25",
+   "red": "instagram",
+   "nombre": "Decorative coffee table books (set of 2)"
+  },
+  {
+   "hora": "17:45",
+   "red": "facebook",
+   "nombre": "Kit escultura de manos de pareja"
+  },
+  {
+   "hora": "17:55",
+   "red": "instagram",
+   "nombre": "Kit escultura de manos de pareja"
+  },
+  {
+   "hora": "18:15",
+   "red": "facebook",
+   "nombre": "Christmas window clings"
+  },
+  {
+   "hora": "18:25",
+   "red": "instagram",
+   "nombre": "Christmas window clings"
   }
  ]
 }
