@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-09 20:31",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-09 22:29",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {
   "facebook": 16,
   "instagram": 16
@@ -16,48 +21,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-09",
-   "hora": "21:15",
-   "red": "facebook",
-   "nombre": "Axolotl squishy advent calendar",
-   "estado": "aprobado"
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "21:25",
-   "red": "instagram",
-   "nombre": "Axolotl squishy advent calendar",
-   "estado": "aprobado"
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "21:45",
-   "red": "facebook",
-   "nombre": "AIMIKE 6pcs Pinzas Pelo de Seccionamiento Pro",
-   "estado": "aprobado"
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "21:55",
-   "red": "instagram",
-   "nombre": "AIMIKE 6pcs Pinzas Pelo de Seccionamiento Pro",
-   "estado": "aprobado"
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "22:15",
-   "red": "facebook",
-   "nombre": "LANEIGE Lip Sleeping Mask",
-   "estado": "aprobado"
-  },
-  {
-   "fecha": "2026-12-09",
-   "hora": "22:25",
-   "red": "instagram",
-   "nombre": "LANEIGE Lip Sleeping Mask",
-   "estado": "aprobado"
-  },
   {
    "fecha": "2026-12-09",
    "hora": "23:15",
@@ -84,6 +47,48 @@
    "hora": "08:40",
    "red": "instagram",
    "nombre": "Zapatillas adidas VL Court Bold de mujer",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "09:30",
+   "red": "facebook",
+   "nombre": "Colorete en crema 3INA rosa nude",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "09:40",
+   "red": "instagram",
+   "nombre": "Colorete en crema 3INA rosa nude",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "10:30",
+   "red": "facebook",
+   "nombre": "Zapatillas Skechers Uno de mujer",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "10:40",
+   "red": "instagram",
+   "nombre": "Zapatillas Skechers Uno de mujer",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "11:30",
+   "red": "facebook",
+   "nombre": "Reloj Inteligente Hombre con Linterna",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "11:40",
+   "red": "instagram",
+   "nombre": "Reloj Inteligente Hombre con Linterna",
    "estado": "pendiente"
   }
  ],
