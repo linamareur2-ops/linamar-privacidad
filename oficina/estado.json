@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-10 17:56",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-10 17:58",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 9,
-  "instagram": 9
+  "facebook": 12,
+  "instagram": 12
  },
- "en_cola": 22,
- "pendientes_aprobar": 22,
+ "en_cola": 16,
+ "pendientes_aprobar": 16,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,36 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "13:30",
-   "red": "facebook",
-   "nombre": "KKJOY Collar de Ángel Guardián Alado para Muj"
-  },
-  {
-   "hora": "13:40",
-   "red": "instagram",
-   "nombre": "KKJOY Collar de Ángel Guardián Alado para Muj"
-  },
-  {
-   "hora": "14:15",
-   "red": "facebook",
-   "nombre": "Totatuit Women's Long Sleeve Zip Up Ribbed Kn"
-  },
-  {
-   "hora": "14:25",
-   "red": "instagram",
-   "nombre": "Totatuit Women's Long Sleeve Zip Up Ribbed Kn"
-  },
-  {
-   "hora": "15:15",
-   "red": "facebook",
-   "nombre": "ANRABESS Women's Short Sleeve Oversized Polo "
-  },
-  {
-   "hora": "15:25",
-   "red": "instagram",
-   "nombre": "ANRABESS Women's Short Sleeve Oversized Polo "
-  },
-  {
    "hora": "15:45",
    "red": "facebook",
    "nombre": "KCO Iluminación Lámpara de techo de 8 luces c"
@@ -132,6 +97,36 @@
    "hora": "15:55",
    "red": "instagram",
    "nombre": "KCO Iluminación Lámpara de techo de 8 luces c"
+  },
+  {
+   "hora": "16:15",
+   "red": "facebook",
+   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
+  },
+  {
+   "hora": "16:25",
+   "red": "instagram",
+   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
+  },
+  {
+   "hora": "17:15",
+   "red": "facebook",
+   "nombre": "Trendy Queen 2-piece lounge set"
+  },
+  {
+   "hora": "17:25",
+   "red": "instagram",
+   "nombre": "Trendy Queen 2-piece lounge set"
+  },
+  {
+   "hora": "17:45",
+   "red": "facebook",
+   "nombre": "Erborian CC Crème con centella"
+  },
+  {
+   "hora": "17:55",
+   "red": "instagram",
+   "nombre": "Erborian CC Crème con centella"
   }
  ]
 }
