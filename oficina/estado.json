@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-10 12:01",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-10 13:55",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {
   "facebook": 4,
   "instagram": 4
@@ -16,34 +21,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-10",
-   "hora": "12:30",
-   "red": "facebook",
-   "nombre": "Pack regalo Babaria ácido hialurónico",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-10",
-   "hora": "12:40",
-   "red": "instagram",
-   "nombre": "Pack regalo Babaria ácido hialurónico",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-10",
-   "hora": "13:30",
-   "red": "facebook",
-   "nombre": "KKJOY Collar de Ángel Guardián Alado para Muj",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-10",
-   "hora": "13:40",
-   "red": "instagram",
-   "nombre": "KKJOY Collar de Ángel Guardián Alado para Muj",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-10",
    "hora": "14:15",
@@ -84,6 +61,34 @@
    "hora": "15:55",
    "red": "instagram",
    "nombre": "KCO Iluminación Lámpara de techo de 8 luces c",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "16:15",
+   "red": "facebook",
+   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "16:25",
+   "red": "instagram",
+   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "17:15",
+   "red": "facebook",
+   "nombre": "Trendy Queen 2-piece lounge set",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "17:25",
+   "red": "instagram",
+   "nombre": "Trendy Queen 2-piece lounge set",
    "estado": "pendiente"
   }
  ],
