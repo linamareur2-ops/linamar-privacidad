@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-10 16:11",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-10 16:12",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 6,
-  "instagram": 6
+  "facebook": 9,
+  "instagram": 9
  },
- "en_cola": 28,
- "pendientes_aprobar": 28,
+ "en_cola": 22,
+ "pendientes_aprobar": 22,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,36 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "10:30",
-   "red": "facebook",
-   "nombre": "Zapatillas Skechers Uno de mujer"
-  },
-  {
-   "hora": "10:40",
-   "red": "instagram",
-   "nombre": "Zapatillas Skechers Uno de mujer"
-  },
-  {
-   "hora": "11:30",
-   "red": "facebook",
-   "nombre": "Reloj Inteligente Hombre con Linterna"
-  },
-  {
-   "hora": "11:40",
-   "red": "instagram",
-   "nombre": "Reloj Inteligente Hombre con Linterna"
-  },
-  {
-   "hora": "12:30",
-   "red": "facebook",
-   "nombre": "Pack regalo Babaria ácido hialurónico"
-  },
-  {
-   "hora": "12:40",
-   "red": "instagram",
-   "nombre": "Pack regalo Babaria ácido hialurónico"
-  },
-  {
    "hora": "13:30",
    "red": "facebook",
    "nombre": "KKJOY Collar de Ángel Guardián Alado para Muj"
@@ -132,6 +97,36 @@
    "hora": "13:40",
    "red": "instagram",
    "nombre": "KKJOY Collar de Ángel Guardián Alado para Muj"
+  },
+  {
+   "hora": "14:15",
+   "red": "facebook",
+   "nombre": "Totatuit Women's Long Sleeve Zip Up Ribbed Kn"
+  },
+  {
+   "hora": "14:25",
+   "red": "instagram",
+   "nombre": "Totatuit Women's Long Sleeve Zip Up Ribbed Kn"
+  },
+  {
+   "hora": "15:15",
+   "red": "facebook",
+   "nombre": "ANRABESS Women's Short Sleeve Oversized Polo "
+  },
+  {
+   "hora": "15:25",
+   "red": "instagram",
+   "nombre": "ANRABESS Women's Short Sleeve Oversized Polo "
+  },
+  {
+   "hora": "15:45",
+   "red": "facebook",
+   "nombre": "KCO Iluminación Lámpara de techo de 8 luces c"
+  },
+  {
+   "hora": "15:55",
+   "red": "instagram",
+   "nombre": "KCO Iluminación Lámpara de techo de 8 luces c"
   }
  ]
 }
