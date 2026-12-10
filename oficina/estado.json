@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-10 21:45",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-10 23:39",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {
   "facebook": 17,
   "instagram": 17
@@ -16,48 +21,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-10",
-   "hora": "21:45",
-   "red": "facebook",
-   "nombre": "De'Longhi Decalk",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-10",
-   "hora": "21:55",
-   "red": "instagram",
-   "nombre": "De'Longhi Decalk",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-10",
-   "hora": "22:15",
-   "red": "facebook",
-   "nombre": "Victoria's Secret mini mist gift set",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-10",
-   "hora": "22:25",
-   "red": "instagram",
-   "nombre": "Victoria's Secret mini mist gift set",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-10",
-   "hora": "23:15",
-   "red": "facebook",
-   "nombre": "Red the Crab spoon rest",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-10",
-   "hora": "23:25",
-   "red": "instagram",
-   "nombre": "Red the Crab spoon rest",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-11",
    "hora": "08:30",
@@ -84,6 +47,48 @@
    "hora": "09:40",
    "red": "instagram",
    "nombre": "Skechers Hombre Summits High Range Slip-In En",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-11",
+   "hora": "10:30",
+   "red": "facebook",
+   "nombre": "La Roche-Posay Cicaplast Baume B5+",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-11",
+   "hora": "10:40",
+   "red": "instagram",
+   "nombre": "La Roche-Posay Cicaplast Baume B5+",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-11",
+   "hora": "11:30",
+   "red": "facebook",
+   "nombre": "Secador con difusor Cecotec verde oliva",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-11",
+   "hora": "11:40",
+   "red": "instagram",
+   "nombre": "Secador con difusor Cecotec verde oliva",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-11",
+   "hora": "12:30",
+   "red": "facebook",
+   "nombre": "XIAOMI Redmi Watch 6 Lite",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-11",
+   "hora": "12:40",
+   "red": "instagram",
+   "nombre": "XIAOMI Redmi Watch 6 Lite",
    "estado": "pendiente"
   }
  ],
