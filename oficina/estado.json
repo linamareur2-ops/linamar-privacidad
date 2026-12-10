@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-10 13:55",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-10 13:56",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 4,
-  "instagram": 4
+  "facebook": 6,
+  "instagram": 6
  },
- "en_cola": 32,
- "pendientes_aprobar": 32,
+ "en_cola": 28,
+ "pendientes_aprobar": 28,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,26 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "08:30",
-   "red": "facebook",
-   "nombre": "Zapatillas adidas VL Court Bold de mujer"
-  },
-  {
-   "hora": "08:40",
-   "red": "instagram",
-   "nombre": "Zapatillas adidas VL Court Bold de mujer"
-  },
-  {
-   "hora": "09:30",
-   "red": "facebook",
-   "nombre": "Colorete en crema 3INA rosa nude"
-  },
-  {
-   "hora": "09:40",
-   "red": "instagram",
-   "nombre": "Colorete en crema 3INA rosa nude"
-  },
-  {
    "hora": "10:30",
    "red": "facebook",
    "nombre": "Zapatillas Skechers Uno de mujer"
@@ -132,6 +107,26 @@
    "hora": "11:40",
    "red": "instagram",
    "nombre": "Reloj Inteligente Hombre con Linterna"
+  },
+  {
+   "hora": "12:30",
+   "red": "facebook",
+   "nombre": "Pack regalo Babaria ácido hialurónico"
+  },
+  {
+   "hora": "12:40",
+   "red": "instagram",
+   "nombre": "Pack regalo Babaria ácido hialurónico"
+  },
+  {
+   "hora": "13:30",
+   "red": "facebook",
+   "nombre": "KKJOY Collar de Ángel Guardián Alado para Muj"
+  },
+  {
+   "hora": "13:40",
+   "red": "instagram",
+   "nombre": "KKJOY Collar de Ángel Guardián Alado para Muj"
   }
  ]
 }
