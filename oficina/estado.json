@@ -1,15 +1,13 @@
 {
  "actualizado": "2026-12-10 09:34",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
- "publicados_hoy": {},
- "en_cola": 40,
- "pendientes_aprobar": 40,
+ "trabajando": [],
+ "accion": "Turno terminado",
+ "publicados_hoy": {
+  "facebook": 2,
+  "instagram": 1
+ },
+ "en_cola": 37,
+ "pendientes_aprobar": 37,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -89,5 +87,21 @@
    "estado": "pendiente"
   }
  ],
- "ultimos": []
+ "ultimos": [
+  {
+   "hora": "08:30",
+   "red": "facebook",
+   "nombre": "Zapatillas adidas VL Court Bold de mujer"
+  },
+  {
+   "hora": "08:40",
+   "red": "instagram",
+   "nombre": "Zapatillas adidas VL Court Bold de mujer"
+  },
+  {
+   "hora": "09:30",
+   "red": "facebook",
+   "nombre": "Colorete en crema 3INA rosa nude"
+  }
+ ]
 }
