@@ -1,18 +1,10 @@
 {
- "actualizado": "2026-12-10 23:39",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
- "publicados_hoy": {
-  "facebook": 17,
-  "instagram": 17
- },
- "en_cola": 46,
- "pendientes_aprobar": 46,
+ "actualizado": "2026-12-11 00:00",
+ "trabajando": [],
+ "accion": "Turno terminado",
+ "publicados_hoy": {},
+ "en_cola": 40,
+ "pendientes_aprobar": 40,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -92,46 +84,5 @@
    "estado": "pendiente"
   }
  ],
- "ultimos": [
-  {
-   "hora": "19:15",
-   "red": "facebook",
-   "nombre": "Sterling silver hug ring"
-  },
-  {
-   "hora": "19:25",
-   "red": "instagram",
-   "nombre": "Sterling silver hug ring"
-  },
-  {
-   "hora": "19:45",
-   "red": "facebook",
-   "nombre": "Pendientes SINGULARU Samba baño oro"
-  },
-  {
-   "hora": "19:55",
-   "red": "instagram",
-   "nombre": "Pendientes SINGULARU Samba baño oro"
-  },
-  {
-   "hora": "20:15",
-   "red": "facebook",
-   "nombre": "Glass bulb plant terrarium with wood stand"
-  },
-  {
-   "hora": "20:25",
-   "red": "instagram",
-   "nombre": "Glass bulb plant terrarium with wood stand"
-  },
-  {
-   "hora": "21:15",
-   "red": "facebook",
-   "nombre": "EverFoams fuzzy slippers"
-  },
-  {
-   "hora": "21:25",
-   "red": "instagram",
-   "nombre": "EverFoams fuzzy slippers"
-  }
- ]
+ "ultimos": []
 }
