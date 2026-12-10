@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-10 12:00",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-10 12:01",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 2,
-  "instagram": 1
+  "facebook": 4,
+  "instagram": 4
  },
- "en_cola": 37,
- "pendientes_aprobar": 37,
+ "en_cola": 32,
+ "pendientes_aprobar": 32,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -107,6 +102,31 @@
    "hora": "09:30",
    "red": "facebook",
    "nombre": "Colorete en crema 3INA rosa nude"
+  },
+  {
+   "hora": "09:40",
+   "red": "instagram",
+   "nombre": "Colorete en crema 3INA rosa nude"
+  },
+  {
+   "hora": "10:30",
+   "red": "facebook",
+   "nombre": "Zapatillas Skechers Uno de mujer"
+  },
+  {
+   "hora": "10:40",
+   "red": "instagram",
+   "nombre": "Zapatillas Skechers Uno de mujer"
+  },
+  {
+   "hora": "11:30",
+   "red": "facebook",
+   "nombre": "Reloj Inteligente Hombre con Linterna"
+  },
+  {
+   "hora": "11:40",
+   "red": "instagram",
+   "nombre": "Reloj Inteligente Hombre con Linterna"
   }
  ]
 }
