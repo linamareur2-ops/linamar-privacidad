@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-10 19:46",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-10 19:55",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 12,
-  "instagram": 12
+  "facebook": 15,
+  "instagram": 14
  },
- "en_cola": 16,
- "pendientes_aprobar": 16,
+ "en_cola": 51,
+ "pendientes_aprobar": 51,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,31 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "15:45",
-   "red": "facebook",
-   "nombre": "KCO Iluminación Lámpara de techo de 8 luces c"
-  },
-  {
-   "hora": "15:55",
-   "red": "instagram",
-   "nombre": "KCO Iluminación Lámpara de techo de 8 luces c"
-  },
-  {
-   "hora": "16:15",
-   "red": "facebook",
-   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
-  },
-  {
-   "hora": "16:25",
-   "red": "instagram",
-   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
-  },
-  {
-   "hora": "17:15",
-   "red": "facebook",
-   "nombre": "Trendy Queen 2-piece lounge set"
-  },
-  {
    "hora": "17:25",
    "red": "instagram",
    "nombre": "Trendy Queen 2-piece lounge set"
@@ -132,6 +102,31 @@
    "hora": "17:55",
    "red": "instagram",
    "nombre": "Erborian CC Crème con centella"
+  },
+  {
+   "hora": "18:15",
+   "red": "facebook",
+   "nombre": "Kitsch leopard satin pillowcase"
+  },
+  {
+   "hora": "18:25",
+   "red": "instagram",
+   "nombre": "Kitsch leopard satin pillowcase"
+  },
+  {
+   "hora": "19:15",
+   "red": "facebook",
+   "nombre": "Sterling silver hug ring"
+  },
+  {
+   "hora": "19:25",
+   "red": "instagram",
+   "nombre": "Sterling silver hug ring"
+  },
+  {
+   "hora": "19:45",
+   "red": "facebook",
+   "nombre": "Pendientes SINGULARU Samba baño oro"
   }
  ]
 }
