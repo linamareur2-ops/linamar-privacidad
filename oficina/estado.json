@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-11 21:42",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-11 23:30",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {
   "facebook": 17,
   "instagram": 17
@@ -16,48 +21,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-11",
-   "hora": "21:45",
-   "red": "facebook",
-   "nombre": "Skechers Uno Stand On Air ZapatillasHombre",
-   "estado": "aprobado"
-  },
-  {
-   "fecha": "2026-12-11",
-   "hora": "21:55",
-   "red": "instagram",
-   "nombre": "Skechers Uno Stand On Air ZapatillasHombre",
-   "estado": "aprobado"
-  },
-  {
-   "fecha": "2026-12-11",
-   "hora": "22:15",
-   "red": "facebook",
-   "nombre": "STANLEY Quencher H2.0 Flow State Tumbler",
-   "estado": "aprobado"
-  },
-  {
-   "fecha": "2026-12-11",
-   "hora": "22:25",
-   "red": "instagram",
-   "nombre": "STANLEY Quencher H2.0 Flow State Tumbler",
-   "estado": "aprobado"
-  },
-  {
-   "fecha": "2026-12-11",
-   "hora": "23:15",
-   "red": "facebook",
-   "nombre": "Sol de Janeiro Sol & Go mini mist set",
-   "estado": "aprobado"
-  },
-  {
-   "fecha": "2026-12-11",
-   "hora": "23:25",
-   "red": "instagram",
-   "nombre": "Sol de Janeiro Sol & Go mini mist set",
-   "estado": "aprobado"
-  },
   {
    "fecha": "2026-12-12",
    "hora": "08:30",
@@ -84,6 +47,48 @@
    "hora": "09:40",
    "red": "instagram",
    "nombre": "Kit mini medicube PDRN Glow (5 pasos)",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "10:30",
+   "red": "facebook",
+   "nombre": "Mochila de cabina para Ryanair 40x30x20",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "10:40",
+   "red": "instagram",
+   "nombre": "Mochila de cabina para Ryanair 40x30x20",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "11:30",
+   "red": "facebook",
+   "nombre": "Colorete NYX Buttermelt",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "11:40",
+   "red": "instagram",
+   "nombre": "Colorete NYX Buttermelt",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "12:30",
+   "red": "facebook",
+   "nombre": "Haosie Gadgets para hombres",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "12:40",
+   "red": "instagram",
+   "nombre": "Haosie Gadgets para hombres",
    "estado": "pendiente"
   }
  ],
