@@ -1,17 +1,12 @@
 {
- "actualizado": "2026-12-11 21:41",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-11 21:42",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 14,
-  "instagram": 14
+  "facebook": 17,
+  "instagram": 17
  },
- "en_cola": 52,
+ "en_cola": 46,
  "pendientes_aprobar": 40,
  "errores_hoy": 0,
  "redes": {
@@ -94,36 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "17:15",
-   "red": "facebook",
-   "nombre": "HydroJug Traveler 40oz"
-  },
-  {
-   "hora": "17:25",
-   "red": "instagram",
-   "nombre": "HydroJug Traveler 40oz"
-  },
-  {
-   "hora": "17:45",
-   "red": "facebook",
-   "nombre": "Pendientes SINGULARU Dana Dots baño oro"
-  },
-  {
-   "hora": "17:55",
-   "red": "instagram",
-   "nombre": "Pendientes SINGULARU Dana Dots baño oro"
-  },
-  {
-   "hora": "18:15",
-   "red": "facebook",
-   "nombre": "Stanley Quencher 40 oz tumbler"
-  },
-  {
-   "hora": "18:25",
-   "red": "instagram",
-   "nombre": "Stanley Quencher 40 oz tumbler"
-  },
-  {
    "hora": "19:15",
    "red": "facebook",
    "nombre": "Bedsure heated throw blanket"
@@ -132,6 +97,36 @@
    "hora": "19:25",
    "red": "instagram",
    "nombre": "Bedsure heated throw blanket"
+  },
+  {
+   "hora": "19:45",
+   "red": "facebook",
+   "nombre": "Crema medicube Capsule PDRN"
+  },
+  {
+   "hora": "19:55",
+   "red": "instagram",
+   "nombre": "Crema medicube Capsule PDRN"
+  },
+  {
+   "hora": "20:15",
+   "red": "facebook",
+   "nombre": "Chunky gold hoop earrings"
+  },
+  {
+   "hora": "20:25",
+   "red": "instagram",
+   "nombre": "Chunky gold hoop earrings"
+  },
+  {
+   "hora": "21:15",
+   "red": "facebook",
+   "nombre": "Neutrogena Makeup Remover Wipes"
+  },
+  {
+   "hora": "21:25",
+   "red": "instagram",
+   "nombre": "Neutrogena Makeup Remover Wipes"
   }
  ]
 }
