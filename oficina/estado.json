@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-11 12:00",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-11 13:48",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {
   "facebook": 4,
   "instagram": 4
@@ -16,34 +21,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-11",
-   "hora": "12:30",
-   "red": "facebook",
-   "nombre": "XIAOMI Redmi Watch 6 Lite",
-   "estado": "aprobado"
-  },
-  {
-   "fecha": "2026-12-11",
-   "hora": "12:40",
-   "red": "instagram",
-   "nombre": "XIAOMI Redmi Watch 6 Lite",
-   "estado": "aprobado"
-  },
-  {
-   "fecha": "2026-12-11",
-   "hora": "13:30",
-   "red": "facebook",
-   "nombre": "Set regalo de labiales KIKO Twist n Twinkle",
-   "estado": "aprobado"
-  },
-  {
-   "fecha": "2026-12-11",
-   "hora": "13:40",
-   "red": "instagram",
-   "nombre": "Set regalo de labiales KIKO Twist n Twinkle",
-   "estado": "aprobado"
-  },
   {
    "fecha": "2026-12-11",
    "hora": "14:15",
@@ -84,6 +61,34 @@
    "hora": "15:55",
    "red": "instagram",
    "nombre": "Apple Watch SE 3 blanco estrella",
+   "estado": "aprobado"
+  },
+  {
+   "fecha": "2026-12-11",
+   "hora": "16:15",
+   "red": "facebook",
+   "nombre": "Splatypus jar spatula",
+   "estado": "aprobado"
+  },
+  {
+   "fecha": "2026-12-11",
+   "hora": "16:25",
+   "red": "instagram",
+   "nombre": "Splatypus jar spatula",
+   "estado": "aprobado"
+  },
+  {
+   "fecha": "2026-12-11",
+   "hora": "17:15",
+   "red": "facebook",
+   "nombre": "HydroJug Traveler 40oz",
+   "estado": "aprobado"
+  },
+  {
+   "fecha": "2026-12-11",
+   "hora": "17:25",
+   "red": "instagram",
+   "nombre": "HydroJug Traveler 40oz",
    "estado": "aprobado"
   }
  ],
