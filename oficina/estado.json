@@ -1,19 +1,14 @@
 {
- "actualizado": "2026-12-11 19:40",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-11 19:46",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 12,
-  "instagram": 10
+  "facebook": 14,
+  "instagram": 14
  },
- "en_cola": 17,
- "pendientes_aprobar": 0,
- "errores_hoy": 1,
+ "en_cola": 52,
+ "pendientes_aprobar": 40,
+ "errores_hoy": 0,
  "redes": {
   "facebook": true,
   "instagram": true,
@@ -21,13 +16,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-11",
-   "hora": "19:45",
-   "red": "facebook",
-   "nombre": "Crema medicube Capsule PDRN",
-   "estado": "aprobado"
-  },
   {
    "fecha": "2026-12-11",
    "hora": "19:55",
@@ -90,34 +78,16 @@
    "red": "instagram",
    "nombre": "STANLEY Quencher H2.0 Flow State Tumbler",
    "estado": "aprobado"
+  },
+  {
+   "fecha": "2026-12-11",
+   "hora": "23:15",
+   "red": "facebook",
+   "nombre": "Sol de Janeiro Sol & Go mini mist set",
+   "estado": "aprobado"
   }
  ],
  "ultimos": [
-  {
-   "hora": "15:15",
-   "red": "facebook",
-   "nombre": "Bonsenkitchen Vacuum Sealer Machine"
-  },
-  {
-   "hora": "15:25",
-   "red": "instagram",
-   "nombre": "Bonsenkitchen Vacuum Sealer Machine"
-  },
-  {
-   "hora": "15:45",
-   "red": "facebook",
-   "nombre": "Apple Watch SE 3 blanco estrella"
-  },
-  {
-   "hora": "15:55",
-   "red": "instagram",
-   "nombre": "Apple Watch SE 3 blanco estrella"
-  },
-  {
-   "hora": "16:15",
-   "red": "facebook",
-   "nombre": "Splatypus jar spatula"
-  },
   {
    "hora": "17:15",
    "red": "facebook",
@@ -132,6 +102,31 @@
    "hora": "17:45",
    "red": "facebook",
    "nombre": "Pendientes SINGULARU Dana Dots baño oro"
+  },
+  {
+   "hora": "17:55",
+   "red": "instagram",
+   "nombre": "Pendientes SINGULARU Dana Dots baño oro"
+  },
+  {
+   "hora": "18:15",
+   "red": "facebook",
+   "nombre": "Stanley Quencher 40 oz tumbler"
+  },
+  {
+   "hora": "18:25",
+   "red": "instagram",
+   "nombre": "Stanley Quencher 40 oz tumbler"
+  },
+  {
+   "hora": "19:15",
+   "red": "facebook",
+   "nombre": "Bedsure heated throw blanket"
+  },
+  {
+   "hora": "19:25",
+   "red": "instagram",
+   "nombre": "Bedsure heated throw blanket"
   }
  ]
 }
