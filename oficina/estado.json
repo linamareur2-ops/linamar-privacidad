@@ -1,13 +1,15 @@
 {
- "actualizado": "2026-12-12 22:52",
- "trabajando": [],
- "accion": "Turno terminado",
- "publicados_hoy": {
-  "facebook": 19,
-  "instagram": 19
- },
- "en_cola": 42,
- "pendientes_aprobar": 42,
+ "actualizado": "2026-12-13 00:21",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "publicados_hoy": {},
+ "en_cola": 40,
+ "pendientes_aprobar": 40,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -16,20 +18,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-12",
-   "hora": "23:15",
-   "red": "facebook",
-   "nombre": "YETI Rambler 20 oz tumbler",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "23:25",
-   "red": "instagram",
-   "nombre": "YETI Rambler 20 oz tumbler",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-13",
    "hora": "08:30",
@@ -85,48 +73,21 @@
    "red": "instagram",
    "nombre": "OTOTO Sir Peels A-Lot",
    "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "12:30",
+   "red": "facebook",
+   "nombre": "RUITOTP Rotuladores Popcorn 3D Bolígrafos Mág",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "12:40",
+   "red": "instagram",
+   "nombre": "RUITOTP Rotuladores Popcorn 3D Bolígrafos Mág",
+   "estado": "pendiente"
   }
  ],
- "ultimos": [
-  {
-   "hora": "20:15",
-   "red": "facebook",
-   "nombre": "CRZ YOGA Butterluxe leggings"
-  },
-  {
-   "hora": "20:25",
-   "red": "instagram",
-   "nombre": "CRZ YOGA Butterluxe leggings"
-  },
-  {
-   "hora": "21:15",
-   "red": "facebook",
-   "nombre": "Burt's Bees 100% Natural Moisturizing Lip Bal"
-  },
-  {
-   "hora": "21:25",
-   "red": "instagram",
-   "nombre": "Burt's Bees 100% Natural Moisturizing Lip Bal"
-  },
-  {
-   "hora": "21:45",
-   "red": "facebook",
-   "nombre": "Bosch Abrebotellas"
-  },
-  {
-   "hora": "21:55",
-   "red": "instagram",
-   "nombre": "Bosch Abrebotellas"
-  },
-  {
-   "hora": "22:15",
-   "red": "facebook",
-   "nombre": "Carhartt Men's Iconic A18 Watch Cap Beanie"
-  },
-  {
-   "hora": "22:25",
-   "red": "instagram",
-   "nombre": "Carhartt Men's Iconic A18 Watch Cap Beanie"
-  }
- ]
+ "ultimos": []
 }
