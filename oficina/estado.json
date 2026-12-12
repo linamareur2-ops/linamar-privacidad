@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-12 10:45",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-12 10:46",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 1,
-  "instagram": 1
+  "facebook": 3,
+  "instagram": 3
  },
- "en_cola": 38,
- "pendientes_aprobar": 38,
+ "en_cola": 34,
+ "pendientes_aprobar": 34,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -102,6 +97,26 @@
    "hora": "08:40",
    "red": "instagram",
    "nombre": "Proyector portátil 4K con wifi"
+  },
+  {
+   "hora": "09:30",
+   "red": "facebook",
+   "nombre": "Kit mini medicube PDRN Glow (5 pasos)"
+  },
+  {
+   "hora": "09:40",
+   "red": "instagram",
+   "nombre": "Kit mini medicube PDRN Glow (5 pasos)"
+  },
+  {
+   "hora": "10:30",
+   "red": "facebook",
+   "nombre": "Mochila de cabina para Ryanair 40x30x20"
+  },
+  {
+   "hora": "10:40",
+   "red": "instagram",
+   "nombre": "Mochila de cabina para Ryanair 40x30x20"
   }
  ]
 }
