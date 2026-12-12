@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-12 20:40",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-12 20:41",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 13,
-  "instagram": 13
+  "facebook": 16,
+  "instagram": 16
  },
- "en_cola": 54,
- "pendientes_aprobar": 54,
+ "en_cola": 48,
+ "pendientes_aprobar": 48,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -94,36 +89,6 @@
  ],
  "ultimos": [
   {
-   "hora": "16:15",
-   "red": "facebook",
-   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
-  },
-  {
-   "hora": "16:25",
-   "red": "instagram",
-   "nombre": "SEMARO Women's High Waisted Wide Leg Stretchy"
-  },
-  {
-   "hora": "17:15",
-   "red": "facebook",
-   "nombre": "Anua PDRN Collagen Glow mist"
-  },
-  {
-   "hora": "17:25",
-   "red": "instagram",
-   "nombre": "Anua PDRN Collagen Glow mist"
-  },
-  {
-   "hora": "17:45",
-   "red": "facebook",
-   "nombre": "Corrector de ojeras Maybelline Instant Anti-A"
-  },
-  {
-   "hora": "17:55",
-   "red": "instagram",
-   "nombre": "Corrector de ojeras Maybelline Instant Anti-A"
-  },
-  {
    "hora": "18:15",
    "red": "facebook",
    "nombre": "Freshwater pearl stud earrings"
@@ -132,6 +97,36 @@
    "hora": "18:25",
    "red": "instagram",
    "nombre": "Freshwater pearl stud earrings"
+  },
+  {
+   "hora": "19:15",
+   "red": "facebook",
+   "nombre": "PRETTYGARDEN Women's 2 Piece Outfits Short Sl"
+  },
+  {
+   "hora": "19:25",
+   "red": "instagram",
+   "nombre": "PRETTYGARDEN Women's 2 Piece Outfits Short Sl"
+  },
+  {
+   "hora": "19:45",
+   "red": "facebook",
+   "nombre": "Calvin Klein Colección TWISTED BEZEL SOLITAIR"
+  },
+  {
+   "hora": "19:55",
+   "red": "instagram",
+   "nombre": "Calvin Klein Colección TWISTED BEZEL SOLITAIR"
+  },
+  {
+   "hora": "20:15",
+   "red": "facebook",
+   "nombre": "CRZ YOGA Butterluxe leggings"
+  },
+  {
+   "hora": "20:25",
+   "red": "instagram",
+   "nombre": "CRZ YOGA Butterluxe leggings"
   }
  ]
 }
