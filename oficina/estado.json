@@ -1,7 +1,9 @@
 {
- "actualizado": "2026-12-12 09:02",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-12 09:47",
+ "trabajando": [
+  "mer"
+ ],
+ "accion": "Estudio de mercado: recorriendo Amazon España y EE. UU.",
  "publicados_hoy": {
   "facebook": 1,
   "instagram": 1
@@ -16,20 +18,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-12",
-   "hora": "09:30",
-   "red": "facebook",
-   "nombre": "Kit mini medicube PDRN Glow (5 pasos)",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "09:40",
-   "red": "instagram",
-   "nombre": "Kit mini medicube PDRN Glow (5 pasos)",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-12",
    "hora": "10:30",
@@ -84,6 +72,20 @@
    "hora": "13:40",
    "red": "instagram",
    "nombre": "Dreo Calefactor Bajo Consumo Cerámico",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "14:15",
+   "red": "facebook",
+   "nombre": "Totatuit Women's Long Sleeve Zip Up Ribbed Kn",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "14:25",
+   "red": "instagram",
+   "nombre": "Totatuit Women's Long Sleeve Zip Up Ribbed Kn",
    "estado": "pendiente"
   }
  ],
