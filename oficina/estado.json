@@ -1,11 +1,13 @@
 {
- "actualizado": "2026-12-11 23:52",
- "trabajando": [],
- "accion": "Turno terminado",
- "publicados_hoy": {
-  "facebook": 20,
-  "instagram": 20
- },
+ "actualizado": "2026-12-12 01:20",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "publicados_hoy": {},
  "en_cola": 40,
  "pendientes_aprobar": 40,
  "errores_hoy": 0,
@@ -87,46 +89,5 @@
    "estado": "pendiente"
   }
  ],
- "ultimos": [
-  {
-   "hora": "21:15",
-   "red": "facebook",
-   "nombre": "Neutrogena Makeup Remover Wipes"
-  },
-  {
-   "hora": "21:25",
-   "red": "instagram",
-   "nombre": "Neutrogena Makeup Remover Wipes"
-  },
-  {
-   "hora": "21:45",
-   "red": "facebook",
-   "nombre": "Skechers Uno Stand On Air ZapatillasHombre"
-  },
-  {
-   "hora": "21:55",
-   "red": "instagram",
-   "nombre": "Skechers Uno Stand On Air ZapatillasHombre"
-  },
-  {
-   "hora": "22:15",
-   "red": "facebook",
-   "nombre": "STANLEY Quencher H2.0 Flow State Tumbler"
-  },
-  {
-   "hora": "22:25",
-   "red": "instagram",
-   "nombre": "STANLEY Quencher H2.0 Flow State Tumbler"
-  },
-  {
-   "hora": "23:15",
-   "red": "facebook",
-   "nombre": "Sol de Janeiro Sol & Go mini mist set"
-  },
-  {
-   "hora": "23:25",
-   "red": "instagram",
-   "nombre": "Sol de Janeiro Sol & Go mini mist set"
-  }
- ]
+ "ultimos": []
 }
