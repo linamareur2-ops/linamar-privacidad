@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-12 06:54",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-12 09:02",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {},
  "en_cola": 40,
  "pendientes_aprobar": 40,
@@ -13,20 +18,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-12",
-   "hora": "08:30",
-   "red": "facebook",
-   "nombre": "Proyector portátil 4K con wifi",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-12",
-   "hora": "08:40",
-   "red": "instagram",
-   "nombre": "Proyector portátil 4K con wifi",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-12",
    "hora": "09:30",
@@ -81,6 +72,20 @@
    "hora": "12:40",
    "red": "instagram",
    "nombre": "Haosie Gadgets para hombres",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "13:30",
+   "red": "facebook",
+   "nombre": "Dreo Calefactor Bajo Consumo Cerámico",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "13:40",
+   "red": "instagram",
+   "nombre": "Dreo Calefactor Bajo Consumo Cerámico",
    "estado": "pendiente"
   }
  ],
