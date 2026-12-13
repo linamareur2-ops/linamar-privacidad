@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-13 19:20",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-13 20:39",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {
   "facebook": 5,
   "instagram": 5
@@ -16,20 +21,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-13",
-   "hora": "19:45",
-   "red": "facebook",
-   "nombre": "CALVIN KLEIN CK Be Eau de Toilette unisex",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "19:55",
-   "red": "instagram",
-   "nombre": "CALVIN KLEIN CK Be Eau de Toilette unisex",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-14",
    "hora": "19:45",
