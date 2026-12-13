@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-13 19:17",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-13 19:20",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
   "facebook": 5,
   "instagram": 5
  },
- "en_cola": 2,
- "pendientes_aprobar": 2,
+ "en_cola": 4,
+ "pendientes_aprobar": 4,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -33,6 +28,20 @@
    "hora": "19:55",
    "red": "instagram",
    "nombre": "CALVIN KLEIN CK Be Eau de Toilette unisex",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "19:45",
+   "red": "facebook",
+   "nombre": "Cámara instantánea infantil",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "19:55",
+   "red": "instagram",
+   "nombre": "Cámara instantánea infantil",
    "estado": "pendiente"
   }
  ],
