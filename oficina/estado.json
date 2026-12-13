@@ -1,11 +1,13 @@
 {
- "actualizado": "2026-12-13 22:44",
- "trabajando": [],
- "accion": "Turno terminado",
- "publicados_hoy": {
-  "facebook": 6,
-  "instagram": 6
- },
+ "actualizado": "2026-12-14 00:23",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "publicados_hoy": {},
  "en_cola": 2,
  "pendientes_aprobar": 2,
  "errores_hoy": 0,
@@ -31,46 +33,5 @@
    "estado": "pendiente"
   }
  ],
- "ultimos": [
-  {
-   "hora": "10:30",
-   "red": "facebook",
-   "nombre": "AEEZO Marco Digital de 32 GB"
-  },
-  {
-   "hora": "10:40",
-   "red": "instagram",
-   "nombre": "AEEZO Marco Digital de 32 GB"
-  },
-  {
-   "hora": "11:30",
-   "red": "facebook",
-   "nombre": "OTOTO Sir Peels A-Lot"
-  },
-  {
-   "hora": "11:40",
-   "red": "instagram",
-   "nombre": "OTOTO Sir Peels A-Lot"
-  },
-  {
-   "hora": "12:30",
-   "red": "facebook",
-   "nombre": "RUITOTP Rotuladores Popcorn 3D Bolígrafos Mág"
-  },
-  {
-   "hora": "12:40",
-   "red": "instagram",
-   "nombre": "RUITOTP Rotuladores Popcorn 3D Bolígrafos Mág"
-  },
-  {
-   "hora": "19:45",
-   "red": "facebook",
-   "nombre": "CALVIN KLEIN CK Be Eau de Toilette unisex"
-  },
-  {
-   "hora": "19:55",
-   "red": "instagram",
-   "nombre": "CALVIN KLEIN CK Be Eau de Toilette unisex"
-  }
- ]
+ "ultimos": []
 }
