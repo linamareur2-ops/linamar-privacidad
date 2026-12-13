@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-13 11:47",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-13 11:48",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 1,
-  "instagram": 1
+  "facebook": 4,
+  "instagram": 4
  },
- "en_cola": 38,
- "pendientes_aprobar": 38,
+ "en_cola": 32,
+ "pendientes_aprobar": 32,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -102,6 +97,36 @@
    "hora": "08:40",
    "red": "instagram",
    "nombre": "Juguetes magnéticos para la ansiedad"
+  },
+  {
+   "hora": "09:30",
+   "red": "facebook",
+   "nombre": "Skechers Bobs Squad Chaos"
+  },
+  {
+   "hora": "09:40",
+   "red": "instagram",
+   "nombre": "Skechers Bobs Squad Chaos"
+  },
+  {
+   "hora": "10:30",
+   "red": "facebook",
+   "nombre": "AEEZO Marco Digital de 32 GB"
+  },
+  {
+   "hora": "10:40",
+   "red": "instagram",
+   "nombre": "AEEZO Marco Digital de 32 GB"
+  },
+  {
+   "hora": "11:30",
+   "red": "facebook",
+   "nombre": "OTOTO Sir Peels A-Lot"
+  },
+  {
+   "hora": "11:40",
+   "red": "instagram",
+   "nombre": "OTOTO Sir Peels A-Lot"
   }
  ]
 }
