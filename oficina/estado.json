@@ -1,13 +1,18 @@
 {
- "actualizado": "2026-12-13 13:52",
- "trabajando": [],
- "accion": "Estudio de mercado terminado",
+ "actualizado": "2026-12-13 15:39",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {
   "facebook": 5,
   "instagram": 5
  },
- "en_cola": 30,
- "pendientes_aprobar": 30,
+ "en_cola": 2,
+ "pendientes_aprobar": 2,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -18,72 +23,16 @@
  "proximos": [
   {
    "fecha": "2026-12-13",
-   "hora": "14:15",
+   "hora": "19:45",
    "red": "facebook",
-   "nombre": "Round wooden candle tray",
+   "nombre": "CALVIN KLEIN CK Be Eau de Toilette unisex",
    "estado": "pendiente"
   },
   {
    "fecha": "2026-12-13",
-   "hora": "14:25",
+   "hora": "19:55",
    "red": "instagram",
-   "nombre": "Round wooden candle tray",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "15:15",
-   "red": "facebook",
-   "nombre": "Amazon Grocery",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "15:25",
-   "red": "instagram",
-   "nombre": "Amazon Grocery",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "15:45",
-   "red": "facebook",
-   "nombre": "medicube Zero Pore Blackhead Mud Facial Mask",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "15:55",
-   "red": "instagram",
-   "nombre": "medicube Zero Pore Blackhead Mud Facial Mask",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "16:15",
-   "red": "facebook",
-   "nombre": "Ugly Christmas Sweater for Women Funny Casual",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "16:25",
-   "red": "instagram",
-   "nombre": "Ugly Christmas Sweater for Women Funny Casual",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "17:15",
-   "red": "facebook",
-   "nombre": "One Line A Day: A Five-Year Memory Book",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "17:25",
-   "red": "instagram",
-   "nombre": "One Line A Day: A Five-Year Memory Book",
+   "nombre": "CALVIN KLEIN CK Be Eau de Toilette unisex",
    "estado": "pendiente"
   }
  ],
