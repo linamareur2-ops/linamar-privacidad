@@ -1,7 +1,9 @@
 {
- "actualizado": "2026-12-13 13:23",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-13 13:51",
+ "trabajando": [
+  "mer"
+ ],
+ "accion": "Estudio de mercado: recorriendo Amazon España y EE. UU.",
  "publicados_hoy": {
   "facebook": 5,
   "instagram": 5
@@ -16,20 +18,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-13",
-   "hora": "13:30",
-   "red": "facebook",
-   "nombre": "Dreamlover Gomas de Pelo Negras",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-13",
-   "hora": "13:40",
-   "red": "instagram",
-   "nombre": "Dreamlover Gomas de Pelo Negras",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-13",
    "hora": "14:15",
@@ -84,6 +72,20 @@
    "hora": "16:25",
    "red": "instagram",
    "nombre": "Ugly Christmas Sweater for Women Funny Casual",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "17:15",
+   "red": "facebook",
+   "nombre": "One Line A Day: A Five-Year Memory Book",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "17:25",
+   "red": "instagram",
+   "nombre": "One Line A Day: A Five-Year Memory Book",
    "estado": "pendiente"
   }
  ],
