@@ -1,18 +1,13 @@
 {
- "actualizado": "2026-12-13 20:39",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-13 20:40",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 5,
-  "instagram": 5
+  "facebook": 6,
+  "instagram": 6
  },
- "en_cola": 4,
- "pendientes_aprobar": 4,
+ "en_cola": 2,
+ "pendientes_aprobar": 2,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -37,16 +32,6 @@
   }
  ],
  "ultimos": [
-  {
-   "hora": "09:30",
-   "red": "facebook",
-   "nombre": "Skechers Bobs Squad Chaos"
-  },
-  {
-   "hora": "09:40",
-   "red": "instagram",
-   "nombre": "Skechers Bobs Squad Chaos"
-  },
   {
    "hora": "10:30",
    "red": "facebook",
@@ -76,6 +61,16 @@
    "hora": "12:40",
    "red": "instagram",
    "nombre": "RUITOTP Rotuladores Popcorn 3D Bolígrafos Mág"
+  },
+  {
+   "hora": "19:45",
+   "red": "facebook",
+   "nombre": "CALVIN KLEIN CK Be Eau de Toilette unisex"
+  },
+  {
+   "hora": "19:55",
+   "red": "instagram",
+   "nombre": "CALVIN KLEIN CK Be Eau de Toilette unisex"
   }
  ]
 }
