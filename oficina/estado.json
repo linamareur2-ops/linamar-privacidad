@@ -1,17 +1,13 @@
 {
- "actualizado": "2026-12-14 21:43",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-14 21:44",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {
-  "facebook": 1
+  "facebook": 1,
+  "instagram": 1
  },
- "en_cola": 3,
- "pendientes_aprobar": 3,
+ "en_cola": 2,
+ "pendientes_aprobar": 2,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -39,6 +35,11 @@
   {
    "hora": "19:45",
    "red": "facebook",
+   "nombre": "Cámara instantánea infantil"
+  },
+  {
+   "hora": "19:55",
+   "red": "instagram",
    "nombre": "Cámara instantánea infantil"
   }
  ]
