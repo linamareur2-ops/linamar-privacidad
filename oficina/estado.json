@@ -1,11 +1,13 @@
 {
- "actualizado": "2026-12-15 22:54",
- "trabajando": [],
- "accion": "Turno terminado",
- "publicados_hoy": {
-  "facebook": 1,
-  "instagram": 1
- },
+ "actualizado": "2026-12-16 00:40",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "publicados_hoy": {},
  "en_cola": 2,
  "pendientes_aprobar": 2,
  "errores_hoy": 0,
@@ -31,16 +33,5 @@
    "estado": "pendiente"
   }
  ],
- "ultimos": [
-  {
-   "hora": "19:45",
-   "red": "facebook",
-   "nombre": "Bálsamo multiusos d'alba Trufa Blanca"
-  },
-  {
-   "hora": "19:55",
-   "red": "instagram",
-   "nombre": "Bálsamo multiusos d'alba Trufa Blanca"
-  }
- ]
+ "ultimos": []
 }
