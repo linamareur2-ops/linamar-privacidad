@@ -1,15 +1,10 @@
 {
- "actualizado": "2026-12-15 18:48",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-15 18:50",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {},
- "en_cola": 2,
- "pendientes_aprobar": 2,
+ "en_cola": 4,
+ "pendientes_aprobar": 4,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -30,6 +25,20 @@
    "hora": "19:55",
    "red": "instagram",
    "nombre": "Bálsamo multiusos d'alba Trufa Blanca",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "19:45",
+   "red": "facebook",
+   "nombre": "Tenedores de aperitivo lata de sardinas",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "19:55",
+   "red": "instagram",
+   "nombre": "Tenedores de aperitivo lata de sardinas",
    "estado": "pendiente"
   }
  ],
