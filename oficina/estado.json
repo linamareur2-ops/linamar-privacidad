@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-16 18:52",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-16 20:04",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {},
  "en_cola": 4,
  "pendientes_aprobar": 4,
@@ -13,20 +18,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-16",
-   "hora": "19:45",
-   "red": "facebook",
-   "nombre": "Tenedores de aperitivo lata de sardinas",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-16",
-   "hora": "19:55",
-   "red": "instagram",
-   "nombre": "Tenedores de aperitivo lata de sardinas",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-17",
    "hora": "19:45",
