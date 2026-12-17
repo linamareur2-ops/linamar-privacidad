@@ -1,15 +1,10 @@
 {
- "actualizado": "2026-12-17 18:00",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-17 18:02",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {},
- "en_cola": 2,
- "pendientes_aprobar": 2,
+ "en_cola": 4,
+ "pendientes_aprobar": 4,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -30,6 +25,20 @@
    "hora": "19:55",
    "red": "instagram",
    "nombre": "Set de 4 velas aromáticas de Navidad",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "19:45",
+   "red": "facebook",
+   "nombre": "Kit mini medicube PDRN Glow (5 pasos)",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "19:55",
+   "red": "instagram",
+   "nombre": "Kit mini medicube PDRN Glow (5 pasos)",
    "estado": "pendiente"
   }
  ],
