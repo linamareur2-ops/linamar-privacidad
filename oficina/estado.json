@@ -1,15 +1,13 @@
 {
  "actualizado": "2026-12-18 20:11",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
- "publicados_hoy": {},
- "en_cola": 4,
- "pendientes_aprobar": 4,
+ "trabajando": [],
+ "accion": "Turno terminado",
+ "publicados_hoy": {
+  "facebook": 1,
+  "instagram": 1
+ },
+ "en_cola": 2,
+ "pendientes_aprobar": 2,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -33,5 +31,16 @@
    "estado": "pendiente"
   }
  ],
- "ultimos": []
+ "ultimos": [
+  {
+   "hora": "19:45",
+   "red": "facebook",
+   "nombre": "Kit mini medicube PDRN Glow (5 pasos)"
+  },
+  {
+   "hora": "19:55",
+   "red": "instagram",
+   "nombre": "Kit mini medicube PDRN Glow (5 pasos)"
+  }
+ ]
 }
