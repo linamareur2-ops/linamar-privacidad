@@ -1,11 +1,13 @@
 {
- "actualizado": "2026-12-19 23:50",
- "trabajando": [],
- "accion": "Turno terminado",
- "publicados_hoy": {
-  "facebook": 1,
-  "instagram": 1
- },
+ "actualizado": "2026-12-20 00:46",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "publicados_hoy": {},
  "en_cola": 2,
  "pendientes_aprobar": 2,
  "errores_hoy": 0,
@@ -31,16 +33,5 @@
    "estado": "pendiente"
   }
  ],
- "ultimos": [
-  {
-   "hora": "19:45",
-   "red": "facebook",
-   "nombre": "Set regalo de labiales KIKO Twist n Twinkle"
-  },
-  {
-   "hora": "19:55",
-   "red": "instagram",
-   "nombre": "Set regalo de labiales KIKO Twist n Twinkle"
-  }
- ]
+ "ultimos": []
 }
