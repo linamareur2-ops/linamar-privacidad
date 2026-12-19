@@ -1,12 +1,7 @@
 {
  "actualizado": "2026-12-19 08:59",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {},
  "en_cola": 2,
  "pendientes_aprobar": 2,
