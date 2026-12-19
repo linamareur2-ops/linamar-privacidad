@@ -1,15 +1,10 @@
 {
- "actualizado": "2026-12-19 18:47",
- "trabajando": [
-  "sec",
-  "pub",
-  "mkt",
-  "dis"
- ],
- "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
+ "actualizado": "2026-12-19 18:51",
+ "trabajando": [],
+ "accion": "Turno terminado",
  "publicados_hoy": {},
- "en_cola": 2,
- "pendientes_aprobar": 2,
+ "en_cola": 4,
+ "pendientes_aprobar": 4,
  "errores_hoy": 0,
  "redes": {
   "facebook": true,
@@ -30,6 +25,20 @@
    "hora": "19:55",
    "red": "instagram",
    "nombre": "Set regalo de labiales KIKO Twist n Twinkle",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-20",
+   "hora": "19:45",
+   "red": "facebook",
+   "nombre": "Lámpara libro de madera",
+   "estado": "pendiente"
+  },
+  {
+   "fecha": "2026-12-20",
+   "hora": "19:55",
+   "red": "instagram",
+   "nombre": "Lámpara libro de madera",
    "estado": "pendiente"
   }
  ],
