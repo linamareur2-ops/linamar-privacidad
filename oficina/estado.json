@@ -1,7 +1,12 @@
 {
- "actualizado": "2026-12-19 18:51",
- "trabajando": [],
- "accion": "Turno terminado",
+ "actualizado": "2026-12-19 19:59",
+ "trabajando": [
+  "sec",
+  "pub",
+  "mkt",
+  "dis"
+ ],
+ "accion": "Turno de trabajo: leyendo Telegram, planificando y publicando",
  "publicados_hoy": {},
  "en_cola": 4,
  "pendientes_aprobar": 4,
@@ -13,20 +18,6 @@
   "pinterest_us": false
  },
  "proximos": [
-  {
-   "fecha": "2026-12-19",
-   "hora": "19:45",
-   "red": "facebook",
-   "nombre": "Set regalo de labiales KIKO Twist n Twinkle",
-   "estado": "pendiente"
-  },
-  {
-   "fecha": "2026-12-19",
-   "hora": "19:55",
-   "red": "instagram",
-   "nombre": "Set regalo de labiales KIKO Twist n Twinkle",
-   "estado": "pendiente"
-  },
   {
    "fecha": "2026-12-20",
    "hora": "19:45",
